@@ -7,6 +7,11 @@
 // SHIPPED — pulled from that day's real commit, not invented.
 export const CHANGELOG = [
   {
+    date: '2026-11-28',
+    title: 'Invite a friend, get extra trial days',
+    body: "Settings now has a \"copy invite link\" button next to your account details — share it, and when someone signs up through it, you both get a week added to your trial, up to five invites.",
+  },
+  {
     date: '2026-11-27',
     title: 'Favicons on every tool list, not just tool pages',
     body: "Tool cards across Discover, Compare, Search, your shared stacks, collections and category pages now show the tool's real favicon — previously only the quiz result and tool detail pages did.",
