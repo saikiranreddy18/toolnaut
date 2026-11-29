@@ -10518,6 +10518,31 @@ without changing it, logs that in the archive file, not here.** Only append to
   `review-bot.js` at all today — grepped `radar/test/`, zero hits — so this
   would be the first).
 - **Found:** 2026-11-14 00:17 UTC
+- **Re-verified 2026-11-29 06:07 UTC:** stalest-by-last-touch OPEN entry this
+  run (9 days since the 11-20 deepening — every other OPEN entry's own last
+  note is dated 11-22 or later). Re-checked every citation against current
+  `master`, zero drift: `TrustPanel.jsx:111/113` still reads "Last checked"
+  / "Details come from the vendor and are not re-verified on a schedule.",
+  and its `verified` value (now confirmed at line 66 exactly) still reads
+  only `tool.discoveredAt`, never `updatedAt`. `radar/dedup.js:6`'s "nothing
+  gets re-enriched day after day" comment is unchanged. `review-bot.js`'s
+  `checkWebsite()` is still module-private (line 73, no `export`), still
+  called only from `runDailyReview()`, still filtering to
+  `lifecycle === 'staged' || 'review'` (line 189 now, was 187 — shifted two
+  lines by unrelated edits above it). `radar/daily-review.js` is still not
+  referenced by any `.github/workflows/*.yml` or `package.json` script
+  (grepped both, zero hits, same as every prior pass). `updatedAt` is still
+  absent from the `FIELDS` export in both `radar/scripts/sync-to-app.js` and
+  `src/utils/liveCatalog.js` (grepped both files directly, zero hits — only
+  `radar/schema.js` carries the field, confirmed still unread downstream).
+  App.jsx's route block: `/tools/:domain` is now `:133`, `/ai-tools/:slug`
+  now `:139` (both +2 from the 11-18 check, unrelated routes landing
+  between them again) — no bearing on this gap's own build, flagged only
+  because the sibling "Tool graveyard" entry above tracks the same block.
+  Nothing drifted in substance — still OPEN, still Build size M, still the
+  most build-ready unbuilt freshness/trust gap in this file, and the
+  "Tool graveyard" gap above remains the one concrete downstream consumer
+  of the `status` values this script would start setting automatically.
 
 ---
 
