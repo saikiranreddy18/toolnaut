@@ -11036,7 +11036,21 @@ without changing it, logs that in the archive file, not here.** Only append to
 ---
 
 ### No portable copy of your stack exists — the live share link and the GDPR data dump both exist, but nothing presentable to paste into a resume, LinkedIn post or Notion page
-- **Status:** OPEN
+- **Status:** SHIPPED 1f2225e — built exactly as scoped below: `stackToMarkdown(allStackTools,
+  persona, shareUrl)` added to `src/utils/shareStack.js` beside the existing
+  slug encode/decode helpers, and a "📋 Copy as text" button next to the
+  existing "🔗 Share" one on `Stack.jsx` (same `copied`/`setCopied`-style
+  transient state, own `copiedText` flag so the two buttons don't fight over
+  one label). Heading falls back `persona.career` → `persona.category.name`
+  → `"My AI stack"`; footer reuses the same `/s/:slugs` link `copyShareLink`
+  already builds. Clipboard-only, no download, no new route, no schema
+  change — matches the v1 scope below. 6 new tests in
+  `test/share-stack.test.mjs`, which also backfills coverage for
+  `encodeStackSlugs`/`decodeStackSlugs` (untested until now despite this
+  entry's own plan assuming they were). Verified live in a headless browser
+  with a completed-quiz persona: clipboard reads back the exact Markdown
+  block. All 465 app+radar tests pass, build and smoke clean. Visible on
+  the live site immediately — pure client-side React, no backend dependency.
 - **Seen in:** general resume/portfolio-building pattern this category's
   users actually have a reason to want — StackShare (stackshare.io) lets a
   user embed or copy their stack as a readable badge/markdown block

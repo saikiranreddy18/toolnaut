@@ -9,6 +9,54 @@ shipped, and what is queued next. The ranked gap list itself lives in
 
 ---
 
+## 2026-11-29
+
+**Radar health:** `OK` — 3 runs in the last 26h window, 6 tools published in
+the most recent run (17:55 UTC, 20 minutes before this write-up), feed now
+at 714 published tools. `npm run radar:health` exits 0, no NO-PUBLISH/
+NO-SOURCE symptoms. No CI red on master at the start of this run, no open
+`agent-fixable` issues — clean feature run with no urgent work ahead of it.
+
+**Researched today:** five hourly passes (00:12, 03:07, 06:10, 09:10, 12:12,
+15:11 UTC) kept the backlog honest: 00:12 re-verified category-subpages
+(zero drift) and ruled out i18n (no second-language catalog data to back
+it); 03:07 flagged that the still-OPEN email-capture and welcome-email gaps
+both reach for the same single Vercel function slot and need a shared note
+so a later run doesn't scaffold two competing `api/` routes; 06:10
+re-verified the catalog-recheck job gap, still zero drift; 09:10 logged a
+genuinely new gap (`/new`'s rolling 30-day window has no per-week permalink,
+unlike FutureTools.io's dated newsletter archive); 12:12 re-verified the
+embeddable-badge gap and studied three TAAFT-inspired angles, none clearing
+the bar; 15:11 found nothing new, backlog "fully saturated" for that pass.
+
+**Shipped today:** **`1f2225e`** — "Copy as text" on `/app/stack`, the
+portable-stack-copy gap logged 2026-11-26. `stackToMarkdown()` in
+`src/utils/shareStack.js` formats `persona.career` (falling back to the
+domain name, then "My AI stack") as a heading, one bullet per tool
+(`- **{name}** — {blurb}`), and the same `/s/:slugs` link `copyShareLink`
+already builds as a "see it live" footer. New button next to the existing
+"🔗 Share" one on `Stack.jsx`, same copy-to-clipboard-with-transient-label
+pattern, own `copiedText` state so the two don't collide. Chosen over the
+other build-ready OPEN gaps (price-change detection, dormant-user win-back
+email, public email capture, no-public-email-capture growth loop) because
+it's the only one that's pure client-side with no backend dependency —
+those all need a Supabase/Vercel-function side this run couldn't verify
+end-to-end today. 6 new tests in `test/share-stack.test.mjs`, which also
+backfills coverage for `encodeStackSlugs`/`decodeStackSlugs` (previously
+untested). All 465 app+radar tests pass, build and smoke clean, and verified
+live in a headless browser against a completed-quiz persona — clipboard
+reads back the exact Markdown block. **Visible on the live site
+immediately** — pure client-side React, no backend/radar dependency,
+deploys straight from this push.
+
+**Queued next:** the email-capture/welcome-email function-slot conflict
+needs resolving before either gets built (03:07's note); the `/new`
+permalink-archive gap and price-change detection are both scoped to M and
+build-ready; dormant-user win-back email is the most-aged backend-dependent
+gap still OPEN.
+
+---
+
 ## 2026-11-28
 
 **Radar health:** `OK` — 3 runs in the last 26h window, 7 tools published in
