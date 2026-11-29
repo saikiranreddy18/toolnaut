@@ -1436,7 +1436,12 @@
       "voicehook",
       "agent-desktop-fleet",
       "matchbit-a-matchmaking-api-for-your-ai-agent",
-      "bitterbot"
+      "bitterbot",
+      "opentimeline",
+      "tradegate",
+      "bunshin",
+      "openbot-run-a-team-of-ai-agents-on-your-computer",
+      "ril"
     ],
     "courses": [
       "course-headless-tools",
@@ -1822,7 +1827,12 @@
       "course-voicehook",
       "course-agent-desktop-fleet",
       "course-matchbit-a-matchmaking-api-for-your-ai-agent",
-      "course-bitterbot"
+      "course-bitterbot",
+      "course-opentimeline",
+      "course-tradegate",
+      "course-bunshin",
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer",
+      "course-ril"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2049,7 +2059,8 @@
       "behavioral-drift-detector-for-ai-agents",
       "flowmaps",
       "codesignflo",
-      "fleetlayer"
+      "fleetlayer",
+      "bunshin"
     ],
     "courses": [
       "course-headless-tools",
@@ -2254,7 +2265,8 @@
       "course-behavioral-drift-detector-for-ai-agents",
       "course-flowmaps",
       "course-codesignflo",
-      "course-fleetlayer"
+      "course-fleetlayer",
+      "course-bunshin"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4136,7 +4148,9 @@
       "moonbooth",
       "heycube",
       "agentic-signal",
-      "agent-desktop-fleet"
+      "agent-desktop-fleet",
+      "opentimeline",
+      "openbot-run-a-team-of-ai-agents-on-your-computer"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4211,7 +4225,9 @@
       "course-moonbooth",
       "course-heycube",
       "course-agentic-signal",
-      "course-agent-desktop-fleet"
+      "course-agent-desktop-fleet",
+      "course-opentimeline",
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4359,7 +4375,8 @@
       "cheatcode",
       "jevcrawl",
       "veduta",
-      "kryzz-ai"
+      "kryzz-ai",
+      "open-source-ai-tools-for-extracting-urls"
     ],
     "courses": [
       "course-limitless-library",
@@ -4442,7 +4459,8 @@
       "course-cheatcode",
       "course-jevcrawl",
       "course-veduta",
-      "course-kryzz-ai"
+      "course-kryzz-ai",
+      "course-open-source-ai-tools-for-extracting-urls"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4594,7 +4612,8 @@
       "prettywhaleai",
       "ai-analytics-team-approved-agent-ready",
       "gmbrank",
-      "dashprompts"
+      "dashprompts",
+      "open-source-ai-tools-for-extracting-urls"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -4666,7 +4685,8 @@
       "course-prettywhaleai",
       "course-ai-analytics-team-approved-agent-ready",
       "course-gmbrank",
-      "course-dashprompts"
+      "course-dashprompts",
+      "course-open-source-ai-tools-for-extracting-urls"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5157,7 +5177,11 @@
       "dashprompts",
       "github",
       "turbotap",
-      "matchbit-a-matchmaking-api-for-your-ai-agent"
+      "matchbit-a-matchmaking-api-for-your-ai-agent",
+      "open-source-ai-tools-for-extracting-urls",
+      "tradegate",
+      "openbot-run-a-team-of-ai-agents-on-your-computer",
+      "ril"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5232,7 +5256,11 @@
       "course-dashprompts",
       "course-github",
       "course-turbotap",
-      "course-matchbit-a-matchmaking-api-for-your-ai-agent"
+      "course-matchbit-a-matchmaking-api-for-your-ai-agent",
+      "course-open-source-ai-tools-for-extracting-urls",
+      "course-tradegate",
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer",
+      "course-ril"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5334,7 +5362,9 @@
       "turbotap",
       "voicehook",
       "matchbit-a-matchmaking-api-for-your-ai-agent",
-      "bitterbot"
+      "bitterbot",
+      "tradegate",
+      "ril"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5370,7 +5400,9 @@
       "course-turbotap",
       "course-voicehook",
       "course-matchbit-a-matchmaking-api-for-your-ai-agent",
-      "course-bitterbot"
+      "course-bitterbot",
+      "course-tradegate",
+      "course-ril"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -8343,7 +8375,8 @@
       "truescribe",
       "now",
       "isolated-linux-workstations-for-autonomous-ai-agents",
-      "agent-desktop-fleet"
+      "agent-desktop-fleet",
+      "bunshin"
     ],
     "courses": [
       "course-grith",
@@ -8351,7 +8384,8 @@
       "course-truescribe",
       "course-now",
       "course-isolated-linux-workstations-for-autonomous-ai-agents",
-      "course-agent-desktop-fleet"
+      "course-agent-desktop-fleet",
+      "course-bunshin"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -10820,7 +10854,8 @@
       "promptsign",
       "higherlevel",
       "ai-spar",
-      "wyrd-oss"
+      "wyrd-oss",
+      "ril"
     ],
     "courses": [
       "course-mc-dc-coverage-so-coding-agents-could-work-overnight",
@@ -10829,7 +10864,8 @@
       "course-promptsign",
       "course-higherlevel",
       "course-ai-spar",
-      "course-wyrd-oss"
+      "course-wyrd-oss",
+      "course-ril"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -16131,10 +16167,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "stroq"
+      "stroq",
+      "tradegate"
     ],
     "courses": [
-      "course-stroq"
+      "course-stroq",
+      "course-tradegate"
     ],
     "updatedAt": "2026-09-10T13:38:44.077Z"
   },
@@ -19253,14 +19291,16 @@
       "redcat-an-open-source-ai-agent-for-your-desktop",
       "animama",
       "agent-desktop-fleet",
-      "bitterbot"
+      "bitterbot",
+      "bunshin"
     ],
     "courses": [
       "course-kaflow-search",
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
       "course-animama",
       "course-agent-desktop-fleet",
-      "course-bitterbot"
+      "course-bitterbot",
+      "course-bunshin"
     ],
     "updatedAt": "2026-09-16T14:13:20.724Z"
   },
@@ -21510,13 +21550,15 @@
       "investment-bets",
       "openchart",
       "layer",
-      "crypto-ai-trading-bot"
+      "crypto-ai-trading-bot",
+      "tradegate"
     ],
     "courses": [
       "course-investment-bets",
       "course-openchart",
       "course-layer",
-      "course-crypto-ai-trading-bot"
+      "course-crypto-ai-trading-bot",
+      "course-tradegate"
     ],
     "updatedAt": "2026-09-29T15:55:26.286Z"
   },
@@ -23010,7 +23052,8 @@
       "redcat-an-open-source-ai-agent-for-your-desktop",
       "nexus",
       "aether",
-      "dev-mem"
+      "dev-mem",
+      "openbot-run-a-team-of-ai-agents-on-your-computer"
     ],
     "courses": [
       "course-flagshiprouter",
@@ -23020,7 +23063,8 @@
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
       "course-nexus",
       "course-aether",
-      "course-dev-mem"
+      "course-dev-mem",
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer"
     ],
     "updatedAt": "2026-10-06T15:59:06.042Z"
   },
@@ -26482,5 +26526,83 @@
       "course-agentic-signal"
     ],
     "updatedAt": "2026-11-28T17:35:36.652Z"
+  },
+  {
+    "id": "skill-url extraction",
+    "name": "url extraction",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "open-source-ai-tools-for-extracting-urls"
+    ],
+    "courses": [
+      "course-open-source-ai-tools-for-extracting-urls"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-data scraping",
+    "name": "data scraping",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "open-source-ai-tools-for-extracting-urls"
+    ],
+    "courses": [
+      "course-open-source-ai-tools-for-extracting-urls"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-timeline",
+    "name": "timeline",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "opentimeline"
+    ],
+    "courses": [
+      "course-opentimeline"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-shared",
+    "name": "shared",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "opentimeline"
+    ],
+    "courses": [
+      "course-opentimeline"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-fork",
+    "name": "fork",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "bunshin"
+    ],
+    "courses": [
+      "course-bunshin"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-state-machine",
+    "name": "state machine",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "ril"
+    ],
+    "courses": [
+      "course-ril"
+    ],
+    "updatedAt": "2026-11-29T17:54:41.923Z"
   }
 ]

@@ -44122,5 +44122,317 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-11-29T02:38:23.568Z"
+  },
+  {
+    "id": "course-open-source-ai-tools-for-extracting-urls",
+    "toolSlug": "open-source-ai-tools-for-extracting-urls",
+    "title": "Master Open Source AI Tools for Extracting URLs",
+    "objectives": [
+      "Set up a Python environment with necessary NLP libraries.",
+      "Implement a regex-based URL extraction script for structured text.",
+      "Compare extraction accuracy between regex and an open-source library (e.g., spaCy/NLTK)."
+    ],
+    "modules": [
+      {
+        "title": "Environment Setup and Basic Regex Extraction",
+        "estMinutes": 15,
+        "steps": [
+          "Install Python and libraries: `pip install re`",
+          "Write a Python script defining a robust URL regex pattern (e.g., starting with http/https).",
+          "Test the script against a short block of varied text."
+        ]
+      },
+      {
+        "title": "Advanced Extraction with NLP Libraries",
+        "estMinutes": 20,
+        "steps": [
+          "Install and load a lightweight NLP tool, e.g., `pip install spacy` and download a model.",
+          "Use spaCy's dependency parsing or named entity recognition (NER) pipeline to identify URL entities.",
+          "Run the NLP extraction function on a longer, complex document."
+        ]
+      },
+      {
+        "title": "Accuracy Benchmarking and Refinement",
+        "estMinutes": 15,
+        "steps": [
+          "Create a gold-standard test set containing 10-15 known URLs and non-URL text.",
+          "Run both the Regex and NLP functions against the test set and count true positives/false positives.",
+          "Refine the chosen method (adjusting regex groups or NLP pipeline settings) based on the lowest error rate."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-data",
+      "skill-url extraction",
+      "skill-open source",
+      "skill-data scraping",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Python scripting",
+      "Familiarity with command-line environments"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-opentimeline",
+    "toolSlug": "opentimeline",
+    "title": "Master OpenTimeline",
+    "objectives": [
+      "Integrate an external AI agent into an OpenTimeline session.",
+      "Use timeline versioning to manage collaborative edits.",
+      "Sync a local draft timeline with the shared remote timeline."
+    ],
+    "modules": [
+      {
+        "title": "Attaching Your First AI Agent",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the 'Agents' tab within the OpenTimeline workspace.",
+          "Select 'Connect External Service' and input your agent API key.",
+          "Assign the connected agent to a specific timeline track."
+        ]
+      },
+      {
+        "title": "Managing Collaborative Versions",
+        "estMinutes": 12,
+        "steps": [
+          "Initiate a 'Snapshot' from the timeline toolbar when changes are stable.",
+          "Compare the current timeline against the latest approved Snapshot using the Version History panel.",
+          "Revert a track segment to a previous version using the context menu on the track header."
+        ]
+      },
+      {
+        "title": "Local to Remote Sync",
+        "estMinutes": 8,
+        "steps": [
+          "Open the timeline locally via the Desktop Client.",
+          "Click the 'Pull Latest Changes' icon in the status bar.",
+          "Verify all remote edits are merged by checking the 'Sync Log' panel."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-timeline",
+      "skill-agents",
+      "skill-shared"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-tradegate",
+    "toolSlug": "tradegate",
+    "title": "Master TradeGate",
+    "objectives": [
+      "Configure deterministic execution policies within TradeGate.",
+      "Integrate AI agent hooks for pre-trade validation.",
+      "Monitor and audit firewall rejection logs for compliance."
+    ],
+    "modules": [
+      {
+        "title": "Setting up Execution Guards",
+        "estMinutes": 15,
+        "steps": [
+          "Define max order size limits in the TradeGate configuration panel.",
+          "Set hard price band tolerances (e.g., +/- 0.5%) for instrument X.",
+          "Activate the deterministic check sequence for the primary trading API endpoint."
+        ]
+      },
+      {
+        "title": "AI Agent Hook Integration",
+        "estMinutes": 20,
+        "steps": [
+          "Implement the TradeGate SDK validation call before submitting any order from the agent.",
+          "Map the agent's intended order structure to TradeGate's expected payload schema.",
+          "Test a simulated order rejection and verify the agent receives the specific error code."
+        ]
+      },
+      {
+        "title": "Log Auditing and Alerting",
+        "estMinutes": 10,
+        "steps": [
+          "Configure log forwarding from TradeGate to a centralized SIEM (e.g., Splunk).",
+          "Set up an alert trigger for 'FIREWALL_REJECT_HIGH_VOLUME' events.",
+          "Review the audit trail for a specific rejected trade ID to confirm policy application."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-trading",
+      "skill-firewall",
+      "skill-ai",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Basic understanding of FIX protocol or REST API order flow.",
+      "Access to TradeGate administrative console and SDK documentation.",
+      "Operational AI trading agent environment."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-bunshin",
+    "toolSlug": "bunshin",
+    "title": "Master Bunshin",
+    "objectives": [
+      "Initialize Bunshin with a specific base image.",
+      "Configure agent-specific environment variables in the fork.",
+      "Execute the forked instance remotely for testing."
+    ],
+    "modules": [
+      {
+        "title": "Base Fork Initialization",
+        "estMinutes": 10,
+        "steps": [
+          "Run `bunshin init --base ubuntu:22.04 --tag dev-agent`",
+          "Verify the 100ms spin-up time using system monitoring tools."
+        ]
+      },
+      {
+        "title": "Agent Environment Injection",
+        "estMinutes": 15,
+        "steps": [
+          "Edit the `dev-agent.env` file to set `AI_MODEL=gpt-4o`",
+          "Re-initialize the fork using `bunshin apply dev-agent.env`"
+        ]
+      },
+      {
+        "title": "Remote Execution Validation",
+        "estMinutes": 5,
+        "steps": [
+          "Execute the fork via `bunshin run dev-agent --task analyze_logs`",
+          "Check the output log stream to confirm environment variable loading."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-linux",
+      "skill-fork",
+      "skill-ai agents",
+      "skill-desktop"
+    ],
+    "prerequisites": [
+      "Familiarity with Linux CLI and Docker concepts",
+      "Bunshin CLI installed and configured for cluster access"
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-openbot-run-a-team-of-ai-agents-on-your-computer",
+    "toolSlug": "openbot-run-a-team-of-ai-agents-on-your-computer",
+    "title": "Master OpenBot: Run a team of AI agents on your computer",
+    "objectives": [
+      "Set up OpenBot with local models",
+      "Define and deploy a multi-agent workflow",
+      "Monitor and debug agent interactions locally"
+    ],
+    "modules": [
+      {
+        "title": "Local Model Configuration",
+        "estMinutes": 15,
+        "steps": [
+          "Install required local LLMs (e.g., via Ollama) compatible with OpenBot.",
+          "Edit the `config.yaml` file to point OpenBot to your local model endpoints.",
+          "Verify connectivity by running a single-agent diagnostic script."
+        ]
+      },
+      {
+        "title": "Team Workflow Definition",
+        "estMinutes": 20,
+        "steps": [
+          "Create a new workflow definition file (e.g., `research_pipeline.json`).",
+          "Define at least three distinct agents (e.g., 'Researcher', 'Summarizer', 'Reporter') with defined roles.",
+          "Link the agents sequentially or via a defined communication pattern within the workflow file."
+        ]
+      },
+      {
+        "title": "Execution and Logging",
+        "estMinutes": 15,
+        "steps": [
+          "Execute the workflow using the `openbot run research_pipeline.json` command.",
+          "Review the detailed output log in the dedicated `runs/` directory for step-by-step agent communication.",
+          "Use the built-in debugger flag (`--debug`) to inspect agent context variables during runtime."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agents",
+      "skill-local",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with YAML/JSON configuration files.",
+      "Working knowledge of command-line interface (CLI).",
+      "A local LLM server (e.g., Ollama) successfully running."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-ril",
+    "toolSlug": "ril",
+    "title": "Master RIL",
+    "objectives": [
+      "Understand what RIL is for",
+      "Use RIL on a real task",
+      "Know where RIL fits — and its limits"
+    ],
+    "modules": [
+      {
+        "title": "Set up",
+        "estMinutes": 20,
+        "steps": [
+          "Configure RIL for your real workflow, not the demo.",
+          "Say what RIL does in one line you could tell a colleague."
+        ]
+      },
+      {
+        "title": "Use it for real",
+        "estMinutes": 40,
+        "steps": [
+          "Run one small, real task through RIL.",
+          "Push RIL to an edge case and learn where it breaks."
+        ]
+      },
+      {
+        "title": "Make it stick",
+        "estMinutes": 30,
+        "steps": [
+          "Fold RIL into a task you repeat weekly.",
+          "Write down when to reach for it — and when not to."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-state-machine",
+      "skill-verification"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "fallback:template",
+    "version": 1,
+    "updatedAt": "2026-11-29T17:54:41.923Z"
   }
 ]
