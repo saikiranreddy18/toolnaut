@@ -7372,3 +7372,80 @@ doesn't clear the bar as a backlog entry — ruled out, not logged.
 
 Nothing cleared the bar for a new backlog entry. Not logged to
 `research-backlog.md`. No code change this run beyond this archive entry.
+
+---
+### Research check 2026-11-29 12:03 UTC — no new gap found
+
+CI green on master (latest push, sha `5cb90ae1`, both CI and Release
+workflows completed successfully), `npm run radar:health` reports STATUS: OK
+(708 tools, last publish 9.4h ago, inside the 26h window, 2 runs/2 published
+in-window), no open `agent-fixable` issues.
+
+Re-verified "Embeddable 'Featured on Toolnaut' badge" (`docs/research-
+backlog.md`) — stalest OPEN entry by last-touch (9 days since the 11-20
+re-verify, next-stalest at 7 days). Re-read every cited file against current
+`master`: core gap fully intact — `grep -rniE "embed|badge"
+src/pages src/components` still returns only the same unrelated UI already
+excluded (level-up badges, pricing-plan ribbon, the galaxy zoom readout,
+Learning's "SHARE MY BADGE" string); `src/utils/embedBadge.js` still does not
+exist. Lines drifted again, substance unchanged:
+- "Visit website" link now `ToolDetail.jsx:274-286` (was `234-246`); the
+  "Something wrong here?" correction link now `:287-296` (was `249-256`);
+  the stack/favorite action row now `:298-316` (was `258-276`); the "Why it
+  fits" sticker now `:318` (was `278`). The 10-09 check's corrected placement
+  — badge disclosure after the action row, before the sticker — still
+  applies exactly as written.
+- The `/s/:slugs` route is now `App.jsx:128` (was `:126`), substance
+  unchanged. `SearchTools.jsx:109`'s independent `encodeStackSlugs([tool.slug])`
+  call is unchanged. `Stack.jsx`'s `copyShareLink()` handler is now
+  `:122-130`, its button label `:267-270`; `Learning.jsx` still carries both
+  `CopyPrompt` (`:22-39`) and the separate `shared`/`setShared` copy
+  (`:193`, `:278`, `:489`) — either remains a valid copy-to-clipboard
+  precedent.
+
+No change to build size, steps, or explicitly-excluded scope — citation
+drift only. This remains the most build-ready S-size gap in the file.
+
+One fresh competitor angle studied this run: There's An AI For That's own
+2026-06-19 v2 changelog (row-based listing view showing pricing/task/
+release-date/views, a new "Models" section tracking foundation models
+separately from tools, and a "News" section with topic tags and community
+voting on top of its existing Collections). Checked all three against
+Toolnaut's actual code and this file's own history, not taken at face
+value:
+- The "views"/"most popular" sort signal is not a new finding — it's
+  exactly the still-OPEN "Popularity signal discarded before it reaches a
+  record" entry (`docs/research-backlog.md`), already fully scoped with a
+  build plan. Nothing to add.
+- A "Models" section (tracking foundation models, builder, open-source
+  status as a parallel content type to tools) doesn't fit: Toolnaut's
+  catalog schema has no field distinguishing a model from an application
+  (`sourceCategory` lists "LLMs & Chatbots" as one bucket mixing both), and
+  the product's own stated shape (role-aware tool discovery for a quiz-
+  matched job/task, not model research) makes this off-mission — building
+  it would mean new radar schema + sourcing work for a user the quiz
+  doesn't serve. Ruled out, not logged.
+- A "News" section (topic tags + community voting over aggregated AI
+  industry news) needs two things this project has already rejected once
+  for the same reasons: a second content-aggregation pipeline distinct from
+  radar's tool-discovery job, and real cross-visitor vote aggregation this
+  static SPA has no backend for — the same "fake vote count visible only to
+  the voter" problem the roadmap-voting check above already ruled out for a
+  different surface. Ruled out, not logged.
+
+A second angle, not from a competitor changelog but from noticing every
+`ToolCard` renders a favicon (`getFaviconUrl()`, Google's keyless
+`s2/favicons` endpoint) and nothing larger — checked whether a real product
+*screenshot* per tool (the way G2/Capterra listing cards show a UI preview)
+is buildable the same zero-infrastructure way. It isn't: `WebSearch` across
+current (2026) screenshot-API comparisons found no genuinely keyless,
+unlimited equivalent to the Google favicon trick — every option either
+requires signup + an API key (which this client-only SPA has nowhere to
+hide without a backend to proxy it) or caps free usage at 50-500 captures/
+month with IP-based rate limits, nowhere near enough for 700+ catalog
+entries rendered across live production traffic. Ruled out on the same
+no-backend-to-hold-a-key grounds this file already applies elsewhere (chat
+assistant, digest email originally, badge-image variant) — not logged.
+
+Nothing cleared the bar for a new backlog entry. Not logged to
+`research-backlog.md`. No code change this run beyond this archive entry.
