@@ -7,6 +7,11 @@
 // SHIPPED — pulled from that day's real commit, not invented.
 export const CHANGELOG = [
   {
+    date: '2026-11-29',
+    title: 'Copy your stack as plain text',
+    body: "Your Stack page now has a \"Copy as text\" button next to the share link — it copies a plain-text, Markdown-formatted list of your tools, ready to paste into a resume bullet, a Notion page, or a Slack message, no browser required to read it.",
+  },
+  {
     date: '2026-11-28',
     title: 'Invite a friend, get extra trial days',
     body: "Settings now has a \"copy invite link\" button next to your account details — share it, and when someone signs up through it, you both get a week added to your trial, up to five invites.",
