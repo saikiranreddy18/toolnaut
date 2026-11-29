@@ -11624,3 +11624,84 @@ without changing it, logs that in the archive file, not here.** Only append to
   route), one new UI block in `Settings.jsx`'s existing Account section. No
   new dependency.
 - **Found:** 2026-11-28 00:13 UTC
+
+---
+
+### `/new` is a rolling 30-day window, not an archive — nothing about "new tools this week" ever gets a permalink
+- **Status:** OPEN
+- **Seen in:** a real, dated pattern this category's own leading directory
+  runs today — FutureTools.io publishes a paginated newsletter archive
+  (`futuretools.io/newsletter/archive`, confirmed live pages 25-29 this run)
+  where every past issue keeps its own stable, individually dated URL
+  indefinitely; AI Tools Up and Agent Stack Weekly (beehiiv-hosted) do the
+  same. The shape that matters isn't "send a newsletter" (Toolnaut's own
+  `api/alerts-send.js` already sends a comparable digest, and the still-OPEN
+  "No welcome/onboarding email" and "No dormant-user win-back email" entries
+  above already cover that private channel) — it's that every issue these
+  competitors send also gets a durable, public, individually linkable page.
+  Toolnaut has no equivalent on the public web side at all.
+- **Gap:** `src/pages/NewTools.jsx:16` renders `/new` by calling
+  `getNewTools(30)` (`src/utils/newTools.js:15-19`), a pure rolling-window
+  filter — `isNewTool()` (`newTools.js:8-13`) only ever asks "is
+  `discoveredAt` within `days` of `Date.now()`," so the exact same URL shows
+  different tools every day and a tool silently drops off the page 30 days
+  after it was listed, with nothing anywhere preserving that it was ever
+  there. Confirmed there is no second route: `grep -n "NewTools\|path=\"/new\""
+  src/App.jsx` shows exactly one registration, `App.jsx:140`
+  (`<Route path="/new" element={<NewTools />} />`), and `scripts/smoke.mjs:32`'s
+  route array likewise lists only the bare `/new`. This is the one radar-
+  facing page that behaves differently from `Changelog.jsx`'s own `CHANGELOG`
+  array (`src/utils/changelogData.js:8`), whose entries are dated and additive
+  — once written, a changelog entry's URL anchor stays meaningful forever;
+  `/new`'s content has no such permanence. `public/sitemap.xml:12` already
+  gives `/new` `<changefreq>daily</changefreq>` and `scripts/stamp-sitemap.mjs`
+  stamps it with the newest tool's `discoveredAt` as `lastmod` — both correct
+  for a page whose content really does change daily, but neither compensates
+  for the fact that last week's specific list of new tools has already been
+  overwritten with no page left pointing at it.
+- **Why it matters:** this is free, already-computed SEO surface in the same
+  family as the shipped category-landing pages and the still-OPEN graveyard
+  entry above — a stable per-week page accumulates its own backlinks and
+  search-index history the way a rolling page structurally cannot (a search
+  engine or a human bookmarking "AI tools found week of Nov 17" today gets a
+  dead reference in 30 days). It is also the one unit of content in this
+  category people actually cite and share individually — "new AI tools this
+  week" roundups get linked to as a specific edition, not as a generic
+  always-changing feed, which is exactly why FutureTools keeps every past
+  issue addressable instead of only ever showing the latest one.
+- **Smallest useful version (what to actually build):**
+  - One new pure function in `src/utils/newTools.js` (same file, extending
+    its existing two exports, not a new module): `isoWeekKey(dateIso)` →
+    `"2026-W47"`-style string, plus `getToolsForWeek(weekKey)` that filters
+    `TOOLS` to entries whose `discoveredAt` falls in that ISO week — same
+    `discoveredAt`-driven filtering `isNewTool()` already does, just bucketed
+    by calendar week instead of "within N days of now."
+  - New route `/new/:week` in `App.jsx` (same lazy-loaded tier as `NewTools`,
+    `App.jsx:46`), backed by a `NewToolsWeek.jsx` that is almost line-for-line
+    `NewTools.jsx`'s existing card grid/header markup, parameterized by the
+    frozen week's tool list instead of a rolling cutoff — the same
+    "clone an existing page's shape for a new filter" reuse this file's own
+    still-OPEN graveyard entry already applies to `CategoryLanding.jsx`.
+  - On `/new` itself, below the live rolling list, add a short "Past weeks"
+    link list (most recent 6-8 closed weeks, newest first) so the archive is
+    discoverable without needing to guess a URL.
+  - Add each *closed* week's URL to `public/sitemap.xml` only once that week
+    has fully elapsed (so a committed static file never has to describe a
+    still-changing page) — `/new` itself keeps its existing daily-changefreq
+    entry unchanged.
+  - **What this would NOT include** (kept out to bound the diff): no RSS feed
+    per week — that is the separate, already-logged "RSS feed of newly
+    discovered tools" entry (`BUILT, UNMERGED`, PR #105); no editorial write-up
+    or intro paragraph per week, auto-generated from `discoveredAt` only, same
+    never-fabricate discipline every other content gap in this file applies;
+    no pagination UI across the full historical range in v1 — only the recent-
+    weeks list from `/new`, older weeks stay reachable by direct URL/sitemap/
+    search, not by in-app browsing; no change to `api/alerts-send.js` or the
+    email digest itself — this is the public web-page half only, independent
+    of whichever of the two still-OPEN email entries above ships first.
+- **Build size:** S — one new pure function (unit-testable with `node --test`
+  the same way `isNewTool`/`getNewTools` already are), one new route cloning
+  an existing page's markup, one link list on an existing page, one sitemap-
+  script addition gated on week-closed. No new dependency, no backend, no
+  schema change.
+- **Found:** 2026-11-29 09:07 UTC
