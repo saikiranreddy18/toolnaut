@@ -10280,6 +10280,34 @@ without changing it, logs that in the archive file, not here.** Only append to
   than acted on — fixing `comparisons.js`'s number is a one-line follow-up
   for whoever next touches that file, not part of this gap's scope. Still
   OPEN, still Build size M, still unbuilt.
+- **Deepened 2026-11-29 03:03 UTC — found a real conflict with the sibling
+  "No welcome/onboarding email exists" entry below, re-confirmed against
+  current master:** `ls api/*.js` (excluding `_`-prefixed helpers) is still
+  exactly 11 files today — `account-delete`, `alerts-send`,
+  `alerts-unsubscribe`, `alerts`, `chat`, `create-order`, `entitlement`,
+  `geo`, `metrics`, `razorpay-webhook`, `verify-payment` — so there is
+  exactly **one** function slot left under Vercel Hobby's 12-function cap.
+  This entry's own plan spends it on `api/newsletter-subscribe.js`. The
+  welcome-email entry below independently spends the *same* last slot on
+  `api/welcome-email.js`. Both plans were written and re-verified without
+  reference to each other, and both are still correct in isolation — the
+  conflict only shows up when both are read together, which is why neither
+  entry's own re-verification passes caught it. Whichever of these two ships
+  first will make the other's "last available slot" framing false; the
+  second one to ship cannot add a 12th file without either paying for
+  Vercel Pro or freeing a slot the way `alerts.js` already did once (merging
+  `alerts-status.js` + `alerts-toggle.js` into one file to make room for
+  `account-delete.js`). **Resolution for whichever gap ships second:** apply
+  that exact precedent again instead of inventing a new one — fold the
+  second endpoint into the first ship's file as a second branch (e.g.
+  `api/newsletter-subscribe.js` already distinguishes `POST { email }`
+  create-pending from `GET ?token=` confirm by method; a third branch keyed
+  on an authenticated request with no `email` body field — the welcome-email
+  case, which already insists on reading the address from
+  `getUserFromRequest(req)` rather than trusting the body — slots in as the
+  same file's third case rather than a 12th route). This is a note for
+  whichever feature run picks up the second of these two gaps, not a build
+  itself; no code changed by this note.
 
 ---
 
@@ -10968,6 +10996,17 @@ without changing it, logs that in the archive file, not here.** Only append to
   template. No schema change (the explorers table and its insert-conflict
   signal already exist), no new provider, no new dependency.
 - **Found:** 2026-11-26 00:07 UTC
+- **Deepened 2026-11-29 03:03 UTC — this entry's "last available slot"
+  conflicts with the sibling "No public email capture" entry above, see
+  that entry's own 2026-11-29 note for the full evidence (`ls api/*.js` is
+  11 files either way, confirmed from this same pass).** Short version:
+  only one of these two gaps can claim `api/`'s 12th and final Hobby-plan
+  function slot; whichever ships second should fold into the first ship's
+  file as an extra branch (keyed on "authenticated request, no email in the
+  body" for this entry's case) rather than add a true 12th route, the same
+  way `alerts.js` already merged two routes into one to make room for
+  `account-delete.js`. No code changed by this note — it's a heads-up for
+  whichever feature run reaches for the second of these two gaps.
 
 ---
 
