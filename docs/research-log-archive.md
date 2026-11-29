@@ -7326,3 +7326,49 @@ Two fresh angles by `WebSearch`, both ruled out:
 
 Nothing cleared the bar for a new backlog entry. Not logged to
 `research-backlog.md`. No code change this run beyond this archive entry.
+
+---
+### Research check 2026-11-29 00:03 UTC — no new gap found
+
+CI green on master, radar health OK (706 tools, last publish 6.5h ago,
+inside window), no open `agent-fixable` issues. (Separately noted: the
+Release workflow has failed its last 3 pushes in a row on a tag collision —
+`v0.72.37` already exists as a dangling, unpushed-to-master tag — but this
+is already tracked in open issues #52 and #74, not a new finding, and
+fixing it would mean touching `.github/workflows/release.yml` or the
+`version` field, both off-limits for this run.)
+
+Re-verified "26 real source categories exist, only the 6 broad domain pages
+shipped" (`docs/research-backlog.md`) — the next-stalest OPEN entry by
+last-touch after the two tied-stalest ("Embeddable badge" / "catalog
+re-check") the 15:03 UTC run already covered yesterday with zero drift.
+Re-read every cited file against current `master`: core gap fully intact —
+`CategoryLanding.jsx` still filters only by `t.category === domain` (now
+line 28, was 27) with an uncapped `tools.map()` render (now line 95, was
+94); `App.jsx` still has only the one `/tools/:domain` route (now line 133,
+was 131); `sitemap.xml` still lists exactly the 6 domain URLs, nothing per
+subcategory; `Discover.jsx`'s `PAGE_SIZE = 24` LOAD-MORE pattern (now line
+39) is unchanged and still the reuse target. All `SOURCE_CATEGORIES` counts
+re-summed against current `src/utils/toolsCatalog.js` — unchanged (design
+184, code 137, writing 135, automation 133, data 95). `rolesData.js` /
+`RolesSection.jsx:124` role→domain map is byte-identical to what the entry
+already quotes. `scripts/prerender.mjs`'s `ROUTES` array grew further since
+the 11-21 check (new `/collections/*` entries from an unrelated shipped
+feature) but still lists all 6 `/tools/*` domain pages individually, so the
+11-21 note's "list all 26 new subcategory routes individually, not a
+sample" correction still stands with no further change. Only line-number
+drift, no change to the actual build plan — zero backlog.md edit needed,
+logged here per this file's own rule.
+
+One fresh angle checked and ruled out: whether any directory in this space
+ships the *directory itself* localized into other languages (as opposed to
+tagging tools that do translation/localization). `WebSearch` on
+Futurepedia/There's An AI For That multilingual support found only the
+latter — TAAFT's "multilingual" tag pages list AI translation/dubbing
+tools (KreadoAI, LangGPT, UniDub), not a non-English version of TAAFT's own
+site, and no result showed any directory in this category offering its own
+UI in more than one language. No validated competitor precedent, so this
+doesn't clear the bar as a backlog entry — ruled out, not logged.
+
+Nothing cleared the bar for a new backlog entry. Not logged to
+`research-backlog.md`. No code change this run beyond this archive entry.
