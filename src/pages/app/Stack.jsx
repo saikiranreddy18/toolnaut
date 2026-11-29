@@ -10,7 +10,7 @@ import { getTool, TOOLS, CATEGORY_META } from '../../utils/toolsCatalog'
 import { matchScore, matchReasonShort, fitBand } from '../../utils/matchScore'
 import { loadStack, addToStack, removeFromStack } from '../../state/stackStore'
 import { haptic } from '../../utils/haptics'
-import { encodeStackSlugs } from '../../utils/shareStack'
+import { encodeStackSlugs, stackToMarkdown } from '../../utils/shareStack'
 import { recognisableStarters } from '../../utils/prominence'
 import { recordVisit, weekDots } from '../../state/streakStore'
 import { generateRoadmap } from '../../utils/roadmapGenerator'
@@ -81,6 +81,7 @@ export default function Stack() {
   const [progress, setProgress] = useState(loadProgress)
   const [addedSlugs, setAddedSlugs] = useState(loadStack)
   const [copied, setCopied] = useState(false)
+  const [copiedText, setCopiedText] = useState(false)
 
   const hour = new Date().getHours()
   const period = hour < 5 ? 'night' : hour < 12 ? 'morning' : hour < 18 ? 'afternoon' : 'evening'
@@ -127,6 +128,18 @@ export default function Stack() {
       await navigator.clipboard.writeText(url)
       setCopied(true)
       setTimeout(() => setCopied(false), 1600)
+    } catch { /* clipboard blocked */ }
+  }
+
+  async function copyStackText() {
+    haptic.tap()
+    const slugs = [...(persona?.stack || []).map((t) => t.slug), ...addedSlugs]
+    const url = `${window.location.origin}/s/${encodeStackSlugs(slugs)}`
+    const text = stackToMarkdown(allStackTools, persona, url)
+    try {
+      await navigator.clipboard.writeText(text)
+      setCopiedText(true)
+      setTimeout(() => setCopiedText(false), 1600)
     } catch { /* clipboard blocked */ }
   }
 
@@ -263,12 +276,20 @@ export default function Stack() {
             <h1 className="arcade-heading mt-4 text-4xl sm:text-5xl">{persona.name}</h1>
             <p className="mt-3 font-display text-sm font-bold text-white">{persona.tagline}</p>
           </div>
-          <button
-            onClick={copyShareLink}
-            className="nb-btn dark min-h-11 shrink-0 px-4 py-2 text-xs"
-          >
-            {copied ? '✓ Copied' : '🔗 Share'}
-          </button>
+          <div className="flex shrink-0 flex-col gap-2">
+            <button
+              onClick={copyShareLink}
+              className="nb-btn dark min-h-11 px-4 py-2 text-xs"
+            >
+              {copied ? '✓ Copied' : '🔗 Share'}
+            </button>
+            <button
+              onClick={copyStackText}
+              className="nb-btn dark min-h-11 px-4 py-2 text-xs"
+            >
+              {copiedText ? '✓ Copied' : '📋 Copy as text'}
+            </button>
+          </div>
         </div>
 
         {/* Have you actually done the things that predict you'll come back —
