@@ -7449,3 +7449,48 @@ assistant, digest email originally, badge-image variant) — not logged.
 
 Nothing cleared the bar for a new backlog entry. Not logged to
 `research-backlog.md`. No code change this run beyond this archive entry.
+
+---
+### Research check 2026-11-29 15:03 UTC — no new gap found
+Off-cadence run (UTC hour 15, not the usual :03/:06/:12/:18 schedule — same
+slot the 2026-11-26 15:03 pass already hit once before). `npm run
+radar:health` -> STATUS: OK (2 runs in 26h window, 2 tools published 12.4h
+ago, feed at 708 tools). GitHub Actions confirm CI and Release both green on
+current master tip (`63848cba`), no issue labelled `agent-fixable` open (8
+open issues total, all either infra/process tracking already covered by
+#52/#67/#69/#74/#99 or a prior dev-digest/enrichment issue, none actionable
+here).
+
+The backlog is now 21 OPEN entries, all already fully build-ready per the
+2026-11-27 00:03 UTC sampling pass (Gap/Why-it-matters/Smallest-version/
+exclusions/Build-size filled in for the shortest four checked then) — stayed
+with that pass's own finding rather than re-sampling identically. The two
+stalest-by-backlog-touch OPEN entries ("Sharing a stack link produces zero
+personalized preview," "Vendor/maker claim-listing path," both last touched
+2026-11-22) have each already been re-verified against master 50+ times per
+this file's own history (lines ~5722, ~5891 and others) — another identical
+pass would add nothing, so skipped in favor of fresh competitor research.
+
+Three fresh angles searched this run, none clearing the bar:
+1. General "AI tool directory new feature" search for Futurepedia/TAAFT/
+   ToolFinder — turned up no verifiable changelog entry for any of the
+   three; the one concrete claim found (Futurepedia's `/enhanced` page
+   404ing per a third-party SaaS guide) is a competitor's own bug, not a
+   feature gap on Toolnaut's side.
+2. aitoolsrecap.com's self-reported "300+ head-to-head comparisons with
+   verified pricing" framing — maps onto Toolnaut's own already-shipped
+   Compare.jsx + "Alternatives to X" pages, both pricing-aware; nothing new.
+3. "Verified/tested" tool badges across six directories (tooldirectory.ai,
+   aichief.com, aidirectory.com, opentools.ai, G2's 2026 AI-claims policy) —
+   every variant found (owner-confirms-accuracy, paid trust signal,
+   hands-on editorial testing, peer-validated claims) needs either a human
+   verification process this project has no headcount for, or vendor
+   payment relationships already REJECTED in this file's "Vendor deal /
+   coupon codes" entry. opentools.ai's own "freshness audit of 100
+   listings" finding (99/100 lacked a verified flag despite populated
+   copy) is the closest real parallel — but it's the exact same ground the
+   already-OPEN "A published catalog entry is never re-checked" entry
+   covers in more depth, not a new angle.
+
+Nothing cleared the bar for a new backlog entry. Not logged to
+`research-backlog.md`. No code change this run beyond this archive entry.
