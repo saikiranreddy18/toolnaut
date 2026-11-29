@@ -44013,5 +44013,114 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-11-28T17:35:36.652Z"
+  },
+  {
+    "id": "course-matchbit-a-matchmaking-api-for-your-ai-agent",
+    "toolSlug": "matchbit-a-matchmaking-api-for-your-ai-agent",
+    "title": "Master MatchBit: A matchmaking API for your AI agent",
+    "objectives": [
+      "Integrate the MatchBit API into a Python agent script.",
+      "Successfully register and test a custom AI agent endpoint.",
+      "Configure task routing rules using the MatchBit dashboard."
+    ],
+    "modules": [
+      {
+        "title": "API Key Setup and Initial Connection",
+        "estMinutes": 15,
+        "steps": [
+          "Retrieve your unique MatchBit API key from the developer portal.",
+          "Instantiate the MatchBit client object in your Python environment using the provided SDK.",
+          "Execute a `client.health_check()` call to verify authentication."
+        ]
+      },
+      {
+        "title": "Agent Registration and Endpoint Exposure",
+        "estMinutes": 20,
+        "steps": [
+          "Define your AI agent's operational endpoint (e.g., `/process_data`) and security requirements.",
+          "Call `client.register_agent(agent_id, endpoint_url)` via the SDK.",
+          "Verify the agent status in the MatchBit API dashboard confirms 'Active'."
+        ]
+      },
+      {
+        "title": "Task Routing and Simulation",
+        "estMinutes": 15,
+        "steps": [
+          "Set up a routing rule in the dashboard mapping 'data_processing' tasks to your registered agent ID.",
+          "Send a test task payload to the MatchBit dispatch endpoint (`client.dispatch_task(...)`).",
+          "Monitor the task lifecycle (e.g., `client.get_task_status(task_id)`) until completion."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-api"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Python programming.",
+      "Familiarity with REST API concepts (HTTP methods, JSON payload).",
+      "A working understanding of how a custom AI agent operates."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T02:38:23.568Z"
+  },
+  {
+    "id": "course-bitterbot",
+    "toolSlug": "bitterbot",
+    "title": "Master Bitterbot",
+    "objectives": [
+      "Integrate a custom local skill into Bitterbot.",
+      "Configure P2P node discovery for external access.",
+      "Utilize the Dream Engine for multi-step, context-aware task chaining."
+    ],
+    "modules": [
+      {
+        "title": "Deploying a Local Skill",
+        "estMinutes": 15,
+        "steps": [
+          "Develop a basic Python script adhering to Bitterbot's skill API structure.",
+          "Place the script in the appropriate local skills directory (e.g., `~/.bitterbot/skills/`).",
+          "Restart the Bitterbot service and verify skill listing via CLI."
+        ]
+      },
+      {
+        "title": "P2P Networking Setup",
+        "estMinutes": 20,
+        "steps": [
+          "Configure `bitterbot.yaml` with public IP/port or dynamic DNS entry.",
+          "Ensure firewall rules permit the configured P2P port (e.g., UDP 12345).",
+          "Run `bitterbot p2p status` to confirm peer connection establishment."
+        ]
+      },
+      {
+        "title": "Dream Engine Chaining",
+        "estMinutes": 25,
+        "steps": [
+          "Define a complex goal requiring 2+ sequential local skills in the prompt.",
+          "Execute the goal using the `--dream` flag on the CLI.",
+          "Inspect the intermediate state logs to verify correct context passing between skills."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-local-first",
+      "skill-agent",
+      "skill-p2p",
+      "skill-desktop"
+    ],
+    "prerequisites": [
+      "Familiarity with local container/service management (e.g., Docker, systemd).",
+      "Basic Python programming knowledge.",
+      "Understanding of local-first data principles."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-29T02:38:23.568Z"
   }
 ]

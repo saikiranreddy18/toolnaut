@@ -1434,7 +1434,9 @@
       "agentic-signal",
       "turbotap",
       "voicehook",
-      "agent-desktop-fleet"
+      "agent-desktop-fleet",
+      "matchbit-a-matchmaking-api-for-your-ai-agent",
+      "bitterbot"
     ],
     "courses": [
       "course-headless-tools",
@@ -1818,7 +1820,9 @@
       "course-agentic-signal",
       "course-turbotap",
       "course-voicehook",
-      "course-agent-desktop-fleet"
+      "course-agent-desktop-fleet",
+      "course-matchbit-a-matchmaking-api-for-your-ai-agent",
+      "course-bitterbot"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2543,7 +2547,8 @@
       "gemini-4-argon-is-now-available-for-developers",
       "mozilla-ai-launches-otari-one-api-key-for-every-model",
       "sourcepost",
-      "google-one-tools"
+      "google-one-tools",
+      "matchbit-a-matchmaking-api-for-your-ai-agent"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2567,7 +2572,8 @@
       "course-gemini-4-argon-is-now-available-for-developers",
       "course-mozilla-ai-launches-otari-one-api-key-for-every-model",
       "course-sourcepost",
-      "course-google-one-tools"
+      "course-google-one-tools",
+      "course-matchbit-a-matchmaking-api-for-your-ai-agent"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2722,10 +2728,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "ecdeos"
+      "ecdeos",
+      "bitterbot"
     ],
     "courses": [
-      "course-ecdeos"
+      "course-ecdeos",
+      "course-bitterbot"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5148,7 +5156,8 @@
       "crypto-ai-trading-bot",
       "dashprompts",
       "github",
-      "turbotap"
+      "turbotap",
+      "matchbit-a-matchmaking-api-for-your-ai-agent"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5222,7 +5231,8 @@
       "course-crypto-ai-trading-bot",
       "course-dashprompts",
       "course-github",
-      "course-turbotap"
+      "course-turbotap",
+      "course-matchbit-a-matchmaking-api-for-your-ai-agent"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5322,7 +5332,9 @@
       "ai-coding-agent-tool",
       "github",
       "turbotap",
-      "voicehook"
+      "voicehook",
+      "matchbit-a-matchmaking-api-for-your-ai-agent",
+      "bitterbot"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5356,7 +5368,9 @@
       "course-ai-coding-agent-tool",
       "course-github",
       "course-turbotap",
-      "course-voicehook"
+      "course-voicehook",
+      "course-matchbit-a-matchmaking-api-for-your-ai-agent",
+      "course-bitterbot"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -8570,7 +8584,8 @@
       "checkout-this-open-source-local-first-bioinformatics-ai-desk",
       "kryzz-ai",
       "railcall",
-      "gal"
+      "gal",
+      "bitterbot"
     ],
     "courses": [
       "course-datazen",
@@ -8587,7 +8602,8 @@
       "course-checkout-this-open-source-local-first-bioinformatics-ai-desk",
       "course-kryzz-ai",
       "course-railcall",
-      "course-gal"
+      "course-gal",
+      "course-bitterbot"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -19236,13 +19252,15 @@
       "kaflow-search",
       "redcat-an-open-source-ai-agent-for-your-desktop",
       "animama",
-      "agent-desktop-fleet"
+      "agent-desktop-fleet",
+      "bitterbot"
     ],
     "courses": [
       "course-kaflow-search",
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
       "course-animama",
-      "course-agent-desktop-fleet"
+      "course-agent-desktop-fleet",
+      "course-bitterbot"
     ],
     "updatedAt": "2026-09-16T14:13:20.724Z"
   },
