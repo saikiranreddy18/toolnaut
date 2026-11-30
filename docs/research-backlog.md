@@ -11814,7 +11814,27 @@ without changing it, logs that in the archive file, not here.** Only append to
 ---
 
 ### `/new` is a rolling 30-day window, not an archive — nothing about "new tools this week" ever gets a permalink
-- **Status:** OPEN
+- **Status:** SHIPPED 2f2fefa — built exactly as scoped below: `isoWeekKey()`,
+  `weekStartIso()`, `getToolsForWeek()` and `getClosedWeeks()` added to
+  `src/utils/newTools.js`; `src/pages/NewToolsWeek.jsx` clones `NewTools.jsx`'s
+  card grid parameterized by a frozen ISO week instead of a rolling cutoff;
+  new route `/new/:week` in `App.jsx`; a "Past weeks" pill list (8 most
+  recent closed weeks) added below `/new`'s live grid; `scripts/
+  stamp-sitemap.mjs` now also calls a new `addWeeklyArchiveUrls()` in
+  `freshness.js` that adds one `changefreq=never` `<url>` per closed week to
+  `dist/sitemap.xml`, dated by that week's newest `discoveredAt` — verified
+  in the build log: 10 weekly-archive URLs added alongside the existing 7
+  lastmod stamps, none duplicated by `gen-tool-pages.mjs`'s later append.
+  `/new/2024-W01` (a week with zero tools) added to `scripts/smoke.mjs` to
+  cover the empty-week degrade path. 16 new/extended tests across
+  `test/new-tools.test.mjs` (new) and `test/freshness.test.mjs`, all passing
+  alongside the full 365-test app+radar suite. Verified live in a headless
+  browser: `/new` shows 8 dated week pills, each linking to a populated
+  archive page (e.g. "23 Nov 2026 – 29 Nov 2026", 59 tools) with the right
+  title, date range and grid. Build, smoke (29 routes incl. the two new
+  ones) and a real browser check all clean. **Visible on the live site
+  immediately** — pure client-side React + a build-time sitemap addition,
+  no backend/radar dependency, deploys straight from this push.
 - **Seen in:** a real, dated pattern this category's own leading directory
   runs today — FutureTools.io publishes a paginated newsletter archive
   (`futuretools.io/newsletter/archive`, confirmed live pages 25-29 this run)

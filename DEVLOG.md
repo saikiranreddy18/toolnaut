@@ -9,6 +9,55 @@ shipped, and what is queued next. The ranked gap list itself lives in
 
 ---
 
+## 2026-11-30
+
+**Radar health:** `OK` — 2 runs in the last 26h window, 2 tools published in
+the most recent run (02:57 UTC, 15.3h before this write-up), feed now at 716
+published tools. `npm run radar:health` exits 0, no NO-PUBLISH/NO-SOURCE
+symptoms. CI was green on master and no open `agent-fixable` issues at the
+start of this run, so the feature run proceeded with no urgent work ahead of
+it.
+
+**Researched today:** three hourly passes (00:03, 06:03, 12:03 UTC) all
+re-verified the backlog's stalest OPEN entry and found zero drift (one fixed
+a migration-number citation drifted across three entries) — nothing new
+logged today. The gap this run drained was itself logged yesterday at 09:07
+UTC: `/new`'s rolling 30-day window has no per-week permalink, unlike
+FutureTools.io's dated newsletter archive, and it had already been deepened
+to a buildable S-sized spec.
+
+**Shipped today:** **`2f2fefa`** — permanent weekly archive pages at
+`/new/:week`. `isoWeekKey()`/`getToolsForWeek()`/`getClosedWeeks()` in
+`src/utils/newTools.js` bucket radar-discovered tools by ISO-8601 week;
+`NewToolsWeek.jsx` clones `NewTools.jsx`'s card grid for one frozen week
+instead of a rolling cutoff; `/new` now lists the 8 most recent closed weeks
+as dated pills below its live grid. `scripts/stamp-sitemap.mjs` gained a
+second pass (`addWeeklyArchiveUrls()`) that adds one `changefreq=never`
+sitemap entry per closed week, dated by that week's newest `discoveredAt` —
+never the build time, same discipline the existing lastmod stamping already
+follows. Chosen over the other build-ready-ish OPEN gaps (price-change
+detection, dormant-user win-back email, public email capture, weekly
+trending tools) because it was the only one with zero backend/Vercel-function
+dependency this run could verify end-to-end — those all still need the
+email-capture/welcome-email function-slot conflict resolved first, or a
+Supabase table that doesn't exist yet. 16 new/extended tests across
+`test/new-tools.test.mjs` (new) and `test/freshness.test.mjs`. All 365
+app+radar tests pass, build confirms 10 weekly-archive sitemap URLs written
+without colliding with `gen-tool-pages.mjs`'s later sitemap append, smoke
+covers both `/new` and an empty-week URL cleanly, and a real headless-browser
+check confirmed the "Past weeks" pills render and link to correctly dated,
+populated archive pages. **Visible on the live site immediately** —
+pure client-side React plus a build-time sitemap addition, no backend/radar
+dependency, deploys straight from this push.
+
+**Queued next:** the email-capture/welcome-email function-slot conflict
+still blocks both of those OPEN gaps; price-change detection and the
+weekly-trending-tools Pro-tier promise are the next backend-free-ish
+candidates worth a closer look; dormant-user win-back email remains the
+most-aged backend-dependent entry still OPEN.
+
+---
+
 ## 2026-11-29
 
 **Radar health:** `OK` — 3 runs in the last 26h window, 6 tools published in

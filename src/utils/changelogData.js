@@ -7,6 +7,11 @@
 // SHIPPED — pulled from that day's real commit, not invented.
 export const CHANGELOG = [
   {
+    date: '2026-11-30',
+    title: 'New tools get a permanent weekly page',
+    body: "\"New AI tools\" used to be a rolling 30-day list that quietly dropped each tool a month after it was found, so a link to it went stale. It now also archives every past week at its own permanent address, linked from a \"Past weeks\" list at the bottom of the page.",
+  },
+  {
     date: '2026-11-29',
     title: 'Copy your stack as plain text',
     body: "Your Stack page now has a \"Copy as text\" button next to the share link — it copies a plain-text, Markdown-formatted list of your tools, ready to paste into a resume bullet, a Notion page, or a Slack message, no browser required to read it.",
