@@ -7345,6 +7345,14 @@ without changing it, logs that in the archive file, not here.** Only append to
   since it's a per-item number sitting next to one product rather than a
   site-wide leaderboard. Doesn't change the build — just a sharper citation
   for why a per-tool count (not a ranking) is the right shape to ship first.
+- **Re-verified 2026-11-30 03:04 UTC:** one more migration-numbering drift
+  since the last check — `supabase/migrations/0011_referrals.sql` now exists
+  (the referral-loop gap shipped `ffe5964`), so the next free migration
+  number for this entry's proposed function is **0012**, not 0011. Everything
+  else re-checked and unchanged: `grep -rn "tool_stack_counts|trending"
+  supabase/ src/` still zero hits, `sync.js`'s delete-then-reinsert shape and
+  line citations are unchanged, nothing else drifted. Still OPEN, Build size
+  unchanged, plan still buildable.
 
 ---
 
@@ -9095,7 +9103,18 @@ without changing it, logs that in the archive file, not here.** Only append to
     this second, right after a sibling gap that's also still open" is
     stronger, more current evidence than this entry had on any prior pass,
     and worth weighing heavily the next time a feature run scans this file
-    for the highest-value OPEN gap to build. — the single highest-intent SEO page type in this category, entirely missing
+    for the highest-value OPEN gap to build.
+- **Re-verified 2026-11-30 03:04 UTC:** `supabase/migrations/0011_referrals.sql`
+  now exists (referral-loop gap shipped `ffe5964`), so the next free migration
+  number for this entry's proposed table is **0012**, not 0011. `api/` still
+  holds exactly 11 non-underscore functions — the referral gap reused
+  `entitlement.js` rather than adding a route, so the one free function slot
+  this entry's plan depends on is still free. Nothing else drifted. Still
+  OPEN, Build size S/M.
+
+---
+
+### No "Toolnaut vs [competitor]" comparison pages — the single highest-intent SEO page type in this category, entirely missing
 - **Status:** SHIPPED 83805fc — built exactly as scoped below:
   `src/content/comparisons.js` (2 hand-verified competitor entries — There's An
   AI For That, Futurepedia), `src/pages/CompareCompetitor.jsx` + `/vs/:slug`
@@ -9488,6 +9507,12 @@ without changing it, logs that in the archive file, not here.** Only append to
   from a real user, the same fabrication risk this entry exists to avoid.
   Not logged, doesn't change the plan. Still OPEN, still Build size M,
   still unbuilt.
+- **Re-verified 2026-11-30 03:04 UTC:** `supabase/migrations/0011_referrals.sql`
+  now exists (referral-loop gap shipped `ffe5964`), so the next free
+  migration number is `0012`, not `0011` — this entry itself still names no
+  specific number, so nothing in its plan needs correcting, just the fact.
+  `grep -rni "testimonial|review quote|case stud|social proof|Trustpilot"
+  src/` still zero hits. Nothing else drifted. Still OPEN, still Build size M.
 
 ---
 
@@ -11519,6 +11544,14 @@ without changing it, logs that in the archive file, not here.** Only append to
   variant reusing the existing template function and send/stamp pattern.
   No new dependency, no new provider, no new function or cron slot.
 - **Found:** 2026-11-27 12:07 UTC
+- **Re-verified 2026-11-30 03:04 UTC:** this entry's own plan names its new
+  migration `0011_winback.sql` — that number is now taken. The sibling
+  referral-loop gap shipped since this entry was found
+  (`supabase/migrations/0011_referrals.sql`, commit `ffe5964`), so building
+  this as scoped must use **`0012_winback.sql`**, not 0011. `api/alerts-
+  send.js:96`'s early-return line and `account-delete.js:167`'s admin-API
+  fetch shape are both still byte-identical, so the rest of the plan is
+  unaffected. Still OPEN, Build size M.
 
 ---
 
