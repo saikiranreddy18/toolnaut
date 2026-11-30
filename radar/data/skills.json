@@ -904,7 +904,8 @@
       "old-photo-life",
       "game-settings-optimizer",
       "slides-maker-x",
-      "codesignflo"
+      "codesignflo",
+      "ai-video-generator"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -970,7 +971,8 @@
       "course-old-photo-life",
       "course-game-settings-optimizer",
       "course-slides-maker-x",
-      "course-codesignflo"
+      "course-codesignflo",
+      "course-ai-video-generator"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2803,11 +2805,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "ecdeos",
-      "loss-a-tiny-satire-about-ai-progress"
+      "loss-a-tiny-satire-about-ai-progress",
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "courses": [
       "course-ecdeos",
-      "course-loss-a-tiny-satire-about-ai-progress"
+      "course-loss-a-tiny-satire-about-ai-progress",
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -2864,7 +2868,8 @@
       "gostudioai",
       "subtitles-studio-ai",
       "clip-cutter-ai",
-      "vegas-pro-edition"
+      "vegas-pro-edition",
+      "ai-video-generator"
     ],
     "courses": [
       "course-canvasformusic",
@@ -2884,7 +2889,8 @@
       "course-gostudioai",
       "course-subtitles-studio-ai",
       "course-clip-cutter-ai",
-      "course-vegas-pro-edition"
+      "course-vegas-pro-edition",
+      "course-ai-video-generator"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3507,7 +3513,8 @@
       "relic",
       "prompt-upgrader",
       "humanizer-and-ai-text-detection-tools",
-      "subtitles-studio-ai"
+      "subtitles-studio-ai",
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3545,7 +3552,8 @@
       "course-relic",
       "course-prompt-upgrader",
       "course-humanizer-and-ai-text-detection-tools",
-      "course-subtitles-studio-ai"
+      "course-subtitles-studio-ai",
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5181,7 +5189,9 @@
       "open-source-ai-tools-for-extracting-urls",
       "tradegate",
       "openbot-run-a-team-of-ai-agents-on-your-computer",
-      "ril"
+      "ril",
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "ai-video-generator"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5260,7 +5270,9 @@
       "course-open-source-ai-tools-for-extracting-urls",
       "course-tradegate",
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
-      "course-ril"
+      "course-ril",
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "course-ai-video-generator"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -19455,10 +19467,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "openai-expands-chatgpt-ads-with-sponsored-agents"
+      "openai-expands-chatgpt-ads-with-sponsored-agents",
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "courses": [
-      "course-openai-expands-chatgpt-ads-with-sponsored-agents"
+      "course-openai-expands-chatgpt-ads-with-sponsored-agents",
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
     ],
     "updatedAt": "2026-09-16T14:13:20.724Z"
   },
@@ -26604,5 +26618,44 @@
       "course-ril"
     ],
     "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "skill-groq",
+    "name": "groq",
+    "domain": "writing",
+    "level": "beginner",
+    "toolsTeaching": [
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+    ],
+    "courses": [
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+    ],
+    "updatedAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "id": "skill-uncensored",
+    "name": "uncensored",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ai-video-generator"
+    ],
+    "courses": [
+      "course-ai-video-generator"
+    ],
+    "updatedAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "id": "skill-generation",
+    "name": "generation",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ai-video-generator"
+    ],
+    "courses": [
+      "course-ai-video-generator"
+    ],
+    "updatedAt": "2026-11-30T02:57:29.184Z"
   }
 ]

@@ -16935,5 +16935,51 @@
       "verification"
     ],
     "discoveredAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "slug": "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+    "name": "New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+    "category": "writing",
+    "sourceCategory": "LLMs & Chatbots",
+    "price": "free",
+    "pricing": "Free API access",
+    "level": "beginner",
+    "blurb": "A free AI web interface utilizing Groq API for ChatGPT-like interactions.",
+    "audience": "Casual AI users",
+    "dev": "fleyaiweb",
+    "year": 2026,
+    "website": "https://fleyaiweb.netlify.app",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "chatgpt",
+      "groq",
+      "ai",
+      "web"
+    ],
+    "discoveredAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "slug": "ai-video-generator",
+    "name": "ai-video-generator",
+    "category": "design",
+    "sourceCategory": "Video Generation & Avatars",
+    "price": "free",
+    "pricing": "Free to use",
+    "level": "intermediate",
+    "blurb": "AI tool for generating uncensored images and videos.",
+    "audience": "Creative users",
+    "dev": "TheaterKeeper",
+    "year": 2026,
+    "website": "https://github.com/TheaterKeeper/ai-video-generator",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "video",
+      "ai",
+      "uncensored",
+      "generation"
+    ],
+    "discoveredAt": "2026-11-30T02:57:29.184Z"
   }
 ]

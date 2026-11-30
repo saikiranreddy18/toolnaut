@@ -36392,5 +36392,63 @@
     "enrichedBy": "fallback:rules",
     "lifecycle": "in_review",
     "version": 1
+  },
+  {
+    "slug": "pipeline-parallelism-for-prefill-in-the-agentic-era",
+    "name": "Pipeline Parallelism for Prefill in the Agentic Era",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Pipeline Parallelism for Prefill in the Agentic Era",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://inferact.ai/news/pipeline-parallelism-in-agentic-era",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation",
+      "agent"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50693917",
+    "discoveredAt": "2026-11-30T02:57:29.184Z",
+    "updatedAt": "2026-11-30T02:57:29.184Z",
+    "contentHash": "0f1a614b8ab0a5e9",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
+  },
+  {
+    "slug": "only-1-in-500-visitors-is-an-ai-agent-so-far",
+    "name": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://www.quantable.com/analytics/how-much-agentic-traffic/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation",
+      "agent"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50691666",
+    "discoveredAt": "2026-11-30T02:57:29.184Z",
+    "updatedAt": "2026-11-30T02:57:29.184Z",
+    "contentHash": "bc4349d816e15710",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
   }
 ]

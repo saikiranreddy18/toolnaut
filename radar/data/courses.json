@@ -44434,5 +44434,108 @@
     "generatedBy": "fallback:template",
     "version": 1,
     "updatedAt": "2026-11-29T17:54:41.923Z"
+  },
+  {
+    "id": "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+    "toolSlug": "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+    "title": "Master New Chat-GPT AI FLEY Cool AI Web Free Groq API",
+    "objectives": [
+      "Access the free Groq AI web interface.",
+      "Send a simple text prompt to the AI.",
+      "Review the AI's generated response."
+    ],
+    "modules": [
+      {
+        "title": "First Access and Login",
+        "estMinutes": 5,
+        "steps": [
+          "Navigate to the designated free Groq AI web interface URL.",
+          "Complete any required initial sign-up or login process."
+        ]
+      },
+      {
+        "title": "Sending Your First Prompt",
+        "estMinutes": 5,
+        "steps": [
+          "Locate the primary input text box.",
+          "Type a simple query (e.g., 'What is a black hole?').",
+          "Click the 'Send' or 'Enter' key to submit."
+        ]
+      },
+      {
+        "title": "Reviewing Output",
+        "estMinutes": 3,
+        "steps": [
+          "Wait for the AI response to fully render in the chat window.",
+          "Read the generated answer to confirm functionality."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-chatgpt",
+      "skill-groq",
+      "skill-ai",
+      "skill-web"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "id": "course-ai-video-generator",
+    "toolSlug": "ai-video-generator",
+    "title": "Master ai-video-generator",
+    "objectives": [
+      "Master prompt chaining for complex video sequences",
+      "Implement style consistency across generated clips",
+      "Efficiently edit and refine AI output using post-production tools"
+    ],
+    "modules": [
+      {
+        "title": "Advanced Prompting for Narrative Flow",
+        "estMinutes": 15,
+        "steps": [
+          "Develop a 5-step scene breakdown document for your desired video.",
+          "Use negative prompting to strictly exclude unwanted content elements.",
+          "Test prompt chaining by linking Scene 1 output parameters to Scene 2 input."
+        ]
+      },
+      {
+        "title": "Style Locking and Seed Control",
+        "estMinutes": 12,
+        "steps": [
+          "Lock a base seed number after achieving a desired aesthetic result.",
+          "Apply the locked seed while iterating on only the prompt keywords, not the style descriptor.",
+          "Utilize style reference uploads for consistent character/environment design."
+        ]
+      },
+      {
+        "title": "Output Refinement Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Export generated clips as high-bitrate sequences (e.g., ProRes, DNxHR).",
+          "Import clips into DaVinci Resolve (or equivalent) for continuity checks.",
+          "Apply subtle color grading and temporal stabilization to smooth AI artifacts."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-video",
+      "skill-ai",
+      "skill-uncensored",
+      "skill-generation"
+    ],
+    "prerequisites": [
+      "Basic proficiency in text prompting (e.g., describing a scene)",
+      "Familiarity with video editing software interface (e.g., timeline basics)"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T02:57:29.184Z"
   }
 ]
