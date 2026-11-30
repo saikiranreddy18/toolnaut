@@ -8753,6 +8753,60 @@ without changing it, logs that in the archive file, not here.** Only append to
   backlog entry itself), so `npm run build`/`npm run smoke` were not re-run;
   nothing in this commit touches build output or runtime behavior.
 
+- **Re-verified 2026-11-30 15:03 UTC — true stalest OPEN entry again (8 days
+  since the 11-22 check; every other real OPEN entry in this file has a note
+  dated 11-24 or later).** Every citation re-checked against current
+  `master`, zero drift in substance, two small line-number corrections from
+  unrelated growth elsewhere: `head.js` is still 95 lines with zero
+  `og:image`/`twitter:image` hits; no `middleware.js` exists at the repo root
+  or anywhere in the repo; every `api/*.js` file is still a plain
+  `export default function handler(req, res)` Vercel Node function (checked
+  `api/geo.js` and `api/razorpay-webhook.js` — the latter's own `export const
+  config = { api: { bodyParser: false } }` is Node body-parsing config, not
+  Edge Runtime, so the "zero Edge Runtime precedent" claim still holds);
+  `vercel.json`'s catch-all rewrite to `/_shell.html` is unchanged
+  (`vercel.json:43`); `shareStack.js`'s `encodeStackSlugs`/`decodeStackSlugs`
+  and `toolsCatalog.js`'s `getTool()` are byte-for-byte unchanged, still pure
+  (grepped for `localStorage`/`window.` — zero hits). Two citations moved:
+  `SharedStack.jsx`'s header comment explaining why `/s/:slugs` isn't
+  prerendered is now `:21-25` (was `:20-24` — one earlier line was added
+  elsewhere in the file), and `prerender.mjs`'s `ROUTES` array is now
+  `:42-72` (was `:43-61`) — it grew by three real entries since the last
+  check (`/mcp-servers`, `/vs/theres-an-ai-for-that`, `/vs/futurepedia`, all
+  from gaps this file already tracks as SHIPPED), confirming the array is
+  still a fixed, enumerable list and the `/s/:slug*` problem (unbounded,
+  per-link content) is still categorically different from every route on it.
+  Both corrected above. Still OPEN, still Build size M, no change to scope.
+
+  Two fresh `WebSearch` queries tried, per the "deepen before you add" rule:
+  a search for 2026 share/personalization feature announcements from
+  Futurepedia, TAAFT or ToolFinder surfaced nothing from any of the three —
+  only generic TAAFT listing pages and unrelated per-tool features, no
+  directory-level sharing or preview work from any of them. A second search
+  for current Vercel Edge Middleware / dynamic `og:image` practice surfaced
+  one genuinely new, relevant data point: a 2026 Next.js-era source notes OG
+  generation is "no longer restricted to the Edge runtime" and Vercel's own
+  docs now lean on the `opengraph-image` file convention (Next-specific, not
+  applicable here) or a plain Vercel Function rather than UA-gated Edge
+  Middleware — and multiple sources describe crawler routing as a common
+  blog pattern (one, title alone confirms the exact shape of this gap: "how
+  we serve dynamic OpenGraph previews on a pure Vite SPA without Next.js" —
+  full text 403'd on fetch, Medium paywall) but not something an authoritative
+  current Vercel guide itself recommends. This refines, doesn't overturn, the
+  existing plan: Edge Middleware UA-matching is still the right shape for a
+  non-Next Vite SPA like this one (no file-convention equivalent exists
+  outside Next.js), but the builder should route the matched request to a
+  plain static HTML response (what this entry already scopes) rather than
+  reach for `@vercel/og` image generation, which every source frames as the
+  Next.js-only path. No change to Build size or scope — this was already
+  excluded under "What this would NOT include." Nothing else from either
+  search changes the plan.
+
+  Ran `npm test` (356/356) directly against current `master` — clean. This
+  was a docs-only research pass (no `src/`/`radar/`/`api/` edit beyond the
+  backlog entry itself), so `npm run build`/`npm run smoke` were not re-run;
+  nothing in this commit touches build output or runtime behavior.
+
 ### The Spend Audit shipped fully working this morning — every page that tells a visitor what Pro buys still says it doesn't exist
 - **Status:** SHIPPED b7f87af — built exactly as scoped below: `capabilityMatrix.js`
   gained the one new `Spend audit` row (free = health score + total spend,
