@@ -257,7 +257,10 @@
       "dev-mem",
       "codesignflo",
       "mcp-superassistant-g",
-      "ai-coding-agent-tool"
+      "ai-coding-agent-tool",
+      "multica-shared-task-board-for-people-and-coding-agents",
+      "mergelock",
+      "mash"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -512,7 +515,10 @@
       "course-dev-mem",
       "course-codesignflo",
       "course-mcp-superassistant-g",
-      "course-ai-coding-agent-tool"
+      "course-ai-coding-agent-tool",
+      "course-multica-shared-task-board-for-people-and-coding-agents",
+      "course-mergelock",
+      "course-mash"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -905,7 +911,10 @@
       "game-settings-optimizer",
       "slides-maker-x",
       "codesignflo",
-      "ai-video-generator"
+      "ai-video-generator",
+      "topaz-studio",
+      "mem-ai-labs",
+      "nvidia-omniverse-create"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -972,7 +981,10 @@
       "course-game-settings-optimizer",
       "course-slides-maker-x",
       "course-codesignflo",
-      "course-ai-video-generator"
+      "course-ai-video-generator",
+      "course-topaz-studio",
+      "course-mem-ai-labs",
+      "course-nvidia-omniverse-create"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1443,7 +1455,11 @@
       "tradegate",
       "bunshin",
       "openbot-run-a-team-of-ai-agents-on-your-computer",
-      "ril"
+      "ril",
+      "cubebot",
+      "hisn-fortress",
+      "aviran",
+      "multica-shared-task-board-for-people-and-coding-agents"
     ],
     "courses": [
       "course-headless-tools",
@@ -1834,7 +1850,11 @@
       "course-tradegate",
       "course-bunshin",
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
-      "course-ril"
+      "course-ril",
+      "course-cubebot",
+      "course-hisn-fortress",
+      "course-aviran",
+      "course-multica-shared-task-board-for-people-and-coding-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2062,7 +2082,8 @@
       "flowmaps",
       "codesignflo",
       "fleetlayer",
-      "bunshin"
+      "bunshin",
+      "multica-shared-task-board-for-people-and-coding-agents"
     ],
     "courses": [
       "course-headless-tools",
@@ -2268,7 +2289,8 @@
       "course-flowmaps",
       "course-codesignflo",
       "course-fleetlayer",
-      "course-bunshin"
+      "course-bunshin",
+      "course-multica-shared-task-board-for-people-and-coding-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2388,7 +2410,8 @@
       "aether",
       "claude-code-unlimited",
       "simplellmchat",
-      "agent-harness"
+      "agent-harness",
+      "cubebot"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2458,7 +2481,8 @@
       "course-aether",
       "course-claude-code-unlimited",
       "course-simplellmchat",
-      "course-agent-harness"
+      "course-agent-harness",
+      "course-cubebot"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2504,7 +2528,9 @@
       "verfy",
       "agentbadge",
       "ai-coding-agent-tool",
-      "voicehook"
+      "voicehook",
+      "multica-shared-task-board-for-people-and-coding-agents",
+      "mergelock"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2530,7 +2556,9 @@
       "course-verfy",
       "course-agentbadge",
       "course-ai-coding-agent-tool",
-      "course-voicehook"
+      "course-voicehook",
+      "course-multica-shared-task-board-for-people-and-coding-agents",
+      "course-mergelock"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3114,12 +3142,14 @@
     "toolsTeaching": [
       "a-daily-cartoon-contest-between-ai-models-judged-blind",
       "doodle-ai-open-source-photo-to-doodle-avatar-generator",
-      "portraitdesk"
+      "portraitdesk",
+      "mem-ai-labs"
     ],
     "courses": [
       "course-a-daily-cartoon-contest-between-ai-models-judged-blind",
       "course-doodle-ai-open-source-photo-to-doodle-avatar-generator",
-      "course-portraitdesk"
+      "course-portraitdesk",
+      "course-mem-ai-labs"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3451,7 +3481,8 @@
       "squidbrake",
       "langgraph-harness",
       "talorys",
-      "lightweight-self-hosted-web-analytics-app"
+      "lightweight-self-hosted-web-analytics-app",
+      "cubebot"
     ],
     "courses": [
       "course-hermes-agent",
@@ -3468,7 +3499,8 @@
       "course-squidbrake",
       "course-langgraph-harness",
       "course-talorys",
-      "course-lightweight-self-hosted-web-analytics-app"
+      "course-lightweight-self-hosted-web-analytics-app",
+      "course-cubebot"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3514,7 +3546,9 @@
       "prompt-upgrader",
       "humanizer-and-ai-text-detection-tools",
       "subtitles-studio-ai",
-      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "superscore",
+      "mem-ai-labs"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3553,7 +3587,9 @@
       "course-prompt-upgrader",
       "course-humanizer-and-ai-text-detection-tools",
       "course-subtitles-studio-ai",
-      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "course-superscore",
+      "course-mem-ai-labs"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4158,7 +4194,8 @@
       "agentic-signal",
       "agent-desktop-fleet",
       "opentimeline",
-      "openbot-run-a-team-of-ai-agents-on-your-computer"
+      "openbot-run-a-team-of-ai-agents-on-your-computer",
+      "hisn-fortress"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4235,7 +4272,8 @@
       "course-agentic-signal",
       "course-agent-desktop-fleet",
       "course-opentimeline",
-      "course-openbot-run-a-team-of-ai-agents-on-your-computer"
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer",
+      "course-hisn-fortress"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4739,7 +4777,8 @@
       "emulate-ai",
       "openwants",
       "nihil",
-      "intrusiveai"
+      "intrusiveai",
+      "nvidia-omniverse-create"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -4751,7 +4790,8 @@
       "course-emulate-ai",
       "course-openwants",
       "course-nihil",
-      "course-intrusiveai"
+      "course-intrusiveai",
+      "course-nvidia-omniverse-create"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5191,7 +5231,11 @@
       "openbot-run-a-team-of-ai-agents-on-your-computer",
       "ril",
       "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
-      "ai-video-generator"
+      "ai-video-generator",
+      "cubebot",
+      "aviran",
+      "mash",
+      "topaz-studio"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5272,7 +5316,11 @@
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
       "course-ril",
       "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
-      "course-ai-video-generator"
+      "course-ai-video-generator",
+      "course-cubebot",
+      "course-aviran",
+      "course-mash",
+      "course-topaz-studio"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5376,7 +5424,9 @@
       "matchbit-a-matchmaking-api-for-your-ai-agent",
       "bitterbot",
       "tradegate",
-      "ril"
+      "ril",
+      "cubebot",
+      "mash"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5414,7 +5464,9 @@
       "course-matchbit-a-matchmaking-api-for-your-ai-agent",
       "course-bitterbot",
       "course-tradegate",
-      "course-ril"
+      "course-ril",
+      "course-cubebot",
+      "course-mash"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6192,7 +6244,8 @@
       "spens-sandboxed-observable-coding-agents",
       "nvidia-openshell-safe-private-runtime-for-autonomous-ai-agen",
       "stateful-linux-microvms-for-coding-agents",
-      "vmpal"
+      "vmpal",
+      "hisn-fortress"
     ],
     "courses": [
       "course-a-benchmark-for-safely-measuring-container-breakout-capabili",
@@ -6203,7 +6256,8 @@
       "course-spens-sandboxed-observable-coding-agents",
       "course-nvidia-openshell-safe-private-runtime-for-autonomous-ai-agen",
       "course-stateful-linux-microvms-for-coding-agents",
-      "course-vmpal"
+      "course-vmpal",
+      "course-hisn-fortress"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7806,12 +7860,14 @@
     "toolsTeaching": [
       "clipdrop-desktop-clipdrop-ai-tools-2026",
       "luminar-ai",
-      "lightroom-for-windows-and-macos"
+      "lightroom-for-windows-and-macos",
+      "topaz-studio"
     ],
     "courses": [
       "course-clipdrop-desktop-clipdrop-ai-tools-2026",
       "course-luminar-ai",
-      "course-lightroom-for-windows-and-macos"
+      "course-lightroom-for-windows-and-macos",
+      "course-topaz-studio"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -8508,11 +8564,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "ai-agent-guardrails-dont-work-safer-platforms-do",
-      "execution-gating-and-micro-rollbacks-for-ai-agents"
+      "execution-gating-and-micro-rollbacks-for-ai-agents",
+      "mergelock"
     ],
     "courses": [
       "course-ai-agent-guardrails-dont-work-safer-platforms-do",
-      "course-execution-gating-and-micro-rollbacks-for-ai-agents"
+      "course-execution-gating-and-micro-rollbacks-for-ai-agents",
+      "course-mergelock"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -8841,12 +8899,14 @@
     "toolsTeaching": [
       "obsessing-over-ai-agent-harnesses",
       "sokit",
-      "nine"
+      "nine",
+      "mash"
     ],
     "courses": [
       "course-obsessing-over-ai-agent-harnesses",
       "course-sokit",
-      "course-nine"
+      "course-nine",
+      "course-mash"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -9104,14 +9164,16 @@
       "kiso",
       "compilrdev-studio",
       "where-every-ai-coding-tool-keeps-its-config",
-      "check-how-readable-your-docs-are-to-ai-agents"
+      "check-how-readable-your-docs-are-to-ai-agents",
+      "aviran"
     ],
     "courses": [
       "course-documentationaimd",
       "course-kiso",
       "course-compilrdev-studio",
       "course-where-every-ai-coding-tool-keeps-its-config",
-      "course-check-how-readable-your-docs-are-to-ai-agents"
+      "course-check-how-readable-your-docs-are-to-ai-agents",
+      "course-aviran"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -9793,10 +9855,12 @@
     "domain": "design",
     "level": "beginner",
     "toolsTeaching": [
-      "ai-old-video-restoration-tool"
+      "ai-old-video-restoration-tool",
+      "mem-ai-labs"
     ],
     "courses": [
-      "course-ai-old-video-restoration-tool"
+      "course-ai-old-video-restoration-tool",
+      "course-mem-ai-labs"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -10766,7 +10830,8 @@
       "growthengineer",
       "marketing-agent-for-founders",
       "emelyn-your-ai-social-media-manager",
-      "emelyn"
+      "emelyn",
+      "superscore"
     ],
     "courses": [
       "course-octoloops",
@@ -10779,7 +10844,8 @@
       "course-growthengineer",
       "course-marketing-agent-for-founders",
       "course-emelyn-your-ai-social-media-manager",
-      "course-emelyn"
+      "course-emelyn",
+      "course-superscore"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -13125,13 +13191,15 @@
       "airuncode",
       "made-an-open-source-lego-ai-generator",
       "substance-3d-sampler-win",
-      "animama"
+      "animama",
+      "nvidia-omniverse-create"
     ],
     "courses": [
       "course-airuncode",
       "course-made-an-open-source-lego-ai-generator",
       "course-substance-3d-sampler-win",
-      "course-animama"
+      "course-animama",
+      "course-nvidia-omniverse-create"
     ],
     "updatedAt": "2026-09-04T23:20:31.711Z"
   },
@@ -14303,7 +14371,8 @@
       "semrush-ai-tool",
       "hosted-mcp-server-for-google-search-console",
       "seodatadev-11-free-search-data-for-ai-agents",
-      "proofsource-find-where-ai-leaves-you-out-and-fix-it"
+      "proofsource-find-where-ai-leaves-you-out-and-fix-it",
+      "superscore"
     ],
     "courses": [
       "course-awesome-geo-tools",
@@ -14312,7 +14381,8 @@
       "course-semrush-ai-tool",
       "course-hosted-mcp-server-for-google-search-console",
       "course-seodatadev-11-free-search-data-for-ai-agents",
-      "course-proofsource-find-where-ai-leaves-you-out-and-fix-it"
+      "course-proofsource-find-where-ai-leaves-you-out-and-fix-it",
+      "course-superscore"
     ],
     "updatedAt": "2026-09-07T15:05:03.707Z"
   },
@@ -20055,10 +20125,12 @@
     "domain": "learning",
     "level": "intermediate",
     "toolsTeaching": [
-      "openai-discloses-six-new-ai-safety-incidents"
+      "openai-discloses-six-new-ai-safety-incidents",
+      "mergelock"
     ],
     "courses": [
-      "course-openai-discloses-six-new-ai-safety-incidents"
+      "course-openai-discloses-six-new-ai-safety-incidents",
+      "course-mergelock"
     ],
     "updatedAt": "2026-09-17T14:18:56.690Z"
   },
@@ -25917,10 +25989,12 @@
     "domain": "design",
     "level": "intermediate",
     "toolsTeaching": [
-      "luminar-ai"
+      "luminar-ai",
+      "topaz-studio"
     ],
     "courses": [
-      "course-luminar-ai"
+      "course-luminar-ai",
+      "course-topaz-studio"
     ],
     "updatedAt": "2026-11-25T04:35:53.480Z"
   },
@@ -26657,5 +26731,187 @@
       "course-ai-video-generator"
     ],
     "updatedAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "id": "skill-rootless",
+    "name": "rootless",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "hisn-fortress"
+    ],
+    "courses": [
+      "course-hisn-fortress"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-daemonless",
+    "name": "daemonless",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "hisn-fortress"
+    ],
+    "courses": [
+      "course-hisn-fortress"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-integration",
+    "name": "integration",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "aviran"
+    ],
+    "courses": [
+      "course-aviran"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-fde",
+    "name": "fde",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "aviran"
+    ],
+    "courses": [
+      "course-aviran"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-task management",
+    "name": "task management",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "multica-shared-task-board-for-people-and-coding-agents"
+    ],
+    "courses": [
+      "course-multica-shared-task-board-for-people-and-coding-agents"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-pr gate",
+    "name": "pr gate",
+    "domain": "code",
+    "level": "advanced",
+    "toolsTeaching": [
+      "mergelock"
+    ],
+    "courses": [
+      "course-mergelock"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-content generation",
+    "name": "content generation",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "superscore"
+    ],
+    "courses": [
+      "course-superscore"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-ai writing",
+    "name": "ai writing",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "superscore"
+    ],
+    "courses": [
+      "course-superscore"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-pair_programming",
+    "name": "pair_programming",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mash"
+    ],
+    "courses": [
+      "course-mash"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-image enhancement",
+    "name": "image enhancement",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "topaz-studio"
+    ],
+    "courses": [
+      "course-topaz-studio"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-local-models",
+    "name": "local models",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mem-ai-labs"
+    ],
+    "courses": [
+      "course-mem-ai-labs"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-usd",
+    "name": "usd",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "nvidia-omniverse-create"
+    ],
+    "courses": [
+      "course-nvidia-omniverse-create"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-rtx",
+    "name": "rtx",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "nvidia-omniverse-create"
+    ],
+    "courses": [
+      "course-nvidia-omniverse-create"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-omniverse",
+    "name": "omniverse",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "nvidia-omniverse-create"
+    ],
+    "courses": [
+      "course-nvidia-omniverse-create"
+    ],
+    "updatedAt": "2026-11-30T22:39:14.619Z"
   }
 ]

@@ -2546,5 +2546,18 @@
       "rejected": 2,
       "courses": 2
     }
+  },
+  {
+    "at": "2026-11-30T22:39:14.619Z",
+    "counts": {
+      "candidates": 76,
+      "filtered": 13,
+      "new": 20,
+      "skipped": 5,
+      "published": 10,
+      "review": 7,
+      "rejected": 3,
+      "courses": 10
+    }
   }
 ]

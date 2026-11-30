@@ -44537,5 +44537,527 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-11-30T02:57:29.184Z"
+  },
+  {
+    "id": "course-cubebot",
+    "toolSlug": "cubebot",
+    "title": "Master Cubebot",
+    "objectives": [
+      "Integrate a custom memory structure into an existing Cubebot.",
+      "Execute a multi-step workflow utilizing Cubebot's computer capabilities (e.g., shell execution).",
+      "Implement conditional logic within a Cubebot agent's decision-making process."
+    ],
+    "modules": [
+      {
+        "title": "Custom Memory Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Define a local JSON file schema for session memory.",
+          "Use the Cubebot API wrapper to read and write state to this file.",
+          "Test memory persistence across two sequential agent runs."
+        ]
+      },
+      {
+        "title": "Computer Capability Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Configure a `tool_shell` endpoint in your Cubebot configuration.",
+          "Instruct the agent via prompt to execute `ls -l /tmp`.",
+          "Parse the resulting stdout from the tool output and store relevant file names."
+        ]
+      },
+      {
+        "title": "Conditional Routing with Tools",
+        "estMinutes": 25,
+        "steps": [
+          "Create a state check based on a previously gathered variable (e.g., file existence).",
+          "Define two separate response paths (Agent A vs. Agent B) based on the condition.",
+          "Run the workflow with both 'True' and 'False' state inputs to verify routing."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-self-hosted",
+      "skill-llm"
+    ],
+    "prerequisites": [
+      "Basic familiarity with Python/YAML configuration.",
+      "A running, self-hosted Cubebot instance.",
+      "Understanding of agent prompting principles."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-hisn-fortress",
+    "toolSlug": "hisn-fortress",
+    "title": "Master Hisn (fortress)",
+    "objectives": [
+      "Configure Hisn isolation policy for specific agents",
+      "Implement secure agent lifecycle management within Hisn",
+      "Troubleshoot advanced Hisn runtime errors"
+    ],
+    "modules": [
+      {
+        "title": "Policy Definition and Application",
+        "estMinutes": 15,
+        "steps": [
+          "Edit the `hisn.conf` file to define a restrictive security profile.",
+          "Apply the new profile to a target harness agent using `hisn-ctl apply <agent-id>`."
+        ]
+      },
+      {
+        "title": "Lifecycle Management via API",
+        "estMinutes": 20,
+        "steps": [
+          "Use the Hisn REST API to pause and resume an isolated agent instance.",
+          "Execute a hard termination of a runaway agent using `hisn-ctl kill --force <agent-id>`."
+        ]
+      },
+      {
+        "title": "Advanced Debugging Techniques",
+        "estMinutes": 25,
+        "steps": [
+          "Inspect the detailed syscall logs output by Hisn for a failing agent.",
+          "Use the `hisn-inspect <agent-id>` command to view memory map and resource utilization at runtime."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-sandbox",
+      "skill-rootless",
+      "skill-daemonless",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Familiarity with Linux cgroups and namespaces",
+      "Working knowledge of harness agent operation",
+      "Access to Hisn configuration and control utilities"
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-aviran",
+    "toolSlug": "aviran",
+    "title": "Master Aviran",
+    "objectives": [
+      "Map disparate client documents to required integration plan components.",
+      "Translate call transcripts into actionable FDE requirements.",
+      "Generate a complete, validated integration plan using Aviran's workflow."
+    ],
+    "modules": [
+      {
+        "title": "Document Parsing & Tagging",
+        "estMinutes": 15,
+        "steps": [
+          "Upload a client PDF/DOCX into the 'Input Sources' tab.",
+          "Use the AI prompt builder to tag key data points (e.g., data source, endpoint) against the plan schema.",
+          "Verify all required fields are populated via the validation sidebar."
+        ]
+      },
+      {
+        "title": "Call Transcript Structuring",
+        "estMinutes": 15,
+        "steps": [
+          "Paste the call transcript into the 'Call Log' module.",
+          "Apply the 'FDE Requirement Extraction' filter to isolate action items.",
+          "Link extracted requirements directly to specific line items in the draft integration plan."
+        ]
+      },
+      {
+        "title": "Final Plan Assembly & Export",
+        "estMinutes": 10,
+        "steps": [
+          "Run the 'Integrate Sources' workflow button to consolidate tagged data and requirements.",
+          "Review the resulting draft plan against the FDE checklist using the built-in comparison tool.",
+          "Export the final, signed-off integration plan as a standardized JSON/PDF."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-integration",
+      "skill-fde",
+      "skill-documentation",
+      "skill-ai"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-multica-shared-task-board-for-people-and-coding-agents",
+    "toolSlug": "multica-shared-task-board-for-people-and-coding-agents",
+    "title": "Master Multica, Shared task board for people and coding agents",
+    "objectives": [
+      "Configure a Multica board with mixed human/agent tasks.",
+      "Monitor and debug AI agent execution within the shared workflow.",
+      "Transition a complex task from manual to autonomous agent execution."
+    ],
+    "modules": [
+      {
+        "title": "Setting up Mixed Workflows",
+        "estMinutes": 15,
+        "steps": [
+          "Create a new board, designating roles (Human/Agent) for the first three tasks.",
+          "Define the handoff trigger (e.g., 'Code Reviewed' state) between a human task and an agent task.",
+          "Verify the agent's initial context is populated correctly by the preceding human input."
+        ]
+      },
+      {
+        "title": "Agent Execution Monitoring",
+        "estMinutes": 20,
+        "steps": [
+          "Observe the agent's execution log, specifically tracking tool usage (e.g., Git, Shell) vs. internal reasoning.",
+          "Manually inject a corrective comment into the agent's active task card and observe the re-prompt cycle.",
+          "Check the audit trail to confirm the agent acknowledged and acted upon the human correction."
+        ]
+      },
+      {
+        "title": "Automating Task Flow",
+        "estMinutes": 15,
+        "steps": [
+          "Refactor a defined sub-task (e.g., 'Implement Unit Tests') to be exclusively owned by the AI agent.",
+          "Set the preceding human task to explicitly pass all necessary environment variables to the agent task.",
+          "Run the full workflow loop and confirm the final completion state is reached without requiring manual intervention."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-task management",
+      "skill-ai agents",
+      "skill-coding",
+      "skill-automation"
+    ],
+    "prerequisites": [
+      "Familiarity with standard CI/CD concepts.",
+      "Basic understanding of prompt engineering.",
+      "Access to a Multica instance with at least one configured coding agent."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-mergelock",
+    "toolSlug": "mergelock",
+    "title": "Master MergeLock",
+    "objectives": [
+      "Configure MergeLock with specific agent profiles",
+      "Implement automated PR gating rules via MergeLock hooks",
+      "Diagnose and resolve common MergeLock integration failures"
+    ],
+    "modules": [
+      {
+        "title": "Defining Agent Constraints",
+        "estMinutes": 15,
+        "steps": [
+          "Locate the `merge_lock_policy.yaml` file in the repository root.",
+          "Define an agent profile restricting access to integration test directories.",
+          "Validate the YAML syntax using the `mergelock validate` CLI."
+        ]
+      },
+      {
+        "title": "Setting Up the Gate Hook",
+        "estMinutes": 20,
+        "steps": [
+          "Register the MergeLock verification endpoint in your CI/CD pipeline configuration (e.g., GitHub Actions workflow).",
+          "Trigger a test PR and observe the MergeLock block status in the PR interface.",
+          "Configure the pipeline to fail immediately if the MergeLock check returns a non-200 code."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-pr gate",
+      "skill-agent safety",
+      "skill-coding",
+      "skill-ai governance"
+    ],
+    "prerequisites": [
+      "Familiarity with YAML configuration",
+      "Working knowledge of CI/CD pipeline orchestration (e.g., GitHub Actions)",
+      "Understanding of coding-agent workflows"
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-superscore",
+    "toolSlug": "superscore",
+    "title": "Master Superscore",
+    "objectives": [
+      "Generate a high-converting landing page outline using Superscore prompts.",
+      "Refine AI-generated content using tone and style parameters within the tool.",
+      "Export optimized content directly for CMS integration."
+    ],
+    "modules": [
+      {
+        "title": "Landing Page Outline Generation",
+        "estMinutes": 15,
+        "steps": [
+          "Input a target audience persona and desired CTA into the primary prompt field.",
+          "Select 'Landing Page Outline' from the content type dropdown.",
+          "Review and adjust the initial AI output structure before proceeding."
+        ]
+      },
+      {
+        "title": "Tone and Style Refinement",
+        "estMinutes": 10,
+        "steps": [
+          "Select the generated section (e.g., 'Value Proposition').",
+          "Adjust the 'Tone' slider (e.g., Professional to Energetic).",
+          "Use the 'Regenerate with Constraints' function to apply stylistic edits."
+        ]
+      },
+      {
+        "title": "Exporting for CMS",
+        "estMinutes": 5,
+        "steps": [
+          "Click the 'Export' button in the content editor.",
+          "Choose the desired format (e.g., Markdown or HTML snippet).",
+          "Copy the finalized, formatted text into your CMS editor."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-content generation",
+      "skill-ai writing",
+      "skill-marketing",
+      "skill-seo"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-mash",
+    "toolSlug": "mash",
+    "title": "Master Mash",
+    "objectives": [
+      "Set up a Mash session with an AI agent.",
+      "Implement collaborative prompt engineering within Mash.",
+      "Manage state and handoffs between paired agents."
+    ],
+    "modules": [
+      {
+        "title": "Initializing AI Pair Programming",
+        "estMinutes": 15,
+        "steps": [
+          "Launch Mash and select 'Agent Pairing' from the dashboard.",
+          "Define two agent personas (e.g., Coder and Reviewer) via the configuration panel.",
+          "Start the session with a defined initial task prompt."
+        ]
+      },
+      {
+        "title": "Collaborative Prompt Iteration",
+        "estMinutes": 20,
+        "steps": [
+          "Use the shared context window to edit the agent's working prompt in real-time.",
+          "Trigger a 'Refinement Cycle' command to have Agent 2 critique Agent 1's output.",
+          "Accept or reject the suggested prompt modification within the Mash UI."
+        ]
+      },
+      {
+        "title": "State Management and Handoffs",
+        "estMinutes": 15,
+        "steps": [
+          "Save the current working artifact using the 'Commit State' function.",
+          "Execute a 'Role Handoff' command, transferring primary control to the second agent.",
+          "Verify the persistent state is correctly loaded upon the next session restart."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-ai",
+      "skill-agent",
+      "skill-pair_programming",
+      "skill-harness"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-topaz-studio",
+    "toolSlug": "topaz-studio",
+    "title": "Master topaz-studio",
+    "objectives": [
+      "Master selective AI enhancement in Topaz Studio.",
+      "Implement precise subject isolation for advanced retouching.",
+      "Optimize export settings for high-quality commercial delivery."
+    ],
+    "modules": [
+      {
+        "title": "AI Sharpening & Noise Reduction Workflow",
+        "estMinutes": 15,
+        "steps": [
+          "Load a high-ISO RAW file into Topaz Studio.",
+          "Apply the Sharpen AI preset, adjusting 'Detail Intensity' to 65%.",
+          "Run the Noise Reduction AI, setting Luminance Reduction to 20 for subtle grain removal."
+        ]
+      },
+      {
+        "title": "Advanced Subject Masking & Local Adjustments",
+        "estMinutes": 20,
+        "steps": [
+          "Use the AI Select feature to isolate a primary subject (e.g., portrait).",
+          "Apply localized Dodge/Burn adjustments only within the selected mask.",
+          "Refine the mask edge using the 'Feathering' slider (set to 0.5px)."
+        ]
+      },
+      {
+        "title": "Export Optimization for Web/Print",
+        "estMinutes": 10,
+        "steps": [
+          "Select 'Export' and choose JPG or TIFF output format.",
+          "For web use, set quality to 85% and limit dimensions to 2048px on the longest side.",
+          "Save as a new file, maintaining the original RAW source."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-photo editing",
+      "skill-image enhancement",
+      "skill-retouching",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with standard photo editing concepts (exposure, contrast).",
+      "Installation and basic navigation of Topaz Studio."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-mem-ai-labs",
+    "toolSlug": "mem-ai-labs",
+    "title": "Master mem-ai-labs",
+    "objectives": [
+      "Integrate image generation with AI copywriting within mem-ai-labs",
+      "Refine generated images using in-tool editing features",
+      "Export polished assets (image + copy) for external use"
+    ],
+    "modules": [
+      {
+        "title": "Generating Paired Assets",
+        "estMinutes": 10,
+        "steps": [
+          "Input a core prompt describing both a visual need and a marketing message into the unified prompt field.",
+          "Select 'Generate Pair' instead of individual image or text generation.",
+          "Review the initial AI output block containing both image and associated copy."
+        ]
+      },
+      {
+        "title": "In-Tool Image Refinement",
+        "estMinutes": 15,
+        "steps": [
+          "Click the 'Edit Image' button beneath the generated visual.",
+          "Apply a specific style modifier (e.g., 'Cinematic lighting' or 'Vector art') directly in the editor.",
+          "Save the revised image iteration within the workspace."
+        ]
+      },
+      {
+        "title": "Final Asset Export Workflow",
+        "estMinutes": 5,
+        "steps": [
+          "Use the 'Export Bundle' function in the workspace header.",
+          "Select the output format (e.g., PNG + TXT) and destination folder.",
+          "Confirm export to ensure both the final image and its optimized copy are packaged together."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-image-generation",
+      "skill-upscaling",
+      "skill-writing",
+      "skill-local-models"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-nvidia-omniverse-create",
+    "toolSlug": "nvidia-omniverse-create",
+    "title": "Master nvidia-omniverse-create",
+    "objectives": [
+      "Integrate high-fidelity RTX materials into Omniverse scenes.",
+      "Configure complex physics interactions (e.g., rigid body constraints) for dynamic scenes.",
+      "Optimize scene performance by leveraging USD layer composition and scene instancing."
+    ],
+    "modules": [
+      {
+        "title": "RTX Material Setup and Validation",
+        "estMinutes": 20,
+        "steps": [
+          "Load a USD file containing a standard PBR asset.",
+          "Apply the Omniverse RTX Shader to the target geometry using the material editor.",
+          "Verify real-time path tracing accuracy by rendering a small viewport region."
+        ]
+      },
+      {
+        "title": "Advanced Physics Simulation Tuning",
+        "estMinutes": 35,
+        "steps": [
+          "Assign rigid body and collision properties to at least two interacting primitives.",
+          "Adjust the physics solver iteration count and timestep within the simulation settings.",
+          "Trigger a dynamic event (e.g., drop) and observe constraint behavior."
+        ]
+      },
+      {
+        "title": "Scene Optimization via Instancing",
+        "estMinutes": 25,
+        "steps": [
+          "Identify repeating assets in a large scene composition.",
+          "Convert instances into an Omniverse USD primitive instance reference (`$I` syntax).",
+          "Validate the performance gain by monitoring frame time reduction in the application profiler."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-3d",
+      "skill-simulation",
+      "skill-usd",
+      "skill-rtx",
+      "skill-omniverse"
+    ],
+    "prerequisites": [
+      "Proficiency with USD concepts (primitives, layers, schemas).",
+      "Familiarity with real-time rendering pipelines (e.g., PBR workflows).",
+      "Basic navigation and asset loading within the Omniverse platform."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-11-30T22:39:14.619Z"
   }
 ]
