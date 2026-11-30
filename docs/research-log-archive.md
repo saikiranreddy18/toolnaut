@@ -7583,3 +7583,43 @@ Two fresh competitor/problem-area leads searched, neither cleared the bar:
 Nothing cleared the bar for a new backlog entry. No drift found on the
 stalest existing entry, so no backlog change this run. No code change
 beyond this archive entry.
+
+---
+### Research check 2026-11-30 09:04 UTC — no new gap found, stalest entry re-verified with citation corrections
+
+Research run (UTC hour 09; GitHub MCP tools were unavailable in this
+sandbox, confirmed `gh auth status` token invalid too, so CI/issue checks
+used the public, unauthenticated GitHub REST API via `curl` instead). CI
+green on master (`Release`/`CI` workflows both success on `d360667`,
+latest runs 06:10Z), `npm run radar:health` -> STATUS: OK (2 runs in 26h
+window, 2 tools published 6.1h ago, feed at 716 tools). No issue labelled
+`agent-fixable` open.
+
+Computed last-touch dates (Found, or latest Deepened/Re-verified) across
+all 20 real OPEN entries directly rather than trusting memory of the prior
+pass's claim — the true stalest was "Embeddable 'Featured on Toolnaut'
+badge," last touched 2026-11-20 06:03 UTC (10 days), ahead of "26 real
+source categories" at 2026-11-21 21:04 (9 days). Re-verified it in full:
+`embedBadge.js` still does not exist, `grep -rniE "embed|badge" src/` still
+returns nothing beyond the same already-excluded unrelated UI — gap fully
+intact, zero substance drift. Every cited line number had drifted (usual
+churn) and was corrected in the entry itself: `ToolDetail.jsx`'s "Visit
+website" block, report-issue link, stack/favorite action row and "Why it
+fits" sticker all moved; `App.jsx`'s `/s/:slugs` route line moved;
+`Stack.jsx`'s and `Learning.jsx`'s copy-to-clipboard precedent lines moved.
+No change to build size, steps, or scope.
+
+Two fresh `WebSearch` queries tried, per the "deepen before you add" rule:
+1. "embed badge / featured on" backlink programs at AI-tool directories —
+   found dang.ai and zPlatform both run a **badge-gated** model (keep the
+   badge live or lose the listing), versus Vantaige.io's free-and-optional
+   badge. Folded into the entry as corroborating evidence confirming its
+   existing free/optional framing is the right call (a gated model would
+   need the vendor-claiming/verification flow this entry already excludes)
+   — not a scope change, not logged as a new gap.
+2. Named-competitor (Futurepedia/TAAFT/Toolfinder) November 2026 feature
+   announcements — returned nothing relevant from any of the three.
+
+Nothing cleared the bar for a new backlog entry. No code change beyond the
+backlog/archive edits (docs-only pass; `npm test` 356/356 clean on current
+`master` before this commit, confirming no pre-existing red to inherit).

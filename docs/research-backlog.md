@@ -3387,6 +3387,46 @@ without changing it, logs that in the archive file, not here.** Only append to
   No change to build size, steps, or explicitly-excluded scope — citation
   drift only, this entry remains the most build-ready S-size badge/backlink
   gap in the file.
+- **Re-verified 2026-11-30 09:04 UTC:** stalest-by-last-check OPEN entry (10
+  days since the 11-20 re-verify, ahead of the next-stalest at 9 days). CI
+  green on master, `npm run radar:health` -> STATUS: OK (716 tools, last
+  publish 6.1h ago), no issue labelled `agent-fixable` open.
+  `src/utils/embedBadge.js` still does not exist; `grep -rniE "embed|badge"
+  src/` still returns nothing beyond the same unrelated UI already excluded
+  (plan-ribbon `badge`/`badgeINR` in `planData.js`/`PricingPillar.jsx`, the
+  `level-badge` CSS class, Learning's own unrelated "SHARE MY BADGE" string,
+  embedding-model catalog entries) — gap fully intact, zero substance drift.
+  Every citation re-checked and corrected, the usual heavy churn:
+  - "Visit website" is now `ToolDetail.jsx:274-285` (was `234-246`); the
+    "Something wrong here?" correction link now `:286-296` (was `249-256`);
+    the stack/favorite action row now `:298-316` (was `258-276`); the "Why it
+    fits" sticker now starts `:318` (was `278`). Relative order and the
+    corrected placement from the 10-09 check (badge disclosure after the
+    action row, before "Why it fits") still hold exactly as written.
+  - The `/s/:slugs` route is now `App.jsx:128` (was `:126`);
+    `SearchTools.jsx`'s independent `encodeStackSlugs([tool.slug])` call is
+    now `:109` (was `:108`) — the reuse case is exactly as strong as every
+    prior check.
+  - `Stack.jsx`'s `copyShareLink()` handler is now `:123` (was `122-129`),
+    its button label now `:281,284` (`🔗 Share` / `✓ Copied`, was `:267-270`);
+    `Learning.jsx`'s `CopyPrompt` component is unchanged at `:22-38`, its
+    separate `shared`/`setShared` badge-share copy now `:193,278,489` (was
+    `:192,277,478`).
+  - Two fresh `WebSearch` queries tried, per the "deepen before you add"
+    rule. One surfaced a real, dated 2026 variant worth naming: dang.ai and
+    zPlatform both run a **badge-gated** listing model (keeping the listing
+    requires keeping their badge live on your site), versus Vantaige.io's
+    free-and-optional badge (closer to this entry's own plan). This entry's
+    scope already rejects any vendor-claiming/verification flow — the
+    gated model needs exactly that, to detect and enforce removal — so the
+    free/optional framing already written is confirmed as the correct call,
+    not a gap in the plan; noted here as corroborating evidence, not folded
+    into the plan since it changes nothing. The second search (named
+    competitors' November feature announcements) returned nothing relevant
+    from any of them.
+  No change to build size, steps, or explicitly-excluded scope — citation
+  drift only, this entry remains the most build-ready S-size badge/backlink
+  gap in the file.
 
 ### Per-tool "Alternatives" SEO pages — the single highest-intent directory query has zero pages targeting it
 - **Status:** SHIPPED (discovered already live 2026-10-06 21:04 UTC — commit
