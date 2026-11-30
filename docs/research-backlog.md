@@ -6376,6 +6376,17 @@ without changing it, logs that in the archive file, not here.** Only append to
   a further time today would add nothing; the next research pass should
   treat the *next*-stalest OPEN entry (by this same last-touch scan) as the
   one to check instead.
+- **Re-verified 2026-11-30 00:03 UTC — stalest OPEN entry again (11 days
+  since the last touch).** Core gap unchanged: `IS_SAMPLE = true` still set
+  (`leaderboardData.js:51`), `RankCard.jsx:4,27,98` still imports and renders
+  `SAMPLE_LEADERBOARD`/`IS_SAMPLE` verbatim, `communityStats.js:89`'s
+  `myStanding()` still omits `roadmapComplete` and `:81` still excludes
+  `:quiz` keys from `stepsDone` — the SQL exclusion this entry already
+  scoped is still correct. One real drift: `supabase/migrations/` grew by
+  one since the last check — `0011_referrals.sql` now exists (the shipped
+  referral feature), so **0012 is the next free migration number**, not
+  0011. No other part of the plan needs correcting. Still OPEN, still build
+  size M, still ready to build exactly as scoped once renumbered.
 
 ---
 

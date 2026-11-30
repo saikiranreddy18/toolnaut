@@ -7494,3 +7494,49 @@ Three fresh angles searched this run, none clearing the bar:
 
 Nothing cleared the bar for a new backlog entry. Not logged to
 `research-backlog.md`. No code change this run beyond this archive entry.
+
+---
+### Research check 2026-11-30 00:03 UTC — no new gap found, one real drift corrected
+
+CI green on master (`ci.yml` success on `7eb6ec4`), `npm run radar:health` ->
+STATUS: OK (2 runs in 26h window, 6 tools published 6.2h ago, feed at 714
+tools). No issue labelled `agent-fixable` open. Separately confirmed the
+`Release` workflow is still red on the same long-tracked orphaned-tag
+collision (`v0.72.37`, issue #74/#52) — last flagged in a dated issue
+comment 2026-11-24, unchanged since, still needs a human to delete the two
+stale tags (`v0.73.0`, `v0.72.37`); not re-commenting a fourth time since
+nothing changed, and not attempting the tag deletion myself (this session's
+sandbox would block it the same way two prior sessions' did, per #74's own
+history).
+
+Re-verified the stalest OPEN entry, "The leaderboard's own precondition for
+going real has already shipped" (`docs/research-backlog.md`, last touched
+2026-11-19, 11 days). Every citation re-read against current `master`: core
+gap unchanged (`IS_SAMPLE = true` still set, `RankCard.jsx` still renders
+`SAMPLE_LEADERBOARD`, `myStanding()` still omits `roadmapComplete` and still
+excludes `:quiz` keys from `stepsDone`). One real drift found and corrected
+in the entry itself: `supabase/migrations/` grew by one since the last
+check (`0011_referrals.sql`, from the shipped referral feature), so **0012**
+is now the next free migration number, not 0011. Logged as a dated sub-note
+on the entry, not a new gap.
+
+Two fresh competitor angles searched, both mapping onto ground this file
+already covers:
+1. 2026 quiz/onboarding-recommendation AI-tool directories (Pickurai, AI
+   Compass, AIGearBase, MyRightAI, AIToolVerse) — all ask 4-8 onboarding
+   questions and return a personalized tool shortlist. This is exactly
+   Toolnaut's own already-shipped 60-second quiz -> persona -> starter stack
+   flow, not a gap — ruled out, not logged.
+2. AI-tool shutdown/deprecation trackers (ToolDirectory.AI's `/ai-graveyard`
+   with cause sub-pages, Gravity's scheduled-shutdown list, Gradually.ai,
+   FutureTools' `/removed-tools` archive) — all land on the same ground the
+   already-OPEN "Tool graveyard page" entry's 2026-11-23 sub-note already
+   cites in more depth (same three primary sources plus two more: Gravity
+   and Gradually.ai, neither changing that entry's scope since both add
+   proactive date-of-death tracking this entry's own exclusions already
+   rule out for v1). Corroborates, doesn't extend — not logged as a change
+   to that entry since it wasn't today's stalest pick.
+
+Nothing cleared the bar for a new backlog entry. One real drift corrected
+on an existing entry (see above). No code change this run beyond the
+backlog/archive edits.
