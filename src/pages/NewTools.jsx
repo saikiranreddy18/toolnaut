@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { BrandLogo, LOGO } from '../components/ui/Mascot'
 import { useHead, SITE } from '../utils/head'
 import { PRICE_LABELS, LEVEL_LABELS } from '../utils/toolsCatalog'
-import { getNewTools } from '../utils/newTools'
+import { getNewTools, getClosedWeeks, weekStartIso } from '../utils/newTools'
 import { isCatalogNoise } from '../utils/prominence'
 import { timeAgo } from '../utils/communityData'
 import { newestDiscovery, formatUpdated } from '../utils/freshness'
@@ -16,6 +16,9 @@ export default function NewTools() {
   const tools = getNewTools(30).filter((t) => !isCatalogNoise(t))
   // The newest tool on this page, not the build time — see utils/freshness.js.
   const updated = newestDiscovery(tools)
+  // Each one gets a permanent /new/:week page (NewToolsWeek.jsx) so a link to
+  // "new tools this week" never dies once the rolling window moves past it.
+  const closedWeeks = getClosedWeeks(8)
 
   useHead({
     title: `New AI tools this month (${tools.length} added) — Toolnaut`,
@@ -109,6 +112,24 @@ export default function NewTools() {
               </div>
             </div>
           ))}
+        </div>
+      )}
+
+      {closedWeeks.length > 0 && (
+        <div className="mt-12">
+          <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-500">Past weeks</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {closedWeeks.map((week) => (
+              <li key={week}>
+                <Link
+                  to={`/new/${week}`}
+                  className="rounded-full border border-white/20 px-3 py-1 text-xs text-zinc-300 hover:border-white/40 hover:text-white"
+                >
+                  {formatUpdated(weekStartIso(week)) || week}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 

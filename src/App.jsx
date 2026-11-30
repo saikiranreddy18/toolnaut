@@ -44,6 +44,7 @@ const CollectionDetail = lazy(() => import('./pages/CollectionDetail'))
 const McpServers = lazy(() => import('./pages/McpServers'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const NewTools = lazy(() => import('./pages/NewTools'))
+const NewToolsWeek = lazy(() => import('./pages/NewToolsWeek'))
 const SearchTools = lazy(() => import('./pages/SearchTools'))
 const Pay = lazy(() => import('./pages/Pay'))
 
@@ -138,6 +139,7 @@ export default function App() {
                 personalised in-app view. */}
             <Route path="/ai-tools/:slug" element={<ToolPublic />} />
             <Route path="/new" element={<NewTools />} />
+            <Route path="/new/:week" element={<NewToolsWeek />} />
             <Route path="/search" element={<SearchTools />} />
 
             {/* Sign-in owns the whole viewport: its own sky, its own header, no

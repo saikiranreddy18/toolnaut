@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { newestDiscovery, formatUpdated, stampSitemap } from '../src/utils/freshness.js'
+import { newestDiscovery, formatUpdated, stampSitemap, addWeeklyArchiveUrls } from '../src/utils/freshness.js'
 
 const SITE = 'https://toolnaut.xyz'
 
@@ -72,4 +72,35 @@ test('no tools at all leaves the sitemap byte-for-byte unchanged', () => {
   const { xml, stamped } = stampSitemap(SITEMAP, [], SITE)
   assert.equal(xml, SITEMAP)
   assert.equal(stamped.length, 0)
+})
+
+test('addWeeklyArchiveUrls adds one frozen entry per closed week, dated by its newest tool', () => {
+  // c1 falls in 2026-W36 alone; c2 and w1 both fall in 2026-W37, so that
+  // week's lastmod must be w1's later date, not c2's.
+  const { xml, added } = addWeeklyArchiveUrls(SITEMAP, TOOLS, SITE)
+  assert.deepEqual(added, [`${SITE}/new/2026-W36`, `${SITE}/new/2026-W37`])
+  assert.match(
+    xml,
+    /<url><loc>https:\/\/toolnaut\.xyz\/new\/2026-W36<\/loc><lastmod>2026-09-05T08:00:00\.000Z<\/lastmod><changefreq>never<\/changefreq><priority>0\.5<\/priority><\/url>/,
+  )
+  assert.match(
+    xml,
+    /<url><loc>https:\/\/toolnaut\.xyz\/new\/2026-W37<\/loc><lastmod>2026-09-10T08:00:00\.000Z<\/lastmod><changefreq>never<\/changefreq><priority>0\.5<\/priority><\/url>/,
+  )
+})
+
+test('addWeeklyArchiveUrls never adds the current, still-open week', () => {
+  const currentWeekTools = [{ slug: 'now', category: 'code', discoveredAt: new Date().toISOString() }]
+  const { xml, added } = addWeeklyArchiveUrls(SITEMAP, currentWeekTools, SITE)
+  assert.equal(added.length, 0)
+  assert.equal(xml, SITEMAP)
+})
+
+test('addWeeklyArchiveUrls skips a week already present in the sitemap', () => {
+  const already = SITEMAP.replace(
+    '</urlset>',
+    `  <url><loc>${SITE}/new/2026-W36</loc></url>\n  <url><loc>${SITE}/new/2026-W37</loc></url>\n</urlset>`,
+  )
+  const { added } = addWeeklyArchiveUrls(already, TOOLS, SITE)
+  assert.equal(added.length, 0)
 })

@@ -12,6 +12,8 @@
 // exist.
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+const DAY_MS = 24 * 60 * 60 * 1000
+const WEEK_MS = 7 * DAY_MS
 
 // The audience's calendar. A tool found at 23:24 UTC on the 10th was found on
 // the 11th for anyone reading in India.
@@ -71,4 +73,61 @@ export function stampSitemap(xml, tools, site = 'https://toolnaut.xyz') {
   })
 
   return { xml: out, stamped }
+}
+
+// Same ISO-8601 week bucketing as src/utils/newTools.js's isoWeekKey,
+// duplicated rather than imported: this file loads directly under plain
+// Node (see the no-imports note above), and newTools.js pulls in
+// toolsCatalog.js through an extensionless import that only Vite's resolver
+// understands.
+function isoWeekKey(dateIso) {
+  const ms = Date.parse(dateIso)
+  if (!Number.isFinite(ms)) return null
+  const d = new Date(ms)
+  const thursday = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()))
+  thursday.setUTCDate(thursday.getUTCDate() - ((thursday.getUTCDay() + 6) % 7) + 3)
+  const year = thursday.getUTCFullYear()
+  const jan4 = new Date(Date.UTC(year, 0, 4))
+  jan4.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + 3)
+  const week = 1 + Math.round((thursday.getTime() - jan4.getTime()) / WEEK_MS)
+  return `${year}-W${String(week).padStart(2, '0')}`
+}
+
+// Adds one <url> entry per ISO week that has discovered tools and has fully
+// elapsed (its Sunday is already in the past) — the permanent archive pages
+// at /new/:week (NewToolsWeek.jsx). changefreq is "never": once a week
+// closes its page is frozen. lastmod is that week's newest discoveredAt,
+// the same truthful-date discipline stampSitemap already applies to /new
+// itself — never the build time, never an invented date for a week that
+// hasn't closed yet.
+export function addWeeklyArchiveUrls(xml, tools, site = 'https://toolnaut.xyz') {
+  const weeks = new Map() // weekKey -> newest discoveredAt ms in that week
+  for (const t of tools || []) {
+    const ms = Date.parse(t?.discoveredAt)
+    if (!Number.isFinite(ms)) continue
+    const key = isoWeekKey(t.discoveredAt)
+    if (!key) continue
+    const prev = weeks.get(key)
+    if (prev === undefined || ms > prev) weeks.set(key, ms)
+  }
+
+  const now = Date.now()
+  const added = []
+  let out = String(xml)
+  for (const [key, newest] of weeks) {
+    const [, yearStr, weekStr] = /^(\d{4})-W(\d{2})$/.exec(key)
+    const jan4 = new Date(Date.UTC(Number(yearStr), 0, 4))
+    const jan4Monday = jan4.getTime() - ((jan4.getUTCDay() + 6) % 7) * DAY_MS
+    const mondayMs = jan4Monday + (Number(weekStr) - 1) * WEEK_MS
+    if (mondayMs + WEEK_MS - 1 >= now) continue // still the current/future week
+
+    const loc = `${site}/new/${key}`
+    if (out.includes(`<loc>${loc}</loc>`)) continue
+    added.push(loc)
+    out = out.replace(
+      '</urlset>',
+      `  <url><loc>${loc}</loc><lastmod>${new Date(newest).toISOString()}</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>\n</urlset>`,
+    )
+  }
+  return { xml: out, added }
 }
