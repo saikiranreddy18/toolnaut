@@ -5705,6 +5705,40 @@ without changing it, logs that in the archive file, not here.** Only append to
   unfiltered lists) without surfacing a sharper precedent than Futurepedia,
   already cited — no new gap logged. Still OPEN, still Build size M, plan
   otherwise unchanged and ready to build.
+- **Re-verified 2026-11-30 12:09 UTC** — stalest OPEN entry by last-check (9
+  days since the 11-21 pass above; every other OPEN entry has a 2026-11-2x
+  or later touch per this run's own file-wide last-touch scan). Core gap
+  still fully intact on current `master`: `src/pages/CategoryLanding.jsx`
+  (confirmed path, 135 lines, grew from 131) still filters only by
+  `t.category === domain` (now `:28`, one more line of drift from `:27`)
+  and its `tools.map()` render (now `:95`, was `:94`) is still uncapped;
+  `App.jsx:133` still has only `/tools/:domain`, no nested `:category`
+  route; `public/sitemap.xml` still lists exactly the same 6 `/tools/*`
+  URLs; `Discover.jsx:39` still has `PAGE_SIZE = 24` with the same
+  LOAD-MORE pattern (button now at `:434`). Re-summed every
+  `SOURCE_CATEGORIES` count against current `src/utils/toolsCatalog.js`
+  (26 entries, unchanged) — identical to every prior pass: design 184,
+  code 137, writing 135, automation 133, data 95, learning 20.
+  `RolesSection.jsx:124` and the PM→automation/Marketer→writing/
+  Founder→data role map are byte-identical. `scripts/smoke.mjs:32`'s route
+  array (now 29 entries) and `scripts/prerender.mjs`'s `ROUTES` (now 6 of
+  the `/tools/*` domain lines present, matching the 09-25 corrected-scope
+  note) are both unchanged in the way that matters here. One fresh
+  `WebSearch` (AI-directory subcategory/programmatic-SEO practice in 2026)
+  surfaced a sharper caution than any prior pass found: multiple sources
+  now warn that thin, collection-only category pages are losing ground to
+  Google AI Overviews answering the query directly, and recommend treating
+  a category page as a "decision page" — intro context, a few highlighted
+  picks, filters — rather than a bare tool grid. This doesn't change this
+  entry's scope (no new component, still just extend `CategoryLanding.jsx`
+  + paginate), but it's worth flagging for whoever builds this: reusing the
+  domain page's existing title/meta copy pattern for each of the 26 new
+  subcategory pages already gives each one a distinct, specific h1/meta
+  (e.g. "Best AI tools for image generation & editing"), which is the
+  cheap part of a decision page; adding 2-3 "top picks" ordering or a short
+  intro sentence per subcategory is explicitly optional polish, not
+  required for this entry's scoped build size M. Still OPEN, still Build
+  size M, plan otherwise unchanged and ready to build.
 
 ### Access-method facet ("Web app" / "API" / "Self-hosted") — Discover has no way to filter out API-only or open-weights tools from a beginner's results
 

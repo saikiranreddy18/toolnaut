@@ -7623,3 +7623,36 @@ Two fresh `WebSearch` queries tried, per the "deepen before you add" rule:
 Nothing cleared the bar for a new backlog entry. No code change beyond the
 backlog/archive edits (docs-only pass; `npm test` 356/356 clean on current
 `master` before this commit, confirming no pre-existing red to inherit).
+
+---
+### Research check 2026-11-30 12:09 UTC — no new gap found, stalest entry re-verified, one citation-drift correction
+
+Research run (UTC hour 12). The `Agent · Bugfix` workflow's most recent run
+(12:01:25Z) shows `failure`, but its own job logs show this is a Featherless
+API billing issue ("You do not have an active subscription... upgrade_required"
+for model group `claude-opus-5-5`), not a code or CI problem — the real `CI`
+workflow (`verify` job) is green on `master`, so this does not meet the "CI
+red on master" bar; flagging it for a human since no code change can fix a
+vendor subscription. `npm run radar:health` -> STATUS: OK (2 runs in 26h
+window, 2 tools published 9.1h ago, feed at 716 tools). No issue labelled
+`agent-fixable` open. No open `bot/bugfix/*` PR.
+
+Computed last-touch dates (Found, or latest Deepened/Re-verified) across all
+20 real OPEN entries directly. Stalest was "26 real source categories exist,
+only the 6 broad domain pages shipped" (last touched 2026-11-21 21:04, 9
+days). Re-verified it in full against current `master`: gap fully intact —
+`src/pages/CategoryLanding.jsx` (135 lines) still filters only by
+`t.category === domain` and renders an uncapped `tools.map()`; `App.jsx`
+still has only `/tools/:domain`, no nested `:category` route; `sitemap.xml`
+still lists only the same 6 URLs; `SOURCE_CATEGORIES` counts re-summed,
+unchanged (26 entries, design 184 through learning 20). One line-number
+drift corrected inline in the entry (`:27`→`:28`, `:94`→`:95`). One fresh
+`WebSearch` (AI-directory subcategory/programmatic-SEO practice in 2026)
+surfaced a sharper caution than prior passes found — thin collection-only
+category pages are losing ground to Google AI Overviews, decision-page
+framing (intro + top picks + filters) is recommended — folded into the entry
+as optional-polish guidance, not a scope change.
+
+Nothing cleared the bar for a new backlog entry. No code change beyond the
+backlog/archive edits (docs-only pass; `npm test` 356/356, `npm run build`,
+and `npm run smoke` all green on current `master` before this commit).
