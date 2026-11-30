@@ -7540,3 +7540,46 @@ already covers:
 Nothing cleared the bar for a new backlog entry. One real drift corrected
 on an existing entry (see above). No code change this run beyond the
 backlog/archive edits.
+
+---
+### Research check 2026-11-30 06:04 UTC — no new gap found, stalest entry re-verified clean
+
+Research run (UTC hour 06). CI green on master (`CI` workflow success on
+`6c3f29c`), `npm run radar:health` -> STATUS: OK (2 runs in 26h window, 2
+tools published 3.1h ago, feed at 716 tools). No issue labelled
+`agent-fixable` open.
+
+Re-verified the stalest-by-last-touch OPEN entry, "Tool graveyard page"
+(`docs/research-backlog.md`, last touched 2026-11-23, 7 days). Every
+citation re-read against current `master`, zero drift this time:
+`src/utils/toolsCatalog.js` still exactly 652 `Active` / 52 `Uncertain`;
+`App.jsx`'s `/tools/:domain` (`:133`) and `/ai-tools/:slug` (`:139`) route
+lines are unchanged from the last check; `ToolPublic.jsx:43` still renders
+only `['Worth knowing', tool.note]`, no `status` row; `public/sitemap.xml`
+still has no `/graveyard` line; `scripts/smoke.mjs`'s `routes` array is
+still the same 29 entries, no `/graveyard`. Nothing changed since the last
+pass, so nothing to correct — not logged as a sub-note on the entry itself
+per this file's own rule (a no-op re-check belongs here, not in the
+backlog). Still OPEN, still Build size S, still the most build-ready
+unbuilt entry in the file.
+
+Two fresh competitor/problem-area leads searched, neither cleared the bar:
+1. Chat-based/conversational tool finders (OpenTools' "chat with our GPT to
+   find the right tool," AiMatchPro's use-case matching) — this is the same
+   ground the already-OPEN "Pro chat assistant" entry covers in more depth:
+   `src/components/app/ChatPanel.jsx` already exists as a self-labelled stub
+   ("Preview — replies are canned," canned reply regardless of input) sold
+   live on `/pricing` with no such caveat. A conversational finder is that
+   same unbuilt feature, not a new one — not logged.
+2. In-app notification-bell price-drop alerts — search turned up only
+   standalone consumer price-tracker apps (Pricepulse, SPYCOST, Notifly),
+   none of them AI-tool directories, no real precedent in this category.
+   Also just the notification half of the already-OPEN, still-unbuilt
+   "Price-change detection" entry, which explicitly scopes out "no email or
+   changelog surfacing of price changes" for its own v1 — building the
+   notification UI before the detection it would display is backwards, not
+   a separate gap. Not logged.
+
+Nothing cleared the bar for a new backlog entry. No drift found on the
+stalest existing entry, so no backlog change this run. No code change
+beyond this archive entry.
