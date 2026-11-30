@@ -11911,3 +11911,148 @@ without changing it, logs that in the archive file, not here.** Only append to
   script addition gated on week-closed. No new dependency, no backend, no
   schema change.
 - **Found:** 2026-11-29 09:07 UTC
+
+---
+
+### A stack tool going Uncertain never reaches the one place that could tell you — the server already knows which tools you committed to
+- **Status:** OPEN
+- **Seen in:** a real, dated 2026 product built from exactly this pain, not a
+  directory feature — **Zombify** (producthunt.com/p/zombify-2,
+  indiehackers.com/post/i-got-burned-by-a-model-deprecation-in-japan-and-
+  built-zombify-to-stop-it-from-happening-again) watches OpenAI/Anthropic/
+  Gemini model lifecycle changes and emails a subscriber when something
+  they depend on is on a shutdown path — its own origin story is literally
+  "I got burned by a model deprecation ... and built [this] to stop it from
+  happening again." It's a paid, narrow, model-only point solution, not a
+  directory feature — which is exactly the gap: Toolnaut already has the
+  broader data (any of 704+ tools, not just three model vendors) and the
+  per-user commitment signal (the stack) a tool like Zombify has to ask
+  someone to separately sign up and self-report. A second fresh search
+  ("AI tool directory notify users when a tool in their stack is
+  discontinued or shuts down") found graveyard/changelog pages at
+  ToolChase, tooldirectory.ai and aicores.io (all reference lists, not
+  subscriber alerts) and a status registry, Verdict (tracks alive/
+  price-hiked/sunset/dead with a source per tool, no notification layer
+  either) — confirming no AI-tool directory in this category closes this
+  loop today; Zombify is the only evidence a market for it exists at all.
+- **Gap:** Toolnaut already tells a user when a tool THEY OWN has degraded
+  — but only passively, and only if they happen to look. The already-SHIPPED
+  "Uncertain-status badge reaches every tool card" entry above (`c60fd8d`)
+  put a pill on `Stack.jsx`'s kit-grid card for any `tool.status !== 'Active'`
+  — but that pill only renders the next time the person opens `/app/stack`.
+  Nothing pushes the signal to them; a tool can sit silently degraded in
+  someone's stack for months before they happen to revisit the page. The
+  server-side pieces to close that loop already exist, unused together:
+  - `supabase/migrations/0002_user_state.sql`'s `tool_refs` table
+    (`user_id`, `tool_slug`, `kind in ('stack','saved')`) is the durable,
+    per-account copy of exactly what's in someone's stack — RLS-enabled for
+    the browser, but a service-role key (the same one `api/_alerts.js`'s
+    `rest()` and `api/account-delete.js:167`'s admin-API call already use)
+    reads every row regardless of RLS. Confirmed via `grep -rln tool_refs`:
+    its only consumers today are `src/state/sync.js` (the client mirror) and
+    the migration files themselves — zero `api/*.js` route touches it.
+  - `src/state/sync.js`'s own header comment flags this table is
+    feature-detected, not guaranteed populated (`syncAvailable()` probes
+    once per tab; a pre-sync account or one that never loaded the app since
+    `0002_user_state.sql` shipped has no rows there yet) — this entry's cron
+    degrades gracefully for such a user: it just finds nothing to check, the
+    same "null means not known, never guess" contract this file already
+    applies elsewhere, not a blocker to building it now.
+  - **The one real wrinkle:** `api/alerts-send.js`'s existing `tools` variable
+    (`alerts-send.js:84-89`) is fetched from `${SITE}/tools.json` — the
+    radar-published feed, which (checked by loading `public/tools.json` this
+    run) is **716 tools, 100% `status: "Active"`**, because radar discovery
+    only ever adds live, reachable tools. The 52 `Uncertain`-status entries
+    (`Baichuan`, `AgentGPT`, `BabyAGI`, …) live only in the hand-curated
+    baseline array in `src/utils/toolsCatalog.js` — confirmed by counting
+    `"status": "Uncertain"` there (52 hits) against zero in `tools.json`. A
+    cron that only reads `tools.json`, as `alerts-send.js` does today, would
+    structurally never see a single degraded tool. The fix is not a new data
+    pipeline, though: `toolsCatalog.js` is a plain, dependency-free ES module
+    (no DOM, no React, no imports at all — confirmed by reading its header),
+    and three other `api/*.js` files already import a plain `src/utils/*`
+    module directly into a serverless function the same way this entry would
+    need to — `api/metrics.js:13`, `api/razorpay-webhook.js:19`, and `api/
+    verify-payment.js:17` all run `import { PLANS } from '../src/utils/
+    planData.js'`. `import { TOOLS } from '../src/utils/toolsCatalog.js'` is
+    the identical pattern, not a new one, and `hydrateCatalog()`'s own
+    comment (`toolsCatalog.js:769`: "the bundled catalog is the trusted
+    baseline and always wins") confirms a radar re-discovery can never
+    silently flip a bundled Uncertain tool back to Active behind this
+    check's back.
+  - **Identity join:** `tool_refs` keys by `auth.users.id`; `alert_subscribers`
+    (`supabase/migrations/0007_alert_subscribers.sql`) keys by `email` alone
+    with **no `user_id` column** — the two tables cannot be joined in SQL.
+    Scoping this entry to the intersection of the two (same consent reasoning
+    the sibling win-back entry below already applies: "keeps this entry
+    inside email consent already given") means resolving that intersection
+    via the same paginated `GET {SUPABASE_URL}/auth/v1/admin/users` sweep
+    `account-delete.js:167` already proves out and the win-back entry already
+    plans for the same reason. **Build-order note for whoever ships either
+    entry first:** both this entry and "No dormant-user win-back email" above
+    extend the same `alerts-send.js` cron invocation and both need an
+    email→user_id (or email→last_sign_in_at) map from that identical admin
+    sweep — whichever ships second should reuse the first ship's already-
+    fetched map within the same run rather than paginating the full user list
+    a second time in one invocation.
+- **Why it matters:** this is the one gap in this file that turns the
+  passive Uncertain badge (already shipped) into the thing that actually
+  changes behavior — a user who added a tool to their stack has, by
+  definition, committed to it; `AudienceSection.jsx`'s "walk into interviews
+  with a working stack" framing only holds if the stack stays trustworthy
+  without the person having to audit it themselves. It is also free
+  distribution of a signal the catalogue already produces honestly (a status
+  change isn't invented, it's the same field `ToolCard.jsx`/`ToolDetail.jsx`/
+  `Compare.jsx` already render) — the kind of "cheapest win, data already
+  correct" shape the shipped freshness and weekly-archive entries both were.
+- **Smallest useful version (what to actually build):**
+  - New migration `0013_stack_health_notices.sql` (0011 is taken by the
+    shipped referral table, 0012 is already reserved by the still-unbuilt
+    win-back entry above — whichever of the two ships first should confirm
+    this stays 0013, not re-use 0012). One tiny table,
+    `stack_health_notices (user_id uuid, tool_slug text, notified_at
+    timestamptz not null default now(), primary key (user_id, tool_slug))`,
+    RLS enabled, zero anon/authenticated policies — same service-role-only
+    shape as every other write-only audit table in this schema. This is the
+    watermark: once a (user, tool) pair is in here, it is never re-sent for
+    that tool, even if the status flips Active→Uncertain→Active→Uncertain
+    again later — a single honest nudge per tool per person, not a recurring
+    alarm.
+  - Extend `alerts-send.js`'s existing daily invocation (same reasoning the
+    win-back entry gives for not spending a 12th function/cron slot): after
+    its current work, `import { TOOLS } from '../src/utils/toolsCatalog.js'`
+    and build a `Map<slug, status>` from it (small — 704 entries, no network
+    call, bundled into the function at build time same as `PLANS` already is
+    for the three API routes above).
+  - Pull `tool_refs?select=user_id,tool_slug&kind=eq.stack` via the existing
+    `rest()` helper (service role, bypasses RLS). For each row whose
+    `tool_slug` maps to a non-`'Active'` status in the map above and has no
+    matching row in `stack_health_notices`, resolve `user_id` to an email via
+    the shared admin-API sweep (see the build-order note above), and — only
+    for emails that also appear in `alert_subscribers` (the consent
+    boundary) — queue one short notice.
+  - One new email variant off the existing `sendEmail()`/`buildEmail()`-style
+    template (same plain inline-HTML, no new engine): "A tool in your stack
+    may need attention," listing the affected tool(s) by name with the
+    catalogue's own `note` text verbatim (never inventing a reason beyond
+    what's already stored — same restraint the original status-note entry
+    set) and a link straight to `/app/stack`. Reuses the same `List-
+    Unsubscribe` header pair `alerts-send.js` already sets.
+  - Insert the `stack_health_notices` row immediately after a successful
+    send, same after-send-succeeds ordering `last_notified_at` already uses,
+    so a failed send retries next run instead of silently counting as done.
+  - **What this would NOT include:** no change to the already-shipped
+    passive badge on `Stack.jsx` (it stays, this is additive); no polling or
+    real-time push — one check per existing daily cron run; no notice for
+    `kind = 'saved'` (Favorites) rows — scoped to the stack only, the same
+    "stack is the commitment surface, Favorites is browsing" distinction the
+    badge entry already drew; no re-notify on repeat degradation of the same
+    tool (the watermark is permanent per tool per person, not a cooldown); no
+    new `api/` route, no new cron entry, no new provider or dependency.
+- **Build size:** M — one small new table + RLS, one `TOOLS` import and one
+  `tool_refs` read added to an existing cron, one admin-API identity
+  resolution (shared with the sibling win-back entry's own identical need),
+  one new email template reusing the existing send/stamp pattern. No schema
+  change to `tool_refs` or `alert_subscribers` themselves, no new function or
+  cron slot.
+- **Found:** 2026-11-30 21:08 UTC
