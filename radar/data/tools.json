@@ -23020,5 +23020,36 @@
     "enrichedBy": "llm",
     "lifecycle": "published",
     "version": 1
+  },
+  {
+    "slug": "topaz-mask-ai",
+    "name": "topaz-mask-ai",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "freemium",
+    "pricing": "Check site",
+    "level": "intermediate",
+    "blurb": "AI-assisted image masking tool for precise portrait and product photo editing on Windows.",
+    "audience": "Photo Editors",
+    "dev": "Topaz Labs",
+    "year": 2026,
+    "website": "https://realfire1.github.io/topaz-mask-ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "image editing",
+      "masking",
+      "portrait",
+      "product"
+    ],
+    "source": "github",
+    "sourceUrl": "https://github.com/realfire1/topaz-mask-ai",
+    "discoveredAt": "2026-12-01T10:11:02.813Z",
+    "updatedAt": "2026-12-01T10:11:02.813Z",
+    "contentHash": "5bd4a36d0aba8822",
+    "confidence": 0.95,
+    "enrichedBy": "llm",
+    "lifecycle": "published",
+    "version": 1
   }
 ]

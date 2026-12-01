@@ -45059,5 +45059,59 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "course-topaz-mask-ai",
+    "toolSlug": "topaz-mask-ai",
+    "title": "Master topaz-mask-ai",
+    "objectives": [
+      "Accurately mask complex subject edges (hair, fur) using AI.",
+      "Refine AI selections using manual masking tools within Topaz Mask AI.",
+      "Apply targeted, localized edits (e.g., dodge/burn) to the isolated subject."
+    ],
+    "modules": [
+      {
+        "title": "AI Subject Isolation for Portraits",
+        "estMinutes": 10,
+        "steps": [
+          "Load a portrait image into Topaz Mask AI.",
+          "Select 'Portrait' preset and let the AI generate the initial mask.",
+          "Review the mask quality, paying attention to boundary accuracy."
+        ]
+      },
+      {
+        "title": "Manual Refinement of Product Edges",
+        "estMinutes": 15,
+        "steps": [
+          "Load a product photo (e.g., jewelry) and select the object mask.",
+          "Use the 'Brush Refine' tool to manually paint over any missed product details or background bleed.",
+          "Adjust the Feather/Feathering slider until the edge blending looks natural."
+        ]
+      },
+      {
+        "title": "Applying Masked Edits",
+        "estMinutes": 10,
+        "steps": [
+          "Select the isolated subject mask.",
+          "Choose the 'Dodge/Burn' function and apply subtle local enhancement.",
+          "Export the result, ensuring the mask data is correctly saved with the image output."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-image editing",
+      "skill-masking",
+      "skill-portrait",
+      "skill-product"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Windows software navigation.",
+      "Familiarity with standard photo editing concepts (masking, dodging/burning)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-01T10:11:02.813Z"
   }
 ]

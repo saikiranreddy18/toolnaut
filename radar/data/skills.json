@@ -914,7 +914,8 @@
       "ai-video-generator",
       "topaz-studio",
       "mem-ai-labs",
-      "nvidia-omniverse-create"
+      "nvidia-omniverse-create",
+      "topaz-mask-ai"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -984,7 +985,8 @@
       "course-ai-video-generator",
       "course-topaz-studio",
       "course-mem-ai-labs",
-      "course-nvidia-omniverse-create"
+      "course-nvidia-omniverse-create",
+      "course-topaz-mask-ai"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -15481,11 +15483,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "free-ai-image-tools-no-signup",
-      "old-photo-life"
+      "old-photo-life",
+      "topaz-mask-ai"
     ],
     "courses": [
       "course-free-ai-image-tools-no-signup",
-      "course-old-photo-life"
+      "course-old-photo-life",
+      "course-topaz-mask-ai"
     ],
     "updatedAt": "2026-09-09T13:45:32.864Z"
   },
@@ -26913,5 +26917,44 @@
       "course-nvidia-omniverse-create"
     ],
     "updatedAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "id": "skill-masking",
+    "name": "masking",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "topaz-mask-ai"
+    ],
+    "courses": [
+      "course-topaz-mask-ai"
+    ],
+    "updatedAt": "2026-12-01T10:11:02.813Z"
+  },
+  {
+    "id": "skill-portrait",
+    "name": "portrait",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "topaz-mask-ai"
+    ],
+    "courses": [
+      "course-topaz-mask-ai"
+    ],
+    "updatedAt": "2026-12-01T10:11:02.813Z"
+  },
+  {
+    "id": "skill-product",
+    "name": "product",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "topaz-mask-ai"
+    ],
+    "courses": [
+      "course-topaz-mask-ai"
+    ],
+    "updatedAt": "2026-12-01T10:11:02.813Z"
   }
 ]

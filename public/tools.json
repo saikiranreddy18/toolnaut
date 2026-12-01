@@ -17212,5 +17212,28 @@
       "omniverse"
     ],
     "discoveredAt": "2026-11-30T22:39:14.619Z"
+  },
+  {
+    "slug": "topaz-mask-ai",
+    "name": "topaz-mask-ai",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "freemium",
+    "pricing": "Check site",
+    "level": "intermediate",
+    "blurb": "AI-assisted image masking tool for precise portrait and product photo editing on Windows.",
+    "audience": "Photo Editors",
+    "dev": "Topaz Labs",
+    "year": 2026,
+    "website": "https://realfire1.github.io/topaz-mask-ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "image editing",
+      "masking",
+      "portrait",
+      "product"
+    ],
+    "discoveredAt": "2026-12-01T10:11:02.813Z"
   }
 ]
