@@ -7,6 +7,11 @@
 // SHIPPED — pulled from that day's real commit, not invented.
 export const CHANGELOG = [
   {
+    date: '2026-12-01',
+    title: 'Sharing a tool or category now shows the right picture',
+    body: "Pasting a tool page or a category page (like /tools/design) into Slack, X, or iMessage used to preview the same homepage image no matter what you shared. Every tool and category page now shows its own category picture in the link preview.",
+  },
+  {
     date: '2026-11-30',
     title: 'New tools get a permanent weekly page',
     body: "\"New AI tools\" used to be a rolling 30-day list that quietly dropped each tool a month after it was found, so a link to it went stale. It now also archives every past week at its own permanent address, linked from a \"Past weeks\" list at the bottom of the page.",
