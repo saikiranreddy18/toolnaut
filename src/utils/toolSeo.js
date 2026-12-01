@@ -38,6 +38,13 @@ export function toolTitle(t) {
   return `${t.name} — pricing, features & alternatives | Toolnaut`
 }
 
+// No per-tool render (1,100+ is a separate v2) — the tool's own category
+// picture is a true, honest default: a Design tool's card at least shows the
+// right domain, unlike every page sharing the homepage's picture today.
+export function toolOgImage(t) {
+  return `${SITE}/og/${t.category}.png`
+}
+
 export function toolDescription(t) {
   const bits = [
     t.blurb ? t.blurb.replace(/\.$/, '') + '.' : '',

@@ -23,7 +23,7 @@ const imp = (p) => import(pathToFileURL(resolve(p)).href)
 
 const { TOOLS, hydrateCatalog } = await imp('src/utils/toolsCatalog.js')
 const { isCatalogNoise } = await imp('src/utils/prominence.js')
-const { SITE, toolPath, toolTitle, toolDescription, toolJsonLd, toolStaticHtml, relatedTools } = await imp('src/utils/toolSeo.js')
+const { SITE, toolPath, toolTitle, toolDescription, toolOgImage, toolJsonLd, toolStaticHtml, relatedTools } = await imp('src/utils/toolSeo.js')
 
 // The live radar catalogue, merged the same way the app merges it at startup.
 const live = join(DIST, 'tools.json')
@@ -64,6 +64,9 @@ function head(t, related) {
   attr(/(<meta property="og:url" content=")[^"]*(")/, url)
   attr(/(<meta name="twitter:title" content=")[^"]*(")/, title)
   attr(/(<meta name="twitter:description" content=")[^"]*(")/, desc)
+  const image = toolOgImage(t)
+  attr(/(<meta property="og:image" content=")[^"]*(")/, image)
+  attr(/(<meta name="twitter:image" content=")[^"]*(")/, image)
   const ld = JSON.stringify(toolJsonLd(t, related)).replace(/</g, '\\u003c')
   return h.replace('</head>', () => `<script type="application/ld+json" id="route-jsonld">${ld}</script>\n  </head>`)
 }

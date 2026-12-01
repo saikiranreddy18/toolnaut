@@ -199,6 +199,8 @@ function patchHead(head, m) {
   swapAttr(/(<meta property="og:url" content=")[^"]*(")/, m.ogUrl)
   swapAttr(/(<meta name="twitter:title" content=")[^"]*(")/, m.twitterTitle)
   swapAttr(/(<meta name="twitter:description" content=")[^"]*(")/, m.twitterDescription)
+  swapAttr(/(<meta property="og:image" content=")[^"]*(")/, m.ogImage)
+  swapAttr(/(<meta name="twitter:image" content=")[^"]*(")/, m.twitterImage)
   // </script> inside the JSON string would close the tag early; escaping "<"
   // as \u003c is the standard way to embed arbitrary JSON in a script body.
   if (m.jsonLd) out = out.replace('</head>', () => `<script type="application/ld+json">${m.jsonLd.replace(/</g, '\\u003c')}</script>\n  </head>`)
@@ -232,6 +234,8 @@ for (const route of ROUTES) {
       ogUrl: document.querySelector('meta[property="og:url"]')?.content || '',
       twitterTitle: document.querySelector('meta[name="twitter:title"]')?.content || '',
       twitterDescription: document.querySelector('meta[name="twitter:description"]')?.content || '',
+      ogImage: document.querySelector('meta[property="og:image"]')?.content || '',
+      twitterImage: document.querySelector('meta[name="twitter:image"]')?.content || '',
       jsonLd: document.getElementById('route-jsonld')?.textContent || '',
     }))
 

@@ -43,6 +43,7 @@ export default function CategoryLanding() {
             DOMAIN_BLURB[domain] ||
             `${tools.length} AI tools for ${meta.name.toLowerCase()}, with pricing, difficulty and what each one is actually for.`,
           path: `/tools/${domain}`,
+          image: `${SITE}/og/${domain}.png`,
           jsonLd: {
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',

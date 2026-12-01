@@ -49,9 +49,10 @@ function setLink(rel, href) {
  * @param {string} [o.title]        full <title>; falls back to the site default
  * @param {string} [o.description]  meta description AND og:description
  * @param {string} [o.path]         route path, e.g. '/tools/code' — drives canonical + og:url
+ * @param {string} [o.image]        absolute og:image/twitter:image URL; falls back to index.html's default
  * @param {object} [o.jsonLd]       structured data, emitted as application/ld+json
  */
-export function useHead({ title, description, path, jsonLd, noindex = false } = {}) {
+export function useHead({ title, description, path, image, jsonLd, noindex = false } = {}) {
   // Serialised so a fresh object literal on every render does not re-run this.
   const ld = jsonLd ? JSON.stringify(jsonLd) : null
 
@@ -67,6 +68,10 @@ export function useHead({ title, description, path, jsonLd, noindex = false } = 
     setMeta('meta[property="og:url"]', 'property', 'og:url', url)
     setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', t)
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', d)
+    if (image) {
+      setMeta('meta[property="og:image"]', 'property', 'og:image', image)
+      setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', image)
+    }
     setLink('canonical', url)
 
     // Routes that exist but should not be found. The tag is REMOVED rather than
@@ -89,7 +94,7 @@ export function useHead({ title, description, path, jsonLd, noindex = false } = 
       s.textContent = ld
       document.head.appendChild(s)
     }
-  }, [title, description, path, ld, noindex])
+  }, [title, description, path, image, ld, noindex])
 }
 
 export { SITE }
