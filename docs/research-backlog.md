@@ -12115,3 +12115,107 @@ without changing it, logs that in the archive file, not here.** Only append to
   change to `tool_refs` or `alert_subscribers` themselves, no new function or
   cron slot.
 - **Found:** 2026-11-30 21:08 UTC
+
+---
+
+### Every crawlable page on the entire site shares one og:image — title and description are already personalized per route, the social preview picture never is
+- **Status:** OPEN
+- **Seen in:** not a single competitor's trick but the baseline every content
+  -per-URL product meets before shipping per-route SEO at all — a Twitter/
+  Slack/Discord/iMessage card is judged on its picture first, text second,
+  and every reference product already named in this file (G2, Capterra,
+  There's An AI For That, Futurepedia) ships a distinct card image per
+  listing, not just a distinct title. The sibling "Sharing a stack link..."
+  entry above cites the same scraper list (Twitterbot, Slackbot, Discordbot,
+  facebookexternalhit, WhatsApp, LinkedInBot, TelegramBot — none execute JS)
+  for the one route family that genuinely can't be prerendered. This entry
+  is the opposite case: routes this codebase already prerenders correctly
+  for text, that still fail the same picture test.
+- **Gap:** traced every per-route head mechanism in the codebase and found
+  none of them ever touch `og:image`/`twitter:image`:
+  - `src/utils/head.js`'s `useHead()` (the one function every route-level
+    page calls — confirmed via `grep -rln "useHead("` across `src/pages/`,
+    10 hits including `ToolDetail.jsx`, `CategoryLanding.jsx`, `Compare.jsx`,
+    `Pricing.jsx`) sets `title`, `description`, `og:title`, `og:description`,
+    `og:url`, `twitter:title`, `twitter:description`, and `canonical`
+    (`head.js:52-90`) — its JSDoc (`head.js:46-50`) documents every param it
+    accepts and `image` is not one of them.
+  - `scripts/prerender.mjs`, which bakes `useHead()`'s live DOM output into
+    the 30 static marketing/category/collection/vs-page routes in its
+    `ROUTES` array (`prerender.mjs:42-70`), reads 9 head fields off the
+    rendered page in `patchHead`'s eval block (`prerender.mjs:222-232`) —
+    `ogImage`/`twitterImage` are not among them, and `patchHead` itself
+    (`prerender.mjs:189-203`) has no `swapAttr` call for either tag.
+  - `scripts/gen-tool-pages.mjs`, which string-templates a static page per
+    catalog tool (not Playwright-driven — its own top comment says why:
+    "about a second each in a browser," so it renders from
+    `src/utils/toolSeo.js`'s pure `toolTitle()`/`toolDescription()` instead),
+    swaps `og:title`/`og:description`/`twitter:title`/`twitter:description`/
+    `og:url`/canonical per tool (`gen-tool-pages.mjs:58-64`) and has the
+    identical blank spot — no `og:image`/`twitter:image` swap, and
+    `toolSeo.js` has no `toolOgImage()`-shaped export to swap from if it did
+    (`grep -n "^export function" toolSeo.js` lists 7 exports, none image
+    -named).
+  - Net effect, confirmed by building and grepping `dist/`: `index.html:21`'s
+    one static `<meta property="og:image" content="https://toolnaut.xyz/
+    og.png">` (194KB, the homepage's own card) is what every one of the 6
+    `/tools/<category>` domain pages, all 7 `/collections/*` pages, both
+    `/vs/*` pages, and — the largest surface by far — all 1,100+ individual
+    `/ai-tools/<slug>` tool pages ship verbatim. A Slack preview of
+    `toolnaut.xyz/ai-tools/midjourney` and one of `toolnaut.xyz/ai-tools/
+    notion-ai` render pixel-identical pictures; only the text beside them
+    differs.
+- **Why it matters:** the picture is what a feed scroll or a pasted link
+  actually stops on — the text is what someone reads after that, not
+  instead of it. Every one of the 1,100+ tool pages is this product's actual
+  long-tail SEO/sharing surface (confirmed count from `gen-tool-pages.mjs`'s
+  own comment and the `isCatalogNoise`-filtered `tools` array it builds),
+  and right now a link to any of them carries the Toolnaut homepage's
+  picture, not a hint of which tool it's actually about. This is strictly
+  worse for a tool page specifically — the homepage card is at least honest
+  about what clicking it leads to; a tool page's identical card is not.
+- **Smallest useful version (what to actually build):** no per-tool unique
+  image (1,100 individual renders is a real v2, not this), no new
+  serverless function (the `api/` directory is already at 11 of the Hobby
+  plan's 12 routes per the two sibling entries above contesting the last
+  slot) — generate a handful of **static, build-time** images instead, one
+  per the catalog's own 6 `category` values (`code`/`design`/`writing`/
+  `data`/`automation`/`learning` — confirmed the only 6 values present by
+  scanning every `"category": "..."` in `toolsCatalog.js`, and they already
+  line up 1:1 with `prerender.mjs`'s six `/tools/<category>` routes):
+  - New `scripts/make-category-og-images.mjs`, copying
+    `scripts/make-checkout-logo.mjs`'s exact existing pattern line-for-line
+    (Playwright `chromium.launch()` → `setContent()` with a small inline-
+    styled HTML snippet → `page.screenshot()`) — that script already proves
+    this exact "render HTML to a static PNG at build time, no new
+    dependency" technique works in this repo, for a different asset. Six
+    1200×630 renders, each just the category's display name, its icon
+    (`CategoryLanding.jsx` already has one per category to copy the glyph
+    from), and the site wordmark, written to `public/og/<category>.png`.
+    Run once, checked into git like `public/og.png` already is — not
+    regenerated on every build, since nothing about a category's name or
+    icon changes per deploy.
+  - Add a `toolOgImage(t)` export to `toolSeo.js` returning
+    `${SITE}/og/${t.category}.png` and wire it into `gen-tool-pages.mjs`'s
+    existing `attr()` calls (`:62-66`) as two more lines —
+    `og:image`/`twitter:image` — exactly the same shape as the six lines
+    already there for title/description/url.
+  - Same addition to `prerender.mjs`: one more field in the `page.evaluate`
+    read (`:224-232`) and one more `swapAttr` in `patchHead` (`:189-203`),
+    fed by having `useHead()` accept and set an optional `image` param in
+    the first place (`head.js:52`, the one place currently missing it) so
+    `CategoryLanding.jsx` et al. can pass their own category's image through
+    the same mechanism they already use for title/description — no second
+    code path.
+  - **What this would NOT include:** no per-tool image generation (bounded
+    out as a separate, bigger v2 above); no change to the already-scoped
+    `/s/:slugs` middleware plan in the sibling entry, which already
+    explicitly deferred image work for that one unprerenderable route family
+    — this entry only touches routes that are already correctly
+    prerendered for text; no redesign of `/og.png` itself or the homepage's
+    card.
+- **Build size:** S — reuses an existing in-repo script pattern verbatim for
+  a new asset, one new pure-function export, two small per-script wiring
+  edits, one new optional `useHead()` param. No new dependency, no new
+  `api/` route, no database change.
+- **Found:** 2026-12-01 09:04 UTC

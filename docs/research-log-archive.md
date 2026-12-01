@@ -7727,3 +7727,51 @@ reaching for a new build.
 No code change beyond the backlog/archive edits (docs-only pass; `npm test`
 365/365, `npm run build`, and `npm run smoke` all green on current `master`
 before this commit).
+
+---
+### Research check 2026-12-01 09:04 UTC — found and logged one new gap: og:image never varies per route
+
+Research run (UTC hour 09, an off-schedule firing — not one of the usual
+00:03/06:03/12:03/18:03 slots, but the hour-based job selection applies the
+same regardless). `npm ci` clean. CI: unauthenticated `gh api
+repos/saikiranreddy18/toolnaut/actions/runs?branch=master` shows the latest
+`Release` run (sha `89a44e2`) completed/success, and its own `check-runs`
+list both `release` and `verify` as completed/success — no red CI. No open
+issue labelled `agent-fixable` (`gh api .../issues?labels=agent-fixable`
+returns empty). `npm run radar:health` -> STATUS: OK (1 run in the 26h
+window, 10 tools published 10.4h ago, feed at 726 tools) — no radar action
+needed.
+
+The previous run (06:03 UTC, 3h earlier) had already done a thorough fresh
+competitor/problem-area sweep and found nothing new, and had already
+re-verified the stalest OPEN entry. Rather than re-tread that same ground,
+this run picked one specific, previously-unchecked mechanical question:
+given the sibling "Sharing a stack link..." OPEN entry already proves
+`og:image` is a known weak spot for the one route family that *can't* be
+prerendered, does `og:image` actually vary correctly on the routes this
+codebase claims *are* already correctly prerendered? Traced every per-route
+head-tag mechanism in the repo (`src/utils/head.js`'s `useHead()`,
+`scripts/prerender.mjs`'s `patchHead()`, `scripts/gen-tool-pages.mjs`'s own
+`head()` templating) and confirmed none of the three ever reads or writes
+`og:image`/`twitter:image` — every one of the 30 prerendered marketing/
+category/collection/vs pages and all 1,100+ individually-generated tool
+pages ships the identical static homepage `/og.png`. Verified by building
+and grepping `dist/` directly rather than trusting the source alone. Logged
+as a new OPEN entry ("Every crawlable page on the entire site shares one
+og:image...") rather than folding it into the existing share-link entry,
+since the fix, the affected routes, and the build mechanism (static
+build-time category images reusing `make-checkout-logo.mjs`'s existing
+Playwright-screenshot pattern, zero new dependency or `api/` route) are all
+distinct from that entry's Edge Middleware plan for the one route family it
+correctly scoped itself out of.
+
+Also re-checked the six long-stale BUILT-UNMERGED PRs flagged by the
+previous run (#57/#70 ga4-cookie-consent, #75 stack-overlap-warning, #86
+api-cost-calculator, #91 discover-hidden-gems-rail, #105 rss-feed) — all
+still open against `master`, unchanged since the prior check a few hours
+ago. Not re-flagging in the backlog itself (already flagged once, nothing
+new to add); still a human/feature-run decision, not a research-run one.
+
+No code change beyond the backlog/archive edits (docs-only pass; `npm test`,
+`npm run build`, and `npm run smoke` all green on current `master` before
+this commit).
