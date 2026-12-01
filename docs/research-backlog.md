@@ -9486,6 +9486,22 @@ without changing it, logs that in the archive file, not here.** Only append to
   this entry opened with, and neither changes the smallest-useful-version
   plan — they're additional evidence the task-first guide shape is a
   real, live pattern in this category, not a hypothetical one.
+- **Re-verified 2026-12-01 06:03 UTC — stalest OPEN entry again (8 days
+  since the last touch above), re-checked every citation against current
+  master:** still fully unbuilt — `src/content/guides.js`,
+  `src/pages/Guide.jsx`, `src/pages/Guides.jsx` and any `/guides` route all
+  still don't exist (confirmed via direct `ls`/`grep`, zero hits).
+  `scripts/prerender.mjs`'s `ROUTES` array is now at `:42-72` (30 entries,
+  unchanged in substance — still only product surfaces, no guide route).
+  `ContactSection.jsx`'s "Resources" column is now at `:44-53` (still the
+  same 6 links: How it works, How we choose, What's new, Developer API, MCP
+  servers, Open the app) — unchanged mismatch. `Learning.jsx` is still
+  gated, now at `App.jsx:168` (shifted from `:166`), still not public. Build
+  size still S; this is now the third consecutive research pass finding
+  this entry completely untouched since 2026-09-20. This run's own
+  competitor sweep (see the research log for 2026-12-01 06:03 UTC) turned up
+  nothing that changes the plan — if tonight's feature run wants the gap
+  least likely to need a second look before shipping, this is it.
 
 ---
 

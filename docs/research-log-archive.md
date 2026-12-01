@@ -7656,3 +7656,74 @@ as optional-polish guidance, not a scope change.
 Nothing cleared the bar for a new backlog entry. No code change beyond the
 backlog/archive edits (docs-only pass; `npm test` 356/356, `npm run build`,
 and `npm run smoke` all green on current `master` before this commit).
+
+---
+### Research check 2026-12-01 06:03 UTC — no new gap found, stalest entry re-verified, one ops finding flagged
+
+Research run (UTC hour 06). `git log origin/master -1` is the radar's own
+`chore(radar): publish newly discovered tools` commit; CI/Release both green
+on that sha (checked via `gh api repos/.../actions/runs?branch=master`). No
+issue labelled `agent-fixable` open. `npm run radar:health` -> STATUS: OK (1
+run in 26h window, 10 tools published 7.4h ago, feed at 726 tools).
+
+Spent this hour on genuinely new competitor/problem-area research rather
+than re-treading the ~20 already-deeply-specced OPEN entries (every one of
+them already carries a full "Smallest useful version" section — spot-checked
+the three shortest by line count, none thin enough to deepen). Checked, via
+fresh `WebSearch`/`WebFetch`, for anything not already covered:
+
+- General "AI tool directory trends 2026" and recent Product Hunt directory
+  launches — mostly low-quality directory clones with no transferable
+  pattern; the one substantive source (tooldirectory.ai's own "state of AI
+  search in 2026: five shifts" post, a competitor already studied in this
+  file) named consolidation/ownership-change tracking, agents-in-production,
+  voice-as-infrastructure, regulated-vertical adoption, and a larger-than-
+  expected tool graveyard. Checked each against the catalog and this file:
+  voice (`Customer Support & Voice Agents`, `Audio, Music & Voice`), agents
+  (`AI Agents & Automation`), and the regulated verticals (`Healthcare &
+  Wellness`, `Legal`, `Finance & Accounting`) already exist as
+  `SOURCE_CATEGORIES` entries (`toolsCatalog.js:19-45`) — not a gap.
+  Ownership-change/shutdown tracking is already the exact substance of the
+  already-OPEN "Tool graveyard page" entry above.
+- Browser-extension/lookup-surface patterns (Raycast, VS Code, Alfred,
+  bookmarklets) — all already folded into the already-OPEN "No lookup
+  surface outside toolnaut.xyz" entry, which explicitly names and rules out
+  Raycast as a hypothetical downstream consumer rather than a build target.
+- PWA/installability, i18n/locale, public roadmap/upvoting, dark mode — each
+  grepped individually; all either already shipped, already ruled out
+  in-line inside an existing entry (no backend for cross-visitor upvoting),
+  or not a fit for a static-catalog SPA.
+
+Nothing cleared the bar for a new entry. Computed last-touch dates across
+all 20 real OPEN entries directly (title + every `Found`/`Re-verified`/
+`Deepened` date in each block); "No educational/how-to content" was stalest
+(last touched 2026-11-23, 8 days) despite being the cheapest fully-specced
+OPEN entry in the file (Build size S) and having already had two prior
+re-verification passes with zero lines built. Re-verified it in full against
+current `master`: still completely unbuilt — no `src/content/guides.js`,
+`src/pages/Guide.jsx`/`Guides.jsx`, or `/guides` route exist anywhere.
+`scripts/prerender.mjs`'s `ROUTES` array has grown to `:42-72` (30 entries,
+substance unchanged) and `ContactSection.jsx`'s "Resources" column shifted
+to `:44-53` (still the same 6 product-page links, same label-vs-reality
+mismatch); `Learning.jsx`'s route gate shifted to `App.jsx:168`. Folded the
+re-verification directly into the entry rather than duplicating it here.
+
+**Ops finding, not a product gap — flagged for the owner, not acted on:**
+`gh api repos/.../pulls` shows six PRs this backlog already marks "BUILT,
+UNMERGED" sitting open against `master`, several for months (#57 and #70,
+both `ga4-cookie-consent`, opened 2026-09-20 and 2026-09-22; #75
+`stack-overlap-warning`, 2026-09-23; #86 `api-cost-calculator`, 2026-10-01;
+#91 `discover-hidden-gems-rail`, 2026-10-04; #105 `rss-feed`, 2026-11-21;
+also #89 `access-method-facet`, already-built per its own backlog entry).
+All still report `mergeable_state: unknown` (GitHub hasn't recomputed
+mergeability against current `master`, likely stale). These are already-
+built, already-reviewed-by-nobody feature branches, not research findings —
+merging or closing them is a human/feature-run decision this run did not
+make, since this project's "never merge your own PR" rule and this run's own
+scope (research only, no shipping) both apply. Noting it here so whoever
+next picks up the feature run sees six free features sitting idle before
+reaching for a new build.
+
+No code change beyond the backlog/archive edits (docs-only pass; `npm test`
+365/365, `npm run build`, and `npm run smoke` all green on current `master`
+before this commit).
