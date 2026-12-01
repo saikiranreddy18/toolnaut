@@ -7775,3 +7775,61 @@ new to add); still a human/feature-run decision, not a research-run one.
 No code change beyond the backlog/archive edits (docs-only pass; `npm test`,
 `npm run build`, and `npm run smoke` all green on current `master` before
 this commit).
+
+---
+### Research check 2026-12-01 15:03 UTC — fresh competitor sweep plus stalest-entry re-verify, nothing new survives
+
+Research run (UTC hour 15, an off-schedule firing — not one of the usual
+00:03/06:03/12:03/18:03 slots, but the hour-based job selection applies the
+same regardless). `npm ci` clean. CI: `gh api
+repos/saikiranreddy18/toolnaut/commits/master` -> sha `d28ed2a`, both its
+`release` and `verify` check-runs completed/success — no red CI. No open
+issue labelled `agent-fixable` (`gh api .../issues?labels=agent-fixable`
+returns empty). `npm run radar:health` -> STATUS: OK (2 runs in the 26h
+window, 1 tool published 4.9h ago, feed at 727 tools) — no radar action
+needed.
+
+Spent this hour on a fresh competitor/problem-area sweep before touching the
+backlog, since the prior four runs today had already covered the file
+end-to-end. `WebSearch` for "AI tool directory new feature 2026
+personalization gamification trending" and "AI tool discovery platform
+tool-stack badges achievements gamification 2026" surfaced one genuinely new
+product, **stackd.cc** — a live leaderboard of AI-tool "stacks" (2-6 tools
+combined by builders), ranked by community upvotes and published as
+shareable cards. Checked it against this file's existing OPEN "No browsable
+gallery of shared stacks" entry (the product's own `/changelog` roadmap's
+#2 priority item per the 2026-11-28 re-verification already recorded
+there): stackd.cc's one feature beyond that entry's scoped plan — community
+upvotes/ranking on a published stack — is exactly the thing that entry's own
+"What this would NOT include" list already excludes from v1 ("no likes/
+comments on a published stack"), for the same reason (Community already
+owns discussion, and a public vote count needs its own abuse/spam
+handling this file hasn't scoped). Confirms the existing plan rather than
+changing it — not logged as a plan edit.
+
+A second search for "AI Tools Explorer" chrome extension OR AI-tool lookup
+browser extensions turned up nothing shaped differently from what the
+already-OPEN "No lookup surface outside toolnaut.xyz" entry already
+describes (several more directory-browsing extensions, none with this
+entry's specific "look up the tool I'm reading about right now" pattern).
+Since that entry was also this run's stalest OPEN entry (last touched
+2026-11-24, 7 days — every other OPEN entry has a 2026-11-27+ check),
+re-verified it directly against current `master`: `find . -iname
+"manifest.json" -not -path "*/node_modules/*"` still zero hits, no
+`extension/` directory exists, `matchesQuery()` is still exported from
+`src/utils/search.js:18`, `public/tools.json`'s field set (`slug, name,
+category, sourceCategory, price, pricing, level, blurb, audience, dev,
+year, website, status, note, tags, discoveredAt`) still carries everything
+a popup needs, and `vercel.json:96-99` still sets `Access-Control-Allow-
+Origin: *` on `/tools.json` (irrelevant to this gap's own buildability, as
+the entry already notes). One citation drifted by exactly 3 lines again:
+the status-badge conditional the plan would port is now at
+`src/pages/app/ToolDetail.jsx:227` (`{tool.status && tool.status !==
+'Active' && (...)}`), not 224-229 as the 2026-11-24 note had it — same
+block, same logic, just shifted. Not worth a backlog edit on its own; noted
+here in case it drifts again before someone builds this. Still OPEN, still
+Build size M, still unbuilt.
+
+No code change beyond this archive edit (docs-only pass; `npm test`
+365/365, `npm run build`, and `npm run smoke` — all 30 routes clean — all
+green on current `master` before this commit).
