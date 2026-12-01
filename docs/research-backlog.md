@@ -10269,6 +10269,26 @@ without changing it, logs that in the archive file, not here.** Only append to
   why this entry scoped a GitHub-issue-only, human-triaged flow instead of
   an automated one. Still OPEN, still Build size S, still the cheapest
   unbuilt entry in this file.
+- **Re-verified 2026-12-01 00:03 UTC:** stalest OPEN entry again (9 days
+  since the 11-22 check — every other OPEN entry has a note dated 11-27 or
+  later). Re-checked every citation against current `master`: `src/utils/
+  suggestTool.js` still exports exactly `buildSuggestToolUrl` and
+  `buildReportIssueUrl`, no third export — gap still fully unbuilt. Both
+  sibling link locations drifted again as each file kept growing: the
+  "Something wrong here?" link is now `src/pages/app/ToolDetail.jsx:290-295`
+  (was `:250-256`, file now 407 lines) and `src/pages/ToolPublic.jsx:107-112`
+  (was `:92-99`, file now 174 lines) — same markup, same `buildReportIssueUrl`
+  call, same plain-text/underline styling at both, substance of the plan
+  unaffected, only the line numbers a future build should use. Re-grepped
+  `claim` (case-insensitive) across all of `src/` and `radar/`: still only
+  `FounderRibbon.jsx`/`FounderOffer.jsx`'s unrelated "Claim founder
+  price"/"Claim founder access" checkout copy, `toolResources.js`'s
+  `tool_claims` table (vendor-sourced integration facts, not identity), and
+  `claimKey.js` (an unrelated `claim_key` normalizer for that same
+  integration-facts table) — no maker-facing claim-listing path exists
+  anywhere yet. Zero drift in substance. Still OPEN, still Build size S,
+  still the cheapest unbuilt entry in this file — a clean pick for the next
+  feature run if nothing higher-value edges it out.
 
 ---
 
