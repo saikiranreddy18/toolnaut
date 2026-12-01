@@ -2659,6 +2659,28 @@ without changing it, logs that in the archive file, not here.** Only append to
   and star-badge follow-ups. Still OPEN, still Build size S, plan
   unchanged; this is new corroborating evidence and one sharper pointer at
   a second consumer, not a change to what to actually build first.
+- **Re-verified 2026-12-01 12:06 UTC:** still the single stalest OPEN entry
+  (last touched 2026-11-24, 7 days — every other OPEN entry in the file now
+  has a 2026-11-27 or later touch). Re-read every cited file against current
+  `master`, zero substantive drift: `radar/sources/github.js:9` still
+  `sort=stars&order=desc`, line 25 still `raw: { stars: repo.stargazers_count,
+  ... }`; `radar/sources/hackernews.js:27` still `raw: { points: hit.points,
+  ... }`; `radar/enrich.js`'s two builders (`enrichFallback:108`,
+  `normalizeEnriched:135`) still only read `candidate.raw?.owner` (into `dev`,
+  lines 127/155), never `stars`/`points`; `radar/schema.js`'s
+  `HASHED_FIELDS`/`REQUIRED_TOOL_FIELDS`/`makeToolRecord` (lines 49/52/54)
+  still have no `popularity` field; `radar/scripts/sync-to-app.js`'s `FIELDS`
+  allowlist (line 12) is still the same 16 names, no `popularity`.
+  `src/utils/prominence.js`'s `FLAGSHIP` list and its own "source data has no
+  popularity signal" comment (lines 21-23) are unchanged. One citation drift:
+  `Discover.jsx`'s `newest`/`name` sort branches are now at lines 139-140 (not
+  136-137 — the file gained a few lines since the 11-24 note); `SORTS` is
+  still the array name, still at line 29. `src/utils/sortResults.js` still
+  exports only `compareByNewest`/`compareByName`, same shape the planned
+  `compareByPopularity` would match. Nothing else drifted. Still OPEN, still
+  Build size S, plan buildable exactly as scoped with the one corrected line
+  number above — this remains the single most buildable backend-free OPEN
+  gap in the file and a strong candidate for the next feature run.
 
 ---
 
