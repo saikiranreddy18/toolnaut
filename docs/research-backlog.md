@@ -12141,7 +12141,19 @@ without changing it, logs that in the archive file, not here.** Only append to
 ---
 
 ### Every crawlable page on the entire site shares one og:image — title and description are already personalized per route, the social preview picture never is
-- **Status:** OPEN
+- **Status:** SHIPPED ab5c2b6 — built exactly as scoped below: `scripts/
+  make-category-og-images.mjs` renders the 6 static 1200×630 PNGs to
+  `public/og/<category>.png` (Playwright screenshot, same pattern as
+  `make-checkout-logo.mjs`); `toolSeo.js` gained `toolOgImage(t)`; `useHead()`
+  gained an optional `image` param, wired from `CategoryLanding.jsx`; both
+  `gen-tool-pages.mjs` and `prerender.mjs` now swap `og:image`/`twitter:image`
+  the same way they already swap title/description. Verified post-build: the
+  homepage keeps `og.png`, `/tools/design` and every `/ai-tools/<slug>` page
+  now carry their own category's image (confirmed by grepping `dist/`). One
+  correction to this entry's own research: `CategoryLanding.jsx` never had a
+  per-category icon glyph to copy (checked — no such map exists anywhere in
+  `src/`), so the rendered image uses the site's icon.svg mark + category name
+  + accent color from `CATEGORY_META` instead of an icon that doesn't exist.
 - **Seen in:** not a single competitor's trick but the baseline every content
   -per-URL product meets before shipping per-route SEO at all — a Twitter/
   Slack/Discord/iMessage card is judged on its picture first, text second,

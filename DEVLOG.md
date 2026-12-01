@@ -9,6 +9,56 @@ shipped, and what is queued next. The ranked gap list itself lives in
 
 ---
 
+## 2026-12-01
+
+**Radar health:** `OK` — 2 runs in the last 26h window, 1 tool published in
+the most recent run (10:11 UTC, 7.9h before this write-up), feed now at 727
+published tools. `npm run radar:health` exits 0. CI was green on master and no
+open `agent-fixable` issues at the start of this run, so the feature run
+proceeded straight into the backlog.
+
+**Researched today:** four passes before this one. 00:09 UTC re-verified the
+vendor-claim-listing entry and fixed drifted line references; 03:06 UTC
+re-verified the tool-graveyard entry, zero drift; 06:13 UTC re-verified the
+stalest OPEN entry and logged a competitor sweep; 09:12 UTC logged today's one
+genuinely new gap — every crawlable page on the site (6 category pages, all
+1,100+ tool pages) sharing the homepage's one `og:image`, title and
+description already personalized per route but the social-preview picture
+never was; 12:10 and 15:10 UTC re-verified the stalest OPEN entry twice more,
+no drift either time. That 09:12 entry is the one this run drained.
+
+**Shipped today:** **`ab5c2b6`** — per-category `og:image`/`twitter:image` on
+every category and tool page. `scripts/make-category-og-images.mjs` renders 6
+static 1200×630 PNGs to `public/og/<category>.png` (Playwright screenshot,
+copying `make-checkout-logo.mjs`'s exact existing pattern — no new
+dependency); `toolSeo.js` gained `toolOgImage(t)`; `useHead()` gained an
+optional `image` param, wired from `CategoryLanding.jsx`; `gen-tool-pages.mjs`
+and `prerender.mjs` both now swap `og:image`/`twitter:image` the same way they
+already swap title/description/canonical. Verified post-build by grepping
+`dist/`: the homepage keeps `og.png`, `/tools/design` now serves
+`/og/design.png`, and a sampled `/ai-tools/<slug>` page serves its tool's own
+category image. One correction to the backlog entry's own research along the
+way: it claimed `CategoryLanding.jsx` already had a per-category icon glyph to
+copy — it does not, confirmed by searching the whole of `src/` for any such
+map, so the rendered image uses the site's own icon mark + category name +
+`CATEGORY_META`'s accent color instead. All 365 tests pass, build confirms
+the swapped tags in `dist/`, smoke renders every route with 0 console errors.
+**Visible on the live site immediately** — pure build-time/static-HTML
+change, no backend dependency, deploys straight from this push (a fresh
+social-card fetch, e.g. pasting a link into Slack, will show the new picture
+right away; a platform that already cached the old card from an earlier share
+may keep showing it until that cache expires, which is normal for every og:
+image change anywhere).
+
+**Queued next:** the email-capture/welcome-email function-slot conflict still
+blocks the dormant-user win-back email and the degraded-stack-tool
+notification entries (both OPEN, both scoped down to extending the existing
+`alerts-send.js` cron rather than a new function slot). Price-change
+detection and the weekly-trending-tools Pro-tier promise remain the next
+backend-free-ish candidates worth a closer look.
+
+---
+
 ## 2026-11-30
 
 **Radar health:** `OK` — 2 runs in the last 26h window, 2 tools published in
