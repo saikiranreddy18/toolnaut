@@ -3209,6 +3209,29 @@ without changing it, logs that in the archive file, not here.** Only append to
   existing `status`/`note` data, still Build size S), just corroborates it
   further. Added here rather than opening a new entry, since it's the same
   gap, not a new one.
+- **Re-verified 2026-12-01 03:06 UTC:** stalest OPEN entry again (8 days
+  since the 11-23 00:03 UTC check — every other OPEN entry's own last note
+  is dated 11-24 or later, confirmed against a full re-sort of all 19 real
+  OPEN entries' latest `Found`/`Deepened`/`Re-verified` dates). Re-checked
+  every citation against current `master`, zero substantive drift:
+  `grep -o '"status": "[A-Za-z]*"' src/utils/toolsCatalog.js` is still
+  exactly 652 `Active` / 52 `Uncertain`, and a proper per-entry check (not
+  just a key-presence grep) confirms 47 of 52 `Uncertain` rows still carry a
+  non-empty `note` — 5 still blank, same as every prior check. `App.jsx`'s
+  route block drifted by one line again (an unrelated route landed above
+  it): `/tools/:domain` is now `:134` (was `:133`), `/ai-tools/:slug` is now
+  `:140` (was `:139`) — `/graveyard` still belongs between them, same
+  corrected plan. `ToolPublic.jsx`'s `facts` array (line 38) still renders
+  only `['Worth knowing', tool.note]` at line 43, no `status` row — the
+  small separate fix flagged in the 09-20 deepening is still there and still
+  unbuilt. `public/sitemap.xml` and `scripts/smoke.mjs` both still have zero
+  `/graveyard` hits (`grep -c`, both files). `scripts/smoke.mjs`'s `routes`
+  array (still line 32) has grown to 30 entries — `/new` and `/new/2024-W01`
+  landed since the last check, from the 2026-11-30 weekly-archive ship — but
+  still no `/graveyard`. Nothing drifted in substance: still Build size S,
+  still zero backend, still the most build-ready unbuilt entry in this file.
+
+---
 
 ### Embeddable "Featured on Toolnaut" badge — the standard directory backlink loop, missing entirely
 - **Status:** OPEN
