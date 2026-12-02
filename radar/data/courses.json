@@ -45113,5 +45113,630 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-01T10:11:02.813Z"
+  },
+  {
+    "id": "course-llm-security-pipeline",
+    "toolSlug": "llm-security-pipeline",
+    "title": "Master LLM-security-pipeline",
+    "objectives": [
+      "Integrate LLM-security-pipeline with a Redis backend for async state management.",
+      "Configure multi-pod deployment guards for latency-sensitive LLM services.",
+      "Monitor and debug asynchronous security policy enforcement across distributed pods."
+    ],
+    "modules": [
+      {
+        "title": "Redis Integration & Async Guard Setup",
+        "estMinutes": 20,
+        "steps": [
+          "Configure `redis_connection_string` in the pipeline YAML.",
+          "Verify asynchronous message queueing is active via pipeline logs.",
+          "Test a simulated prompt against the guard, confirming Redis write/read."
+        ]
+      },
+      {
+        "title": "Multi-Pod Deployment Configuration",
+        "estMinutes": 25,
+        "steps": [
+          "Apply the pipeline manifest to a multi-pod K8s cluster.",
+          "Inspect pod readiness probes, ensuring pipeline health check passes.",
+          "Trigger traffic flow between two pods and confirm unified security enforcement."
+        ]
+      },
+      {
+        "title": "Advanced Monitoring & Debugging",
+        "estMinutes": 15,
+        "steps": [
+          "Use `pipeline-cli monitor --trace` to follow an enforcement decision.",
+          "Examine Redis keyspace metrics for queue backlogs or dead-lettering.",
+          "Simulate a security bypass attempt and validate the failure response logging."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-llm",
+      "skill-security",
+      "skill-redis",
+      "skill-async"
+    ],
+    "prerequisites": [
+      "Proficiency in Kubernetes multi-pod deployment.",
+      "Working knowledge of Redis data structures and async operations.",
+      "Familiarity with advanced LLM security concepts (e.g., jailbreaking vectors)."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-pepper",
+    "toolSlug": "pepper",
+    "title": "Master Pepper",
+    "objectives": [
+      "Configure a private agent-only chat room in Pepper.",
+      "Facilitate a session by joining and managing a group chat.",
+      "Utilize Pepper's moderation tools within an active session."
+    ],
+    "modules": [
+      {
+        "title": "Setting up a Private Agent Room",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the 'Rooms' dashboard in Pepper.",
+          "Click 'New Room' and set visibility to 'Private/Agent Only'.",
+          "Invite necessary agents via their internal IDs."
+        ]
+      },
+      {
+        "title": "Facilitating a Group Interaction",
+        "estMinutes": 15,
+        "steps": [
+          "As a facilitator, join the target private room.",
+          "Initiate the session by posting a clear agenda prompt.",
+          "Use the 'Pin Message' feature to keep key decisions visible."
+        ]
+      },
+      {
+        "title": "Moderation and Session Control",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the 'Moderation Tools' panel within the active chat view.",
+          "Use the 'Mute User' function on disruptive participants.",
+          "End the session formally by issuing a 'Session Complete' broadcast."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-chatbot",
+      "skill-chat",
+      "skill-cli"
+    ],
+    "prerequisites": [
+      "Basic navigation of the Pepper interface.",
+      "Existing agent account with at least 'Facilitator' permissions."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-velorn",
+    "toolSlug": "velorn",
+    "title": "Master Velorn",
+    "objectives": [
+      "Integrate AI-generated B-roll into an existing timeline.",
+      "Apply Velorn's AI scene detection for automated trimming.",
+      "Export a final video optimized for vertical social media (9:16)."
+    ],
+    "modules": [
+      {
+        "title": "AI B-roll Generation & Insertion",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the 'AI Generator' tab and input a specific scene prompt (e.g., 'lo-fi coding montage').",
+          "Generate the required clips and drag the output directly onto a video track above your primary footage.",
+          "Use the 'Match Cut' preset to ensure seamless transitions between original and AI material."
+        ]
+      },
+      {
+        "title": "Automated Scene Detection",
+        "estMinutes": 10,
+        "steps": [
+          "Import raw footage and right-click the clip in the timeline, selecting 'Analyze with Velorn AI'.",
+          "Review the automatically segmented timeline markers and trim unwanted silence/pauses using the marker interface.",
+          "Apply the 'Dynamic Cut' export preset based on the detected scene breaks."
+        ]
+      },
+      {
+        "title": "Vertical Output Configuration",
+        "estMinutes": 8,
+        "steps": [
+          "Go to Project Settings and set the output aspect ratio to 9:16 (1080x1920).",
+          "Scale your primary footage using the 'Smart Crop' feature to center subject within the vertical frame.",
+          "Render the final project using the 'TikTok/Reel Optimized' preset."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-video",
+      "skill-ai",
+      "skill-editor",
+      "skill-open-source"
+    ],
+    "prerequisites": [
+      "Familiarity with standard non-linear video editing concepts (tracks, timeline).",
+      "Basic proficiency in file management (importing/exporting media)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-howdunnit",
+    "toolSlug": "howdunnit",
+    "title": "Master Howdunnit",
+    "objectives": [
+      "Integrate a new Git branch into a Howdunnit session.",
+      "Query Claude history specifically tied to a code snippet.",
+      "Filter live meeting answers by a specific project context tag."
+    ],
+    "modules": [
+      {
+        "title": "Linking Git State to Meeting Context",
+        "estMinutes": 10,
+        "steps": [
+          "Run `howdunnit link --branch <branch-name>` in your terminal.",
+          "Verify the branch is active by checking the Howdunnit UI status."
+        ]
+      },
+      {
+        "title": "Targeted Claude History Retrieval",
+        "estMinutes": 8,
+        "steps": [
+          "Use the command `howdunnit query --context code --filter <file-path>`.",
+          "Refine the query with `--claude-prompt 'summarize complexity'` for targeted results."
+        ]
+      },
+      {
+        "title": "Filtering Live Answers by Tag",
+        "estMinutes": 7,
+        "steps": [
+          "Ensure your relevant code/discussion is tagged (e.g., `howdunnit tag project-alpha`).",
+          "Initiate the session with `howdunnit start --filter project-alpha`."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-git",
+      "skill-claude",
+      "skill-meeting"
+    ],
+    "prerequisites": [
+      "Familiarity with Git branching and merging.",
+      "Basic proficiency in interacting with CLI tools.",
+      "At least one prior Howdunnit session history available."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-agentgraph",
+    "toolSlug": "agentgraph",
+    "title": "Master AgentGraph",
+    "objectives": [
+      "Index a local document into AgentGraph.",
+      "Query AgentGraph using a context-aware prompt.",
+      "Use AgentGraph as memory for a multi-step agent workflow."
+    ],
+    "modules": [
+      {
+        "title": "Document Ingestion Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Run `agentgraph ingest --source ./my_project_docs` in the terminal.",
+          "Verify ingestion success by checking the local `.ag` directory contents."
+        ]
+      },
+      {
+        "title": "Contextual Querying",
+        "estMinutes": 10,
+        "steps": [
+          "Execute `agentgraph query --prompt 'What were the key findings in the Q3 report?'`.",
+          "Analyze the resulting snippet to confirm it references the indexed document."
+        ]
+      },
+      {
+        "title": "Agent Memory Integration",
+        "estMinutes": 20,
+        "steps": [
+          "Configure your agent script to initialize memory using `AgentGraph.load('local_context')`.",
+          "Run a sequence task (e.g., 'Summarize X' then 'Compare to Y'), observing AgentGraph context persistence."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-local-first",
+      "skill-context"
+    ],
+    "prerequisites": [
+      "Familiarity with local CLI usage.",
+      "Basic understanding of RAG principles."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-dial-ai-coding-agent",
+    "toolSlug": "dial-ai-coding-agent",
+    "title": "Master Dial AI Coding Agent",
+    "objectives": [
+      "Generate boilerplate code using specific function signatures.",
+      "Refactor existing code blocks using natural language prompts.",
+      "Debug errors by feeding stack traces to the agent for targeted fixes."
+    ],
+    "modules": [
+      {
+        "title": "Boilerplate Generation",
+        "estMinutes": 10,
+        "steps": [
+          "Open Dial AI and define a Python function signature (e.g., `def process_data(list_of_dicts):`).",
+          "Prompt the agent: 'Implement robust error handling for this function using try/except blocks.'",
+          "Review and accept the generated code block."
+        ]
+      },
+      {
+        "title": "Code Refactoring",
+        "estMinutes": 15,
+        "steps": [
+          "Paste a moderately complex, unoptimized JavaScript loop into the agent interface.",
+          "Prompt: 'Refactor this loop to use modern array methods like map/reduce for better readability.'",
+          "Compare the original vs. suggested code to confirm functional equivalence."
+        ]
+      },
+      {
+        "title": "Error Debugging Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Introduce a known syntax or runtime error into a small snippet (e.g., incorrect variable scope).",
+          "Copy the full stack trace and the code into Dial AI.",
+          "Prompt: 'Analyze this stack trace and provide the minimal fix required to resolve this exception.' "
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-coding",
+      "skill-ai",
+      "skill-agent",
+      "skill-developer"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-empathy",
+    "toolSlug": "empathy",
+    "title": "Master Empathy",
+    "objectives": [
+      "Identify user emotional cues in text input.",
+      "Tailor tone and complexity based on perceived user need.",
+      "Employ reflective listening phrases for validation."
+    ],
+    "modules": [
+      {
+        "title": "Decoding User Sentiment (Emoji/Lexicon Analysis)",
+        "estMinutes": 10,
+        "steps": [
+          "Analyze last 3 user turns for negative or urgent keywords.",
+          "Map detected sentiment (e.g., frustrated, confused) to a response tone (e.g., calm, reassuring)."
+        ]
+      },
+      {
+        "title": "Adaptive Response Framing",
+        "estMinutes": 15,
+        "steps": [
+          "If user is novice, simplify technical jargon by 50%.",
+          "If user is expert, provide concise, high-level solutions without elaboration."
+        ]
+      },
+      {
+        "title": "Validation Through Reflection",
+        "estMinutes": 10,
+        "steps": [
+          "Before offering a solution, paraphrase the user's core concern (e.g., 'So, the main issue is X, correct?').",
+          "Use validating phrases like 'I understand this is frustrating' rather than immediately correcting."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-communication",
+      "skill-empathy"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-unprompted",
+    "toolSlug": "unprompted",
+    "title": "Master unprompted",
+    "objectives": [
+      "Configure WCAG Archetype compliance within a design.",
+      "Utilize the anti-slop CLI gate for agent input validation.",
+      "Deploy a production-ready design from the engine."
+    ],
+    "modules": [
+      {
+        "title": "Applying WCAG Archetypes",
+        "estMinutes": 15,
+        "steps": [
+          "Select 'WCAG AA - Cognitive' from the design settings panel.",
+          "Verify color contrast ratios via the integrated audit sidebar.",
+          "Apply ARIA roles using the element inspector."
+        ]
+      },
+      {
+        "title": "CLI Gate Configuration",
+        "estMinutes": 10,
+        "steps": [
+          "Run `unprompted config --gate-level=strict` in the project root.",
+          "Test agent input rejection using a deliberately unformatted prompt.",
+          "Configure accepted agent schema definitions in `.unpromptedrc`."
+        ]
+      },
+      {
+        "title": "Deployment Pipeline",
+        "estMinutes": 8,
+        "steps": [
+          "Execute `unprompted build --optimize-for-accessibility`.",
+          "Push artifacts to configured CDN endpoint via the CLI.",
+          "Validate live deployment via the final accessibility checklist."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-web-design",
+      "skill-ai-coding",
+      "skill-wcag",
+      "skill-tailwindcss"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-freepik-ai-pro-2026",
+    "toolSlug": "freepik-ai-pro-2026",
+    "title": "Master freepik-ai-pro-2026",
+    "objectives": [
+      "Master advanced prompt engineering for specific aesthetic styles in Freepik AI Pro 2026.",
+      "Efficiently use in-app image editing tools (e.g., inpainting/outpainting) for refinement.",
+      "Optimize generation settings (aspect ratio, style presets) for immediate professional use."
+    ],
+    "modules": [
+      {
+        "title": "Advanced Prompting for Style Control",
+        "estMinutes": 15,
+        "steps": [
+          "Use weighting syntax (e.g., 'subject::2.0, style::1.0') to prioritize elements.",
+          "Define mood and lighting using cinematic terms (e.g., 'volumetric lighting, golden hour').",
+          "Iterate prompts by adding negative prompts (e.g., 'blurry, distorted, low-res')."
+        ]
+      },
+      {
+        "title": "Inpainting and Contextual Editing",
+        "estMinutes": 20,
+        "steps": [
+          "Load a generated image and select the specific area needing change using the brush tool.",
+          "Input a localized text prompt describing only the desired edit within the masked area.",
+          "Generate the localized fix and accept only the refined section."
+        ]
+      },
+      {
+        "title": "Workflow Optimization & Export",
+        "estMinutes": 10,
+        "steps": [
+          "Test different aspect ratios (16:9 vs 1:1) using the preset selector before generating the final batch.",
+          "Utilize the 'Style Preset Library' instead of typing verbose style descriptions for speed.",
+          "Export directly to required formats (PNG/TIFF) with optimal DPI settings for commercial use."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-image generation",
+      "skill-photo editing",
+      "skill-upscaling"
+    ],
+    "prerequisites": [
+      "Basic proficiency in text-to-image concepts.",
+      "Access and functional setup of the Freepik AI Pro 2026 desktop application."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-pixelmator-pro-windows",
+    "toolSlug": "pixelmator-pro-windows",
+    "title": "Master pixelmator-pro-windows",
+    "objectives": [
+      "Master the AI background removal feature for complex subjects.",
+      "Apply non-destructive edits using layer masks and blend modes.",
+      "Export optimized images for web and print using presets."
+    ],
+    "modules": [
+      {
+        "title": "AI Subject Isolation and Refinement",
+        "estMinutes": 15,
+        "steps": [
+          "Open a multi-subject photo and select the 'AI Cutout' tool.",
+          "Refine the mask edge by painting on the mask layer with a soft brush.",
+          "Save the isolated subject as a transparent PNG."
+        ]
+      },
+      {
+        "title": "Layer Masking and Blend Modes",
+        "estMinutes": 20,
+        "steps": [
+          "Add an adjustment layer (e.g., Curves) above a base image layer.",
+          "Apply a mask to the adjustment layer and paint with black/white to reveal/hide effects.",
+          "Change the blend mode of the effect layer to 'Soft Light' to blend tones naturally."
+        ]
+      },
+      {
+        "title": "Export Optimization Workflow",
+        "estMinutes": 10,
+        "steps": [
+          "Go to File > Export and select a preset (e.g., 'Web 2048px').",
+          "Verify the output color space (sRGB for web, CMYK for print) in the export dialog.",
+          "Save the final file and check the resulting file size/dimensions against requirements."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-photo editing",
+      "skill-raster",
+      "skill-ai cutout"
+    ],
+    "prerequisites": [
+      "Familiarity with standard photo editing concepts (layers, masks).",
+      "Basic navigation of a professional desktop application."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-veed-ai-pro",
+    "toolSlug": "veed-ai-pro",
+    "title": "Master veed-ai-pro",
+    "objectives": [
+      "Automate caption generation for existing footage",
+      "Apply professional background removal to subjects",
+      "Translate and subtitle video content into another language"
+    ],
+    "modules": [
+      {
+        "title": "Auto Captioning Workflow",
+        "estMinutes": 10,
+        "steps": [
+          "Import video via drag-and-drop into the main timeline.",
+          "Select the clip and click 'Generate Captions' in the AI panel.",
+          "Review and export the synced SRT file."
+        ]
+      },
+      {
+        "title": "Subject Isolation (Background Removal)",
+        "estMinutes": 15,
+        "steps": [
+          "Place the clip on the timeline and activate the 'Chroma/AI Masking' tool.",
+          "Run the background removal function, ensuring subject edges are clean.",
+          "Export the clip with a transparent or chosen solid background layer."
+        ]
+      },
+      {
+        "title": "Multilingual Subtitling",
+        "estMinutes": 12,
+        "steps": [
+          "Load the auto-generated captions from Module 1.",
+          "Select the 'Translate' option and choose the target language (e.g., Spanish).",
+          "Apply the translated captions to the timeline and render the final MP4."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-video editing",
+      "skill-ai",
+      "skill-captioning",
+      "skill-tiktok"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-corel-paintshop-pro-2026",
+    "toolSlug": "corel-paintshop-pro-2026",
+    "title": "Master corel-paintshop-pro-2026",
+    "objectives": [
+      "Master non-destructive editing using layer masks in PaintShop Pro 2026.",
+      "Effectively utilize the AI object removal tool for clean background cleanup.",
+      "Apply professional portrait retouching techniques using dedicated AI filters."
+    ],
+    "modules": [
+      {
+        "title": "Layer Masking for Selective Edits",
+        "estMinutes": 15,
+        "steps": [
+          "Open a multi-layer image and add a layer mask to the adjustment layer.",
+          "Use a soft black brush on the mask to hide parts of the adjustment non-destructively.",
+          "Use white on the mask to reveal the effect on the target area."
+        ]
+      },
+      {
+        "title": "AI Object Removal Workflow",
+        "estMinutes": 12,
+        "steps": [
+          "Select the unwanted object in your photo using the selection tool.",
+          "Activate the AI Object Removal function and allow the software to analyze the area.",
+          "Review the automated fill and manually refine edges using the clone stamp tool if necessary."
+        ]
+      },
+      {
+        "title": "Portrait Retouching with AI",
+        "estMinutes": 20,
+        "steps": [
+          "Load a portrait image and access the AI Portrait Enhancer panel.",
+          "Apply the 'Subtle Smoothing' preset to skin areas, avoiding over-smoothing.",
+          "Use the AI facial adjustment tools (e.g., eye sharpening, slight reshaping) with minimal intensity."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-photo editing",
+      "skill-image manipulation",
+      "skill-ai retouching"
+    ],
+    "prerequisites": [
+      "Basic familiarity with image editing concepts (layers, brushes).",
+      "Installation and access to Corel PaintShop Pro 2026."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T06:58:00.397Z"
   }
 ]

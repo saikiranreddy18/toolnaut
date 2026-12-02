@@ -260,7 +260,9 @@
       "ai-coding-agent-tool",
       "multica-shared-task-board-for-people-and-coding-agents",
       "mergelock",
-      "mash"
+      "mash",
+      "howdunnit",
+      "dial-ai-coding-agent"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -518,7 +520,9 @@
       "course-ai-coding-agent-tool",
       "course-multica-shared-task-board-for-people-and-coding-agents",
       "course-mergelock",
-      "course-mash"
+      "course-mash",
+      "course-howdunnit",
+      "course-dial-ai-coding-agent"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -730,7 +734,8 @@
       "coderbaba",
       "trnrt",
       "redcat-an-open-source-ai-agent-for-your-desktop",
-      "raven-recon"
+      "raven-recon",
+      "velorn"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -837,7 +842,8 @@
       "course-coderbaba",
       "course-trnrt",
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
-      "course-raven-recon"
+      "course-raven-recon",
+      "course-velorn"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -915,7 +921,13 @@
       "topaz-studio",
       "mem-ai-labs",
       "nvidia-omniverse-create",
-      "topaz-mask-ai"
+      "topaz-mask-ai",
+      "velorn",
+      "unprompted",
+      "freepik-ai-pro-2026",
+      "pixelmator-pro-windows",
+      "veed-ai-pro",
+      "corel-paintshop-pro-2026"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -986,7 +998,13 @@
       "course-topaz-studio",
       "course-mem-ai-labs",
       "course-nvidia-omniverse-create",
-      "course-topaz-mask-ai"
+      "course-topaz-mask-ai",
+      "course-velorn",
+      "course-unprompted",
+      "course-freepik-ai-pro-2026",
+      "course-pixelmator-pro-windows",
+      "course-veed-ai-pro",
+      "course-corel-paintshop-pro-2026"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1461,7 +1479,11 @@
       "cubebot",
       "hisn-fortress",
       "aviran",
-      "multica-shared-task-board-for-people-and-coding-agents"
+      "multica-shared-task-board-for-people-and-coding-agents",
+      "llm-security-pipeline",
+      "pepper",
+      "agentgraph",
+      "empathy"
     ],
     "courses": [
       "course-headless-tools",
@@ -1856,7 +1878,11 @@
       "course-cubebot",
       "course-hisn-fortress",
       "course-aviran",
-      "course-multica-shared-task-board-for-people-and-coding-agents"
+      "course-multica-shared-task-board-for-people-and-coding-agents",
+      "course-llm-security-pipeline",
+      "course-pepper",
+      "course-agentgraph",
+      "course-empathy"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2413,7 +2439,8 @@
       "claude-code-unlimited",
       "simplellmchat",
       "agent-harness",
-      "cubebot"
+      "cubebot",
+      "llm-security-pipeline"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2484,7 +2511,8 @@
       "course-claude-code-unlimited",
       "course-simplellmchat",
       "course-agent-harness",
-      "course-cubebot"
+      "course-cubebot",
+      "course-llm-security-pipeline"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2532,7 +2560,8 @@
       "ai-coding-agent-tool",
       "voicehook",
       "multica-shared-task-board-for-people-and-coding-agents",
-      "mergelock"
+      "mergelock",
+      "dial-ai-coding-agent"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2560,7 +2589,8 @@
       "course-ai-coding-agent-tool",
       "course-voicehook",
       "course-multica-shared-task-board-for-people-and-coding-agents",
-      "course-mergelock"
+      "course-mergelock",
+      "course-dial-ai-coding-agent"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2899,7 +2929,8 @@
       "subtitles-studio-ai",
       "clip-cutter-ai",
       "vegas-pro-edition",
-      "ai-video-generator"
+      "ai-video-generator",
+      "velorn"
     ],
     "courses": [
       "course-canvasformusic",
@@ -2920,7 +2951,8 @@
       "course-subtitles-studio-ai",
       "course-clip-cutter-ai",
       "course-vegas-pro-edition",
-      "course-ai-video-generator"
+      "course-ai-video-generator",
+      "course-velorn"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3018,7 +3050,8 @@
       "raven-recon",
       "lintsure",
       "agent-guard",
-      "cyber-monster"
+      "cyber-monster",
+      "llm-security-pipeline"
     ],
     "courses": [
       "course-gibson-adk-and-zero-trust-runtime",
@@ -3068,7 +3101,8 @@
       "course-raven-recon",
       "course-lintsure",
       "course-agent-guard",
-      "course-cyber-monster"
+      "course-cyber-monster",
+      "course-llm-security-pipeline"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3203,7 +3237,8 @@
       "jevmem",
       "claude-code-unlimited",
       "claude-code-token-accounting-statement",
-      "ai-coding-agent-tool"
+      "ai-coding-agent-tool",
+      "howdunnit"
     ],
     "courses": [
       "course-coolplugz",
@@ -3216,7 +3251,8 @@
       "course-jevmem",
       "course-claude-code-unlimited",
       "course-claude-code-token-accounting-statement",
-      "course-ai-coding-agent-tool"
+      "course-ai-coding-agent-tool",
+      "course-howdunnit"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5237,7 +5273,12 @@
       "cubebot",
       "aviran",
       "mash",
-      "topaz-studio"
+      "topaz-studio",
+      "velorn",
+      "agentgraph",
+      "dial-ai-coding-agent",
+      "empathy",
+      "veed-ai-pro"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5322,7 +5363,12 @@
       "course-cubebot",
       "course-aviran",
       "course-mash",
-      "course-topaz-studio"
+      "course-topaz-studio",
+      "course-velorn",
+      "course-agentgraph",
+      "course-dial-ai-coding-agent",
+      "course-empathy",
+      "course-veed-ai-pro"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5428,7 +5474,11 @@
       "tradegate",
       "ril",
       "cubebot",
-      "mash"
+      "mash",
+      "pepper",
+      "agentgraph",
+      "dial-ai-coding-agent",
+      "empathy"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5468,7 +5518,11 @@
       "course-tradegate",
       "course-ril",
       "course-cubebot",
-      "course-mash"
+      "course-mash",
+      "course-pepper",
+      "course-agentgraph",
+      "course-dial-ai-coding-agent",
+      "course-empathy"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6401,7 +6455,8 @@
       "shamus-osint-ai-agent",
       "costcatch",
       "claude-code-unlimited",
-      "turbotap"
+      "turbotap",
+      "pepper"
     ],
     "courses": [
       "course-devx",
@@ -6433,7 +6488,8 @@
       "course-shamus-osint-ai-agent",
       "course-costcatch",
       "course-claude-code-unlimited",
-      "course-turbotap"
+      "course-turbotap",
+      "course-pepper"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7331,12 +7387,14 @@
     "toolsTeaching": [
       "google-flow",
       "free-ai-image-tools-no-signup",
-      "leonardo-ai"
+      "leonardo-ai",
+      "freepik-ai-pro-2026"
     ],
     "courses": [
       "course-google-flow",
       "course-free-ai-image-tools-no-signup",
-      "course-leonardo-ai"
+      "course-leonardo-ai",
+      "course-freepik-ai-pro-2026"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -7863,13 +7921,19 @@
       "clipdrop-desktop-clipdrop-ai-tools-2026",
       "luminar-ai",
       "lightroom-for-windows-and-macos",
-      "topaz-studio"
+      "topaz-studio",
+      "freepik-ai-pro-2026",
+      "pixelmator-pro-windows",
+      "corel-paintshop-pro-2026"
     ],
     "courses": [
       "course-clipdrop-desktop-clipdrop-ai-tools-2026",
       "course-luminar-ai",
       "course-lightroom-for-windows-and-macos",
-      "course-topaz-studio"
+      "course-topaz-studio",
+      "course-freepik-ai-pro-2026",
+      "course-pixelmator-pro-windows",
+      "course-corel-paintshop-pro-2026"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -8336,13 +8400,15 @@
       "openinstinct",
       "agentbridge",
       "agent-history-cli",
-      "willow"
+      "willow",
+      "unprompted"
     ],
     "courses": [
       "course-openinstinct",
       "course-agentbridge",
       "course-agent-history-cli",
-      "course-willow"
+      "course-willow",
+      "course-unprompted"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -8691,7 +8757,8 @@
       "kryzz-ai",
       "railcall",
       "gal",
-      "bitterbot"
+      "bitterbot",
+      "agentgraph"
     ],
     "courses": [
       "course-datazen",
@@ -8709,7 +8776,8 @@
       "course-kryzz-ai",
       "course-railcall",
       "course-gal",
-      "course-bitterbot"
+      "course-bitterbot",
+      "course-agentgraph"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -9011,7 +9079,8 @@
       "ai-memory-20",
       "ai-coding-agents-forget-the-codebase-between-sessions",
       "remarc",
-      "ihmt"
+      "ihmt",
+      "agentgraph"
     ],
     "courses": [
       "course-opencontext",
@@ -9019,7 +9088,8 @@
       "course-ai-memory-20",
       "course-ai-coding-agents-forget-the-codebase-between-sessions",
       "course-remarc",
-      "course-ihmt"
+      "course-ihmt",
+      "course-agentgraph"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -9858,11 +9928,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "ai-old-video-restoration-tool",
-      "mem-ai-labs"
+      "mem-ai-labs",
+      "freepik-ai-pro-2026"
     ],
     "courses": [
       "course-ai-old-video-restoration-tool",
-      "course-mem-ai-labs"
+      "course-mem-ai-labs",
+      "course-freepik-ai-pro-2026"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -11136,7 +11208,8 @@
       "whirl",
       "ufcagent",
       "tune-up",
-      "simplellmchat"
+      "simplellmchat",
+      "pepper"
     ],
     "courses": [
       "course-local-ai-assistants-can-be-user-friendly-too",
@@ -11154,7 +11227,8 @@
       "course-whirl",
       "course-ufcagent",
       "course-tune-up",
-      "course-simplellmchat"
+      "course-simplellmchat",
+      "course-pepper"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -13572,12 +13646,14 @@
     "toolsTeaching": [
       "okf-agent-memory",
       "crt",
-      "agentgit"
+      "agentgit",
+      "howdunnit"
     ],
     "courses": [
       "course-okf-agent-memory",
       "course-crt",
-      "course-agentgit"
+      "course-agentgit",
+      "course-howdunnit"
     ],
     "updatedAt": "2026-09-05T23:19:13.483Z"
   },
@@ -14529,11 +14605,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "quire",
-      "texposit"
+      "texposit",
+      "velorn"
     ],
     "courses": [
       "course-quire",
-      "course-texposit"
+      "course-texposit",
+      "course-velorn"
     ],
     "updatedAt": "2026-09-07T23:46:33.880Z"
   },
@@ -16539,11 +16617,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "natively",
-      "dialpad"
+      "dialpad",
+      "empathy"
     ],
     "courses": [
       "course-natively",
-      "course-dialpad"
+      "course-dialpad",
+      "course-empathy"
     ],
     "updatedAt": "2026-09-10T23:24:02.732Z"
   },
@@ -22536,10 +22616,12 @@
     "domain": "data",
     "level": "beginner",
     "toolsTeaching": [
-      "revline"
+      "revline",
+      "veed-ai-pro"
     ],
     "courses": [
-      "course-revline"
+      "course-revline",
+      "course-veed-ai-pro"
     ],
     "updatedAt": "2026-10-04T00:02:58.648Z"
   },
@@ -22575,10 +22657,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "ui-for-answering-agent-questions-async"
+      "ui-for-answering-agent-questions-async",
+      "llm-security-pipeline"
     ],
     "courses": [
-      "course-ui-for-answering-agent-questions-async"
+      "course-ui-for-answering-agent-questions-async",
+      "course-llm-security-pipeline"
     ],
     "updatedAt": "2026-10-04T00:02:58.648Z"
   },
@@ -23415,10 +23499,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "muselite"
+      "muselite",
+      "pepper"
     ],
     "courses": [
-      "course-muselite"
+      "course-muselite",
+      "course-pepper"
     ],
     "updatedAt": "2026-10-08T06:11:53.861Z"
   },
@@ -26235,10 +26321,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "talira"
+      "talira",
+      "dial-ai-coding-agent"
     ],
     "courses": [
-      "course-talira"
+      "course-talira",
+      "course-dial-ai-coding-agent"
     ],
     "updatedAt": "2026-11-26T19:03:52.534Z"
   },
@@ -26956,5 +27044,161 @@
       "course-topaz-mask-ai"
     ],
     "updatedAt": "2026-12-01T10:11:02.813Z"
+  },
+  {
+    "id": "skill-redis",
+    "name": "redis",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "llm-security-pipeline"
+    ],
+    "courses": [
+      "course-llm-security-pipeline"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-meeting",
+    "name": "meeting",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "howdunnit"
+    ],
+    "courses": [
+      "course-howdunnit"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-empathy",
+    "name": "empathy",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "empathy"
+    ],
+    "courses": [
+      "course-empathy"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-web-design",
+    "name": "web design",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "unprompted"
+    ],
+    "courses": [
+      "course-unprompted"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-wcag",
+    "name": "wcag",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "unprompted"
+    ],
+    "courses": [
+      "course-unprompted"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-tailwindcss",
+    "name": "tailwindcss",
+    "domain": "design",
+    "level": "advanced",
+    "toolsTeaching": [
+      "unprompted"
+    ],
+    "courses": [
+      "course-unprompted"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-raster",
+    "name": "raster",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pixelmator-pro-windows"
+    ],
+    "courses": [
+      "course-pixelmator-pro-windows"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-ai cutout",
+    "name": "ai cutout",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pixelmator-pro-windows"
+    ],
+    "courses": [
+      "course-pixelmator-pro-windows"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-video editing",
+    "name": "video editing",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "veed-ai-pro"
+    ],
+    "courses": [
+      "course-veed-ai-pro"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-captioning",
+    "name": "captioning",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "veed-ai-pro"
+    ],
+    "courses": [
+      "course-veed-ai-pro"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-image manipulation",
+    "name": "image manipulation",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "corel-paintshop-pro-2026"
+    ],
+    "courses": [
+      "course-corel-paintshop-pro-2026"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-ai retouching",
+    "name": "ai retouching",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "corel-paintshop-pro-2026"
+    ],
+    "courses": [
+      "course-corel-paintshop-pro-2026"
+    ],
+    "updatedAt": "2026-12-02T06:58:00.397Z"
   }
 ]
