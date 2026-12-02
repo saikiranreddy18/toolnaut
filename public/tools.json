@@ -17511,5 +17511,120 @@
       "design"
     ],
     "discoveredAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "slug": "regentis",
+    "name": "Regentis",
+    "category": "data",
+    "sourceCategory": "Data & Analytics",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "advanced",
+    "blurb": "Self-learning process mining model for business process analysis.",
+    "audience": "Business Analysts",
+    "dev": "Regentis",
+    "year": 2026,
+    "website": "https://regentis.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "process mining",
+      "ai",
+      "automation",
+      "data"
+    ],
+    "discoveredAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "slug": "kuriko",
+    "name": "Kuriko",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Open Source/Usage Based",
+    "level": "intermediate",
+    "blurb": "AI-built internal tools for your cloud with SSO, RBAC, and RLS.",
+    "audience": "DevOps/Enterprise Teams",
+    "dev": "UseKuriko",
+    "year": 2026,
+    "website": "https://github.com/UseKuriko/kuriko",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "internal tools",
+      "sso",
+      "rbac",
+      "cloud"
+    ],
+    "discoveredAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "slug": "pine",
+    "name": "Pine",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "AI agents that react to events rather than just conversational chat.",
+    "audience": "Developers and automation enthusiasts",
+    "dev": "pine.pmnd.re",
+    "year": 2026,
+    "website": "https://pine.pmnd.re/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai agents",
+      "event driven",
+      "automation",
+      "reactivity"
+    ],
+    "discoveredAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "slug": "timbre",
+    "name": "Timbre",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free to start",
+    "level": "intermediate",
+    "blurb": "Create AI agents with a voice clone matching your own.",
+    "audience": "Content creators and businesses",
+    "dev": "Timbre",
+    "year": 2026,
+    "website": "https://www.timbreai.net",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "voice cloning",
+      "ai agents",
+      "personal voice",
+      "tts"
+    ],
+    "discoveredAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "slug": "ippon",
+    "name": "Ippon",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Run decision models efficiently on Mac GPUs and Neural Accelerators.",
+    "audience": "ML Engineers on Mac",
+    "dev": "sqwishai",
+    "year": 2026,
+    "website": "https://github.com/sqwishai/ippon/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "macos",
+      "ml",
+      "gpu",
+      "decision-models"
+    ],
+    "discoveredAt": "2026-12-02T17:01:50.242Z"
   }
 ]

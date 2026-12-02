@@ -45738,5 +45738,260 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "course-regentis",
+    "toolSlug": "regentis",
+    "title": "Master Regentis",
+    "objectives": [
+      "Configure a custom self-learning model within Regentis for complex process variations.",
+      "Analyze multi-event sequences using advanced process mining metrics in Regentis.",
+      "Export and validate simulation results against baseline KPIs using Regentis integration."
+    ],
+    "modules": [
+      {
+        "title": "Advanced Model Tuning & Training",
+        "estMinutes": 35,
+        "steps": [
+          "Load heterogeneous event log data into the Regentis data ingestion module.",
+          "Define custom process conformance rules (e.g., probabilistic gateways) within the model builder.",
+          "Execute the self-learning training cycle and review convergence diagnostics."
+        ]
+      },
+      {
+        "title": "Deep Sequence Pattern Extraction",
+        "estMinutes": 45,
+        "steps": [
+          "Apply Temporal Pattern Mining algorithms (e.g., Time-Aware Petri Nets) to the trained model.",
+          "Isolate and visualize statistically significant anomalous process paths exceeding threshold $\\alpha$ (e.g., 0.01).",
+          "Generate a Pareto chart comparing actual execution paths against the optimal model output."
+        ]
+      },
+      {
+        "title": "Simulation Validation & KPI Linking",
+        "estMinutes": 30,
+        "steps": [
+          "Run Monte Carlo simulations using the calibrated Regentis model parameters.",
+          "Integrate output metrics (e.g., cycle time variance) directly into an external BI tool via the Regentis API endpoint.",
+          "Document simulation stability by comparing variance across 1000+ iterations against historical KPIs."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-data",
+      "skill-process mining",
+      "skill-ai",
+      "skill-automation"
+    ],
+    "prerequisites": [
+      "Proficiency in process mining concepts (e.g., conformance checking, discovery).",
+      "Familiarity with advanced statistical analysis ($\\alpha$ significance levels).",
+      "Access and setup of a substantial, complex event log dataset."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "course-kuriko",
+    "toolSlug": "kuriko",
+    "title": "Master Kuriko",
+    "objectives": [
+      "Deploy a functional Kuriko application using your existing cloud identity provider.",
+      "Configure Role-Based Access Control (RBAC) for a specific internal resource.",
+      "Implement Row-Level Security (RLS) to restrict data visibility based on user attributes."
+    ],
+    "modules": [
+      {
+        "title": "Initial Kuriko Deployment & SSO Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the Kuriko deployment console and select your cloud provider (e.g., AWS/GCP).",
+          "Authenticate Kuriko against your SSO provider (e.g., Okta) using the provided SAML metadata.",
+          "Verify successful login by accessing a default Kuriko dashboard page."
+        ]
+      },
+      {
+        "title": "Defining RBAC for a Tool Endpoint",
+        "estMinutes": 20,
+        "steps": [
+          "In the Kuriko settings, create a new role (e.g., 'Data_Viewer') and assign it to an existing SSO group.",
+          "Define an endpoint in Kuriko and apply the 'Data_Viewer' role as the required permission.",
+          "Test access: Log in as a user *without* the role and confirm access is denied."
+        ]
+      },
+      {
+        "title": "Implementing Row-Level Security (RLS)",
+        "estMinutes": 25,
+        "steps": [
+          "Define a data source in Kuriko that supports attribute-based filtering (e.g., 'Region' column).",
+          "Set up an RLS policy linking the user's SSO attribute (e.g., `user.department`) to the data's 'Region' column.",
+          "Test RLS: Log in as a user tagged for 'EMEA' and verify they only see rows where Region = 'EMEA'."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-internal tools",
+      "skill-sso",
+      "skill-rbac",
+      "skill-cloud"
+    ],
+    "prerequisites": [
+      "Basic familiarity with your organization's SSO provider (e.g., Okta setup).",
+      "Access credentials for the target cloud environment.",
+      "A sample dataset hosted in the cloud accessible by Kuriko."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "course-pine",
+    "toolSlug": "pine",
+    "title": "Master Pine",
+    "objectives": [
+      "Set up a Pine event listener for a specific data trigger.",
+      "Configure an AI agent to execute a predefined action upon that event.",
+      "Test the end-to-end event reaction workflow in the sandbox."
+    ],
+    "modules": [
+      {
+        "title": "Defining the Event Trigger",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the Pine Event Configuration panel.",
+          "Select 'API Endpoint Change' as the trigger type.",
+          "Input the target endpoint URL for monitoring."
+        ]
+      },
+      {
+        "title": "Agent Action Mapping",
+        "estMinutes": 15,
+        "steps": [
+          "Create a new Agent profile, specifying the required output format (e.g., JSON).",
+          "Map the 'Event Received' hook in Pine to the agent's 'Process Trigger' function.",
+          "Define the specific task, e.g., 'Generate summary report' within the agent configuration."
+        ]
+      },
+      {
+        "title": "Workflow Validation",
+        "estMinutes": 10,
+        "steps": [
+          "Activate the Pine monitoring stream in the staging environment.",
+          "Simulate the target API event via a test client (e.g., Postman).",
+          "Verify the agent's execution log shows the action was completed successfully."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-event driven",
+      "skill-reactivity"
+    ],
+    "prerequisites": [
+      "Familiarity with event-driven architecture concepts.",
+      "Basic understanding of API interaction (REST/HTTP)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "course-timbre",
+    "toolSlug": "timbre",
+    "title": "Master Timbre",
+    "objectives": [
+      "Clone a high-quality voice profile using Timbre.",
+      "Deploy a functional AI agent with the cloned voice.",
+      "Refine agent prompts for consistent vocal personality."
+    ],
+    "modules": [
+      {
+        "title": "Voice Cloning Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Upload 5-10 minutes of clean, high-quality audio samples of your voice into the Timbre library.",
+          "Run the 'Voice Clone Generation' process and verify the resulting ID in your profile dashboard."
+        ]
+      },
+      {
+        "title": "Agent Initialization & Voice Assignment",
+        "estMinutes": 20,
+        "steps": [
+          "Create a new AI Agent instance and select the cloned voice ID from the available assets.",
+          "Define the agent's core role (e.g., 'Technical Support Bot') in the system instructions field."
+        ]
+      },
+      {
+        "title": "Prompt Tuning for Vocal Consistency",
+        "estMinutes": 15,
+        "steps": [
+          "Test the agent with a simple query, listening specifically for tone matching the source audio.",
+          "Adjust the personality parameters (e.g., 'Formal,' 'Casual') within the prompt to fine-tune vocal delivery."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-voice cloning",
+      "skill-ai agents",
+      "skill-personal voice",
+      "skill-tts"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "course-ippon",
+    "toolSlug": "ippon",
+    "title": "Master Ippon",
+    "objectives": [
+      "Integrate an Ippon model into a macOS development environment.",
+      "Execute a decision model leveraging Mac GPU acceleration.",
+      "Profile model performance on Neural Accelerators for optimization."
+    ],
+    "modules": [
+      {
+        "title": "Setting up the GPU Execution Pipeline",
+        "estMinutes": 15,
+        "steps": [
+          "Install the required Ippon CLI tool via Homebrew.",
+          "Configure the environment variable `IPPON_DEVICE` to target 'GPU' on your Mac.",
+          "Run `ippon run --model my_decision.ippon --device GPU` to validate setup."
+        ]
+      },
+      {
+        "title": "Profiling Neural Accelerator Usage",
+        "estMinutes": 20,
+        "steps": [
+          "Modify the execution command to include the `--profile --device NeuralAccelerator` flag.",
+          "Analyze the resulting JSON profiling report for memory bandwidth utilization.",
+          "Adjust model input scaling based on observed accelerator latency metrics."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-macos",
+      "skill-ml",
+      "skill-gpu",
+      "skill-decision-models"
+    ],
+    "prerequisites": [
+      "Familiarity with macOS terminal/CLI.",
+      "Basic understanding of decision model concepts (e.g., input vectors, output thresholds)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-02T17:01:50.242Z"
   }
 ]

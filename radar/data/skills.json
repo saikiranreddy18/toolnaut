@@ -262,7 +262,8 @@
       "mergelock",
       "mash",
       "howdunnit",
-      "dial-ai-coding-agent"
+      "dial-ai-coding-agent",
+      "ippon"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -522,7 +523,8 @@
       "course-mergelock",
       "course-mash",
       "course-howdunnit",
-      "course-dial-ai-coding-agent"
+      "course-dial-ai-coding-agent",
+      "course-ippon"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1483,7 +1485,11 @@
       "llm-security-pipeline",
       "pepper",
       "agentgraph",
-      "empathy"
+      "empathy",
+      "regentis",
+      "kuriko",
+      "pine",
+      "timbre"
     ],
     "courses": [
       "course-headless-tools",
@@ -1882,7 +1888,11 @@
       "course-llm-security-pipeline",
       "course-pepper",
       "course-agentgraph",
-      "course-empathy"
+      "course-empathy",
+      "course-regentis",
+      "course-kuriko",
+      "course-pine",
+      "course-timbre"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2111,7 +2121,9 @@
       "codesignflo",
       "fleetlayer",
       "bunshin",
-      "multica-shared-task-board-for-people-and-coding-agents"
+      "multica-shared-task-board-for-people-and-coding-agents",
+      "pine",
+      "timbre"
     ],
     "courses": [
       "course-headless-tools",
@@ -2318,7 +2330,9 @@
       "course-codesignflo",
       "course-fleetlayer",
       "course-bunshin",
-      "course-multica-shared-task-board-for-people-and-coding-agents"
+      "course-multica-shared-task-board-for-people-and-coding-agents",
+      "course-pine",
+      "course-timbre"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4697,7 +4711,8 @@
       "ai-analytics-team-approved-agent-ready",
       "gmbrank",
       "dashprompts",
-      "open-source-ai-tools-for-extracting-urls"
+      "open-source-ai-tools-for-extracting-urls",
+      "regentis"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -4770,7 +4785,8 @@
       "course-ai-analytics-team-approved-agent-ready",
       "course-gmbrank",
       "course-dashprompts",
-      "course-open-source-ai-tools-for-extracting-urls"
+      "course-open-source-ai-tools-for-extracting-urls",
+      "course-regentis"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5278,7 +5294,8 @@
       "agentgraph",
       "dial-ai-coding-agent",
       "empathy",
-      "veed-ai-pro"
+      "veed-ai-pro",
+      "regentis"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5368,7 +5385,8 @@
       "course-agentgraph",
       "course-dial-ai-coding-agent",
       "course-empathy",
-      "course-veed-ai-pro"
+      "course-veed-ai-pro",
+      "course-regentis"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -7170,7 +7188,8 @@
       "qlcodepreview-syntax-highlighting-in-finders-quick-look",
       "leftovers",
       "vmpal",
-      "github"
+      "github",
+      "ippon"
     ],
     "courses": [
       "course-ta",
@@ -7181,7 +7200,8 @@
       "course-qlcodepreview-syntax-highlighting-in-finders-quick-look",
       "course-leftovers",
       "course-vmpal",
-      "course-github"
+      "course-github",
+      "course-ippon"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -8813,10 +8833,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "toolchestrator"
+      "toolchestrator",
+      "kuriko"
     ],
     "courses": [
-      "course-toolchestrator"
+      "course-toolchestrator",
+      "course-kuriko"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -9621,11 +9643,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "inworld-tts-open-evaluation-toolkit-reproducible-tts-evals",
-      "giving-voice-agents-a-voice-that-adapts-to-context"
+      "giving-voice-agents-a-voice-that-adapts-to-context",
+      "timbre"
     ],
     "courses": [
       "course-inworld-tts-open-evaluation-toolkit-reproducible-tts-evals",
-      "course-giving-voice-agents-a-voice-that-adapts-to-context"
+      "course-giving-voice-agents-a-voice-that-adapts-to-context",
+      "course-timbre"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -11792,10 +11816,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "pangolin"
+      "pangolin",
+      "kuriko"
     ],
     "courses": [
-      "course-pangolin"
+      "course-pangolin",
+      "course-kuriko"
     ],
     "updatedAt": "2026-09-03T13:37:04.770Z"
   },
@@ -16277,12 +16303,14 @@
     "toolsTeaching": [
       "humble-bundle",
       "coreweave-aria-ai-research-and-iteration-agent",
-      "cloudish"
+      "cloudish",
+      "kuriko"
     ],
     "courses": [
       "course-humble-bundle",
       "course-coreweave-aria-ai-research-and-iteration-agent",
-      "course-cloudish"
+      "course-cloudish",
+      "course-kuriko"
     ],
     "updatedAt": "2026-09-10T13:38:44.077Z"
   },
@@ -27200,5 +27228,122 @@
       "course-corel-paintshop-pro-2026"
     ],
     "updatedAt": "2026-12-02T06:58:00.397Z"
+  },
+  {
+    "id": "skill-process mining",
+    "name": "process mining",
+    "domain": "data",
+    "level": "advanced",
+    "toolsTeaching": [
+      "regentis"
+    ],
+    "courses": [
+      "course-regentis"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-rbac",
+    "name": "rbac",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "kuriko"
+    ],
+    "courses": [
+      "course-kuriko"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-event driven",
+    "name": "event driven",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pine"
+    ],
+    "courses": [
+      "course-pine"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-reactivity",
+    "name": "reactivity",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pine"
+    ],
+    "courses": [
+      "course-pine"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-voice cloning",
+    "name": "voice cloning",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "timbre"
+    ],
+    "courses": [
+      "course-timbre"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-personal voice",
+    "name": "personal voice",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "timbre"
+    ],
+    "courses": [
+      "course-timbre"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-ml",
+    "name": "ml",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ippon"
+    ],
+    "courses": [
+      "course-ippon"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-gpu",
+    "name": "gpu",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ippon"
+    ],
+    "courses": [
+      "course-ippon"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-decision-models",
+    "name": "decision models",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ippon"
+    ],
+    "courses": [
+      "course-ippon"
+    ],
+    "updatedAt": "2026-12-02T17:01:50.242Z"
   }
 ]
