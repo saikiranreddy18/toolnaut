@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { TOOLS, CATEGORY_META, PRICE_LABELS, LEVEL_LABELS, getTool } from '../../utils/toolsCatalog'
 import { matchScore, matchReasonShort } from '../../utils/matchScore'
@@ -9,7 +9,8 @@ import { loadStreak, daysSinceLastVisit } from '../../state/streakStore'
 import { matchesQuery } from '../../utils/search'
 import { getFacetCounts } from '../../utils/facetCounts'
 import { isPrivacyConscious } from '../../utils/privacySignal'
-import { compareByNewest, compareByName } from '../../utils/sortResults'
+import { compareByNewest, compareByName, compareByMemberCount } from '../../utils/sortResults'
+import { toolStackCounts } from '../../utils/stackCounts'
 import { loadQuiz } from '../../state/quizStore'
 import { loadStack, addToStack, removeFromStack } from '../../state/stackStore'
 import { loadFavorites, addFavorite, removeFavorite } from '../../state/favoritesStore'
@@ -30,6 +31,7 @@ const SORTS = [
   { key: 'match', label: 'Top match' },
   { key: 'newest', label: 'Newest' },
   { key: 'name', label: 'A-Z' },
+  { key: 'members', label: 'Most added' },
 ]
 
 // The catalog is ~750 tools and every one of them used to render at once:
@@ -60,7 +62,15 @@ export default function Discover() {
   const [compare, setCompare] = useState([])
   const [suggestName, setSuggestName] = useState('')
   const [suggestUrl, setSuggestUrl] = useState('')
+  const [memberCounts, setMemberCounts] = useState(null)
   const track = useAnalytics()
+
+  // Fetched once per visit, same cached-RPC pattern as explorerCount/
+  // subscriberCount — not a live subscription. Stays null (nothing rendered,
+  // sort falls back to the match order) until it resolves.
+  useEffect(() => {
+    toolStackCounts().then(setMemberCounts)
+  }, [])
 
   const quiz = loadQuiz()
   const answers = quiz.completed ? quiz.answers : null
@@ -138,13 +148,14 @@ export default function Discover() {
 
     if (sort === 'newest') return scored.sort(compareByNewest)
     if (sort === 'name') return scored.sort(compareByName)
+    if (sort === 'members') return scored.sort(compareByMemberCount(memberCounts))
     // Score first, then prominence. The tiebreak used to carry most of the
     // weight here: matchScore's baseline overflowed its own ceiling, so
     // dozens of tools pinned at 99 and the real ordering was alphabetical.
     // The baseline is fixed and scores now spread, but prominence still
     // breaks the genuine ties.
     return scored.sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || tieBreak(a, b))
-  }, [q, cat, price, level, privacy, sort, answersKey, tieBreak])
+  }, [q, cat, price, level, privacy, sort, answersKey, tieBreak, memberCounts])
 
   // Lets every filter pill show how many results it leads to before it's
   // clicked, instead of a blind guess-and-check loop against the grid below.
@@ -410,6 +421,7 @@ export default function Discover() {
                 tool={tool}
                 index={i}
                 reason={matchReasonShort(tool, answers)}
+                memberCount={memberCounts?.get(tool.slug)}
                 inStack={stack.includes(tool.slug)}
                 onToggleStack={toggleStack}
                 isFavorite={favorites.includes(tool.slug)}

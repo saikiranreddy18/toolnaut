@@ -7,6 +7,11 @@
 // SHIPPED — pulled from that day's real commit, not invented.
 export const CHANGELOG = [
   {
+    date: '2026-12-02',
+    title: "See how many members have a tool in their stack",
+    body: "Tool cards in Discover now show \"In N members' stacks\" when real Toolnaut members have added that tool to their own stack — plus a new \"Most added\" sort. This was the #1 item on our own public roadmap.",
+  },
+  {
     date: '2026-12-01',
     title: 'Sharing a tool or category now shows the right picture',
     body: "Pasting a tool page or a category page (like /tools/design) into Slack, X, or iMessage used to preview the same homepage image no matter what you shared. Every tool and category page now shows its own category picture in the link preview.",

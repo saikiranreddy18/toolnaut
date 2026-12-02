@@ -8,10 +8,6 @@
 // the same commit.
 export const ROADMAP = [
   {
-    title: "A live count of who's actually using each tool",
-    note: "Instead of a curated pick, show how many Toolnaut members currently have a tool in their own stack — real usage, not an editorial ranking.",
-  },
-  {
     title: 'Browse stacks other people built',
     note: "An opt-in gallery of stacks real users shared, so you can see what a founder's or designer's stack actually looks like before building your own.",
   },

@@ -3,7 +3,7 @@
 import { test, describe } from 'node:test'
 import assert from 'node:assert/strict'
 
-const { compareByNewest, compareByName } = await import('../src/utils/sortResults.js')
+const { compareByNewest, compareByName, compareByMemberCount } = await import('../src/utils/sortResults.js')
 
 describe('compareByNewest', () => {
   test('newest discoveredAt sorts first', () => {
@@ -40,5 +40,41 @@ describe('compareByName', () => {
     const b = { name: 'Banana' }
     assert.ok(compareByName(a, b) < 0)
     assert.ok(compareByName(b, a) > 0)
+  })
+})
+
+describe('compareByMemberCount', () => {
+  test('higher member count sorts first', () => {
+    const counts = new Map([['chatgpt', 50], ['claude', 10]])
+    const compare = compareByMemberCount(counts)
+    const chatgpt = { slug: 'chatgpt', name: 'ChatGPT' }
+    const claude = { slug: 'claude', name: 'Claude' }
+    assert.ok(compare(chatgpt, claude) < 0)
+    assert.ok(compare(claude, chatgpt) > 0)
+  })
+
+  test('tools absent from the map sort after every counted tool', () => {
+    const counts = new Map([['chatgpt', 50]])
+    const compare = compareByMemberCount(counts)
+    const chatgpt = { slug: 'chatgpt', name: 'ChatGPT' }
+    const uncounted = { slug: 'nobody-added-this', name: 'Nobody Added This' }
+    assert.ok(compare(chatgpt, uncounted) < 0)
+    assert.ok(compare(uncounted, chatgpt) > 0)
+  })
+
+  test('a null/undefined counts map (RPC not resolved yet) falls back to alphabetical', () => {
+    const compare = compareByMemberCount(null)
+    const a = { slug: 'alpha', name: 'Alpha' }
+    const b = { slug: 'beta', name: 'Beta' }
+    assert.ok(compare(a, b) < 0)
+    assert.ok(compare(b, a) > 0)
+  })
+
+  test('ties fall back to alphabetical', () => {
+    const counts = new Map([['chatgpt', 10], ['claude', 10]])
+    const compare = compareByMemberCount(counts)
+    const chatgpt = { slug: 'chatgpt', name: 'ChatGPT' }
+    const claude = { slug: 'claude', name: 'Claude' }
+    assert.ok(compare(chatgpt, claude) < 0)
   })
 })

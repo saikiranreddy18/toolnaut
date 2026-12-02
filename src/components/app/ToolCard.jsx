@@ -33,6 +33,12 @@ export default function ToolCard({
   // the ranking, and a badge that reads the same on every row teaches the
   // reader to ignore badges. Ranked surfaces pass showFit={false}.
   showFit = true,
+  // Real count of Toolnaut members with this tool in their stack (see
+  // src/utils/stackCounts.js). undefined/null means "not known" and a count
+  // of 0 never reaches here (stackCounts.js only keeps positive counts) — in
+  // both cases this renders nothing, same honesty contract StatsSection.jsx
+  // uses for the landing page's own real counts.
+  memberCount,
 }) {
   const meta = CATEGORY_META[tool.category] || { name: tool.category, color: 'var(--cyan)' }
   const stickerColor = index % 3 === 0 ? '' : index % 3 === 1 ? 'pink' : 'cyan'
@@ -116,6 +122,12 @@ export default function ToolCard({
         <span className="rounded-full border border-white/20 px-2 py-0.5">{PRICE_LABELS[tool.price]}</span>
         <span className="rounded-full border border-white/20 px-2 py-0.5">{LEVEL_LABELS[tool.level]}</span>
       </div>
+
+      {memberCount > 0 && (
+        <p className="mt-1.5 text-[10px] font-semibold text-zinc-500">
+          In {memberCount.toLocaleString()} member{memberCount === 1 ? '' : 's'}' stacks
+        </p>
+      )}
 
       {/* z-10 lifts the controls above the stretched link's ::after overlay */}
       <div className="relative z-10 mt-4 flex items-center gap-2">

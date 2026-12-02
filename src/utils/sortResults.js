@@ -15,3 +15,17 @@ export function compareByNewest(a, b) {
 export function compareByName(a, b) {
   return a.name.localeCompare(b.name)
 }
+
+// "Most added" — real Toolnaut usage (tool_refs via stackCounts.js), not the
+// GitHub-stars/HN-points "popular" signal elsewhere in the catalog. Needs the
+// counts Map passed in since it comes from an async RPC, not catalog data.
+// A tool with no count (not in the map, or the map itself unknown) sorts
+// last, same null-last shape as compareByNewest's missing-date case.
+export function compareByMemberCount(counts) {
+  return (a, b) => {
+    const aCount = counts?.get(a.slug) ?? -1
+    const bCount = counts?.get(b.slug) ?? -1
+    if (aCount !== bCount) return bCount - aCount
+    return a.name.localeCompare(b.name)
+  }
+}
