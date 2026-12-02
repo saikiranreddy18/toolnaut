@@ -7881,3 +7881,62 @@ rather than duplicating here.
 No code change beyond the backlog/archive edits (docs-only pass; `npm test`
 365/365, `npm run build`, and `npm run smoke` — all 30 routes clean — all
 green on current `master` before this commit).
+
+---
+### Research check 2026-12-02 03:03 UTC — every OPEN entry already build-ready, fresh sweep across six problem areas finds nothing new
+
+Research run (off-schedule slot between the usual 00:03/06:03 window — `date
+-u` read 03:03). `npm ci` clean. CI:
+`gh api repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=5`
+shows the latest `CI` run (sha `30e1540`, 2026-12-02 00:16 UTC) completed/
+success. No open issue labelled `agent-fixable`
+(`gh api repos/saikiranreddy18/toolnaut/issues?labels=agent-fixable&state=open`
+→ zero). `npm run radar:health` → STATUS: OK (1 run in the 26h window,
+published 16.9h ago, feed at 727 tools).
+
+Extracted every OPEN entry's body length and last-touch date
+programmatically (20 OPEN entries) before searching anything, per the
+cumulative-research rule. The three oldest never-deepened candidates —
+`"Track progress against your role, not generic benchmarks"` (found 09-15,
+re-verified three times since, explicitly tagged "the cheapest fully-scoped
+entry in this file ... still unbuilt"), `"No testimonial or social-proof
+quote"` (found 09-27, re-verified three times), and `"No lookup surface
+outside toolnaut.xyz"` (found 09-27, already re-verified this same UTC day
+at 00:03 by the prior run) — were read in full. All three already carry a
+complete "Smallest useful version," file citations and a "what this would
+NOT include" scope line; none is thin enough to deepen further, and
+re-verifying the extension gap a second time in one day would just
+duplicate the 00:03 run's pass. Read the three newest OPEN entries too
+(`Price-change detection`, `No dormant-user win-back email`, `A stack tool
+going Uncertain never reaches ...`, all found 2026-11-27 through 11-30) —
+same result, all already fully scoped at creation.
+
+Six fresh checks against the live app before concluding nothing needed
+deepening, each targeting a pattern this file had not explicitly ruled on:
+(1) PWA/installable-app presence — `public/manifest.webmanifest` already
+exists and ships an install prompt (`InstallPrompt.jsx`), not a gap; (2)
+global command-palette/⌘K quick-jump — already SHIPPED `2cce654`; (3)
+per-tool ratings & reviews — already SHIPPED `0448e6f`; (4) `llms.txt` /
+AI-crawler-facing content — `public/llms.txt` already shipped and already
+has its own two OPEN/SHIPPED follow-on entries in the backlog; (5) Discord/
+community — already logged and resolved (copy corrected to drop the
+unbacked claim); (6) curated "starter kit" stack bundles — already shipped
+as `/collections` (`Collections.jsx`, 7 named bundles). `WebSearch` for
+"AI tool directory new feature December 2026" (Toolify, FutureTools,
+AllAITools, Nextool, aitoolly) returned only directory-listing pages, no
+dated feature announcement from either site this month — nothing to act
+on. Read `ContactSection.jsx` and `RolesSection.jsx` in full (two of the
+few `src/components/sections/` files not yet heavily cited in this file):
+every `ContactSection` link resolves to a route that exists and both of
+its factual claims (tool count, pricing-enabled line) are already derived
+from live data/the payments flag, not hardcoded; `RolesSection`'s only
+claim ("your map is drawn from your role") matches `ROLES`/`/tools/:domain`
+real routing. Neither surfaced an unbacked promise.
+
+Nothing cleared the bar for a new gap, and no existing OPEN entry needed
+deepening. Per this file's own rule, appending nothing new to
+`research-backlog.md` this run.
+
+No code change (docs-only pass; `npm test` 365/365, `npm run build`, and
+`npm run smoke` — all 30 routes clean — all green on current `master`
+before this commit).
