@@ -8469,6 +8469,20 @@ without changing it, logs that in the archive file, not here.** Only append to
   not "next to ProgressRing," which doesn't exist at header scope. Still
   OPEN, still Build size S, still the cheapest fully-scoped entry in this
   file with a real plan correction now folded in; still unbuilt.
+- **Re-verified 2026-12-02 21:04 UTC — stalest OPEN entry again (6 days since
+  the 11-27 check, every other OPEN entry has a 2026-11-28+ touch):** same
+  checks, same result — `HowItWorksSection.jsx:9` still carries the copy
+  verbatim, `progressStore.js:10`'s `STATUSES` unchanged, `personaGenerator
+  .js`'s `careerLine()` still at line 71 (`career` still assigned at line 87),
+  `grep -in "core.*master|mastered" Stack.jsx` still zero hits — the stat
+  line remains unbuilt, 79 days after this entry was found. Only line
+  numbers moved again, from an unrelated diff: `starter: true` is now set at
+  `Stack.jsx:248` (was `:235`), `persona.name`/`tagline` render at `:276-277`
+  (was `:263-264`), `SkillGraph` renders at `:328` (was `:307`), and "From
+  your persona" at `:395` (was `:373-374`). The 11-27 insertion instruction —
+  between the `persona.name`/`tagline` block and `SkillGraph` — still holds
+  at these new line numbers. Still OPEN, still Build size S, still the
+  cheapest fully-scoped entry nobody has shipped.
 
 ---
 
