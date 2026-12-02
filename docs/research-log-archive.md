@@ -7833,3 +7833,51 @@ Build size M, still unbuilt.
 No code change beyond this archive edit (docs-only pass; `npm test`
 365/365, `npm run build`, and `npm run smoke` — all 30 routes clean — all
 green on current `master` before this commit).
+
+---
+### Research check 2026-12-02 00:03 UTC — competitor sweep (trust scores, Reddit sentiment, deal marketplaces), nothing new survives
+
+Research run (UTC hour 00, one of the usual 00:03/06:03/12:03/18:03 slots).
+`npm ci` clean. CI: `gh api repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=10`
+shows the latest `CI` run (21:08 UTC, sha `9871319`) completed/success — no
+red CI (the two `Release` failures in the same window are the release
+workflow, not CI, and out of this run's scope per CLAUDE.md's "never edit
+version" and "never modify workflows" rules). No open issue labelled
+`agent-fixable`. `npm run radar:health` -> STATUS: OK (2 runs in the 26h
+window, 1 tool published 13.9h ago, feed at 727 tools) — no radar action
+needed.
+
+Four fresh `WebSearch` passes before touching the backlog, each aimed at a
+problem area not yet named in this file: (1) "new AI-directory feature
+December 2026" general sweep — nothing dated to this month, only generic
+compare/submission features already covered by shipped Compare or the
+"suggest a tool" gap; (2) vendor deal/affiliate marketplaces (Everything AI
+Tool, zPlatform, AI Deals Hub) — confirms rather than reopens the already-
+REJECTED "Vendor deal / coupon codes" entry (no real vendor relationships
+to back it, same reason); (3) GitHub-activity-based "trust score"/"health
+score" composites (Nerq's quality+docs+activity+security+popularity blend,
+Repo-trust, "Proof of Commitment") — a genuinely different shape from
+anything already in this file, but checked against the three existing
+trust-signal entries it would overlap: "Popularity signal discarded"
+(stars/points only), "A published catalog entry is never re-checked"
+(reachability/last-verified only), and "Tool graveyard" (status only) —
+a multi-factor composite score would duplicate ground already split
+cleanly across those three rather than filling a real gap between them,
+and the hard part (weighting, fake-signal detection) is exactly the kind of
+judgment-heavy feature this file's own bias toward cheap, honest, data-
+already-exists gaps argues against; not logged. (4) Reddit/review-sentiment
+aggregation (TooliVerse, GummySearch, MrReviewAI) — all pull from external
+review corpora Toolnaut has no access to or budget for; the closest fit,
+"Per-tool ratings & reviews," is already referenced elsewhere in this file
+as a harder, human-generated gap than the cheaper "Popularity signal" one,
+and nothing in today's search changes that framing.
+
+Re-verified "No lookup surface outside toolnaut.xyz" (stalest OPEN entry, 8
+days untouched — every other OPEN entry has a 2026-11-27+ touch): zero
+drift in substance, one small line-number shift (status badge now
+`ToolDetail.jsx:227-232`, was 224-229). Folded directly into the entry
+rather than duplicating here.
+
+No code change beyond the backlog/archive edits (docs-only pass; `npm test`
+365/365, `npm run build`, and `npm run smoke` — all 30 routes clean — all
+green on current `master` before this commit).

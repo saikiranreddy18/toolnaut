@@ -9840,6 +9840,18 @@ without changing it, logs that in the archive file, not here.** Only append to
   results are side-panel/popup directory extensions with no lookup
   feature, already distinct from what this entry proposes). Still OPEN,
   still Build size M, still unbuilt.
+- **Re-verified 2026-12-02 00:03 UTC (stalest OPEN entry again, 8 days
+  untouched — every other OPEN entry now has a 2026-11-27+ touch):**
+  re-ran every check against current `master`, zero drift in substance:
+  `find . -iname "manifest.json" -not -path "*/node_modules/*"` still zero
+  hits, no `extension/` directory, `matchesQuery()` still exported from
+  `src/utils/search.js:18`, `public/tools.json`'s field set is unchanged
+  (confirms the sibling "Popularity signal" gap's `popularity` field also
+  still isn't shipped), and `vercel.json:96-99` still sets
+  `Access-Control-Allow-Origin: *` on `/tools.json`. One more small line
+  shift: the status-badge conditional this plan would port is now at
+  `ToolDetail.jsx:227-232` (was 224-229 as of the 11-24 note), same
+  single-line shape. Still OPEN, still Build size M, still unbuilt.
 
 ---
 
