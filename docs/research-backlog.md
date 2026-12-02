@@ -12291,7 +12291,24 @@ without changing it, logs that in the archive file, not here.** Only append to
 ---
 
 ### Real stack-adoption count per tool — the live roadmap's own #1 promise has zero implementation
-- **Status:** OPEN
+- **Status:** SHIPPED 257f15f — built close to scope: `public.tool_stack_counts()`
+  (no new table, same security-definer shape as `explorer_count()`/
+  `subscriber_count()`), `src/utils/stackCounts.js` mirroring the null
+  contract, a "Most added" Discover sort pill backed by `compareByMemberCount`
+  in `sortResults.js`, and an "In N members' stacks" line on `ToolCard.jsx`
+  (Discover only, as scoped — Favorites/Stack still pass no `memberCount` so
+  nothing changes there). Removed the matching item from `roadmapData.js`,
+  added a `changelogData.js` entry. SQL-level tests in
+  `test/stack-counts.test.mjs` (PGlite + every migration, mirroring
+  `subscriber-count.test.mjs`) plus unit tests for the new comparator in
+  `test/sort-results.test.mjs`. All 373 app+radar tests pass, build and smoke
+  clean. **Partially visible today:** the Discover UI ships immediately, but
+  the count line and new sort pill render nothing until
+  `supabase/migrations/0012_tool_stack_counts.sql` is run against the
+  production Supabase project — same manual step every migration in this repo
+  needs. Until then `toolStackCounts()` fails closed to `null` (no crash, no
+  console error — confirmed by the clean smoke run), and the page looks
+  exactly as it did before this ships.
 - **Seen in:** not a competitor pattern — this is Toolnaut's own public
   commitment. `src/utils/roadmapData.js` (added `e0f3484`, rendered on
   `/changelog` via `Changelog.jsx`'s "What's next" section — confirmed by

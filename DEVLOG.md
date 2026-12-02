@@ -9,6 +9,65 @@ shipped, and what is queued next. The ranked gap list itself lives in
 
 ---
 
+## 2026-12-02
+
+**Radar health:** `OK` — 2 runs in the last 26h window, 17 tools published
+today (12 at 06:58 UTC, 5 at 17:01 UTC), feed now at 744 tools. CI was green
+on master and no open `agent-fixable` issues at the start of this run, so the
+feature run proceeded with no urgent work ahead of it.
+
+**Researched today:** four passes (00:12, 03:11, 09:13, 15:12 UTC) re-swept
+competitors (trust scores, deals, review sentiment, Futurepedia/G2/i18n) and
+re-verified the backlog's stalest OPEN entries — no new gap survived any of
+them. The one real find came mid-day at 12:13 UTC: a prior pass had
+misidentified "a live count of who's actually using each tool" (the live
+roadmap's own #1 item, visible on `/changelog` today) as the same gap as the
+still-open "browsable gallery of shared stacks" entry. They're unrelated —
+this one needs no new table, since `tool_refs` already holds the exact rows,
+just no cross-user read path. That correction is also what this run built.
+
+**Shipped today:** **`257f15f`** — real per-tool stack-adoption counts.
+`public.tool_stack_counts()` is a new security-definer SQL function
+(`supabase/migrations/0012_tool_stack_counts.sql`), same proven shape as
+`explorer_count()`/`subscriber_count()`: no new table, no change to
+`tool_refs`'s existing RLS policies, just a `group by tool_slug` aggregate
+grantable to `anon`/`authenticated`. `src/utils/stackCounts.js` mirrors
+`explorerCount.js`'s cache-once/null-means-unknown contract exactly. Surfaced
+in the two places the roadmap copy points at: an "In N members' stacks" line
+on `ToolCard.jsx` (Discover's cards only, as scoped — Favorites/Stack pass no
+`memberCount` so nothing changes there) and a new "Most added" sort pill on
+Discover, backed by `compareByMemberCount` in `sortResults.js`. Removed the
+matching line from `roadmapData.js`'s roadmap and added a `changelogData.js`
+entry. Chosen over the day's other live leads because it was the
+highest-priority item on Toolnaut's own public roadmap, needed zero schema
+change, and had the clearest reuse of an already-proven pattern. 9 files
+changed, +269/-8. New `test/stack-counts.test.mjs` runs the real SQL function
+against PGlite built from every migration (idempotent re-adds, `saved` vs.
+`stack` kind, removal, anon-execute grant, underlying-table RLS — mirroring
+`subscriber-count.test.mjs`'s structure); `test/sort-results.test.mjs` gained
+four cases for the new comparator. All 373 app+radar tests pass, build is
+clean, and a real headless-browser smoke run confirms `/app/discover` and
+every other route still render with 0 console errors.
+**Partially visible today, not fully live yet:** the Discover UI — the new
+sort pill and the (empty, for now) spot for the member-count line — deploys
+immediately, pure client-side React plus one new RPC call that fails closed.
+The counts themselves do not appear until
+`supabase/migrations/0012_tool_stack_counts.sql` is run against the
+production Supabase project, the same manual step every migration in this
+repo has needed since `0001_explorers.sql`. Until then `toolStackCounts()`
+resolves to `null` and the page looks exactly as it did yesterday — confirmed
+by the clean smoke run, which found no console error on `/app/discover`
+with no migration applied in this sandbox either.
+
+**Queued next:** the backlog's next-most-developed OPEN entries needing no
+backend work are the "no browsable gallery of shared stacks" item (the
+roadmap's #2, sized S/M because it needs a brand-new table) and the
+embeddable "Featured on Toolnaut" badge, open since 2026-09-13. The
+dormant-user win-back email, welcome/onboarding email, and price-change
+detection gaps remain the most-aged backend-shaped entries still OPEN.
+
+---
+
 ## 2026-12-01
 
 **Radar health:** `OK` — 2 runs in the last 26h window, 1 tool published in
