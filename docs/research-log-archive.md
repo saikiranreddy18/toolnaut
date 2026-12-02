@@ -8043,3 +8043,61 @@ this run beyond this note.
 No code change (docs-only pass; `npm test` 365/365, `npm run build`, and
 `npm run smoke` — all 30 routes clean — all green on current `master` before
 this commit).
+
+---
+### Research check 2026-12-02 15:03 UTC — competitor sweep (Futurepedia, G2/Capterra, i18n) plus one stalest-entry re-verify, nothing new survives
+
+Research run (`date -u` read 15:03, an off-schedule slot). `npm ci` clean.
+CI: `gh api repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=10`
+shows the latest `CI` run completed/success. No open issue labelled
+`agent-fixable` (`gh api .../issues?labels=agent-fixable&state=open` → `[]`).
+`npm run radar:health` → STATUS: OK (1 run in the 26h window, published 8.1h
+ago, feed at 739 tools).
+
+Measured all 16 OPEN entries' line counts and last-touch dates before
+searching anything, per the cumulative-research rule. The two stalest
+(`"Price-change detection"`, found/last-touched 2026-11-27 09:10, and
+`"Track progress against your role"`, 2026-11-27 15:07) were already
+re-verified with zero drift by the 09:03 run earlier today — independently
+re-checked the former's citations anyway (`radar/schema.js:49` `HASHED_FIELDS`,
+`radar/util/hash.js`'s `contentHash()` comment, both call sites at
+`radar/enrich.js:34`/`radar/seed.js:35` only, `radar/dedup.js`'s "separate
+dedicated job" comment, `capabilityMatrix.js:52`'s `pro` row, `TrustPanel.jsx:
+87-89`'s Pricing row, and that `radar/scripts/reverify-catalog.mjs` still does
+not exist) — byte-identical, confirming the 09:03 pass rather than
+duplicating new work. No entry thin enough to deepen further without
+repeating a check already done today.
+
+Read the three `src/components/sections/` files least-cited in this file so
+far that today's earlier runs hadn't explicitly checked —
+`FounderOffer.jsx`, `HowItWorksSection.jsx`, `PricingSection.jsx` — against
+real behavior. `HowItWorksSection.jsx:9`'s "Track progress against your
+role, not generic benchmarks" copy is exactly the already-OPEN gap above, no
+new finding. `FounderOffer.jsx` (real `explorerCount()`, a fixed-date
+deadline with no fake urgency, a country-exclusion check, a working `/pay?
+plan=founder` link) and `PricingSection.jsx` (regional currency from real
+detection, prices from `PLANS`/`formatPrice`, a real comparison table) both
+hold up — no unbacked claim in either.
+
+Two fresh competitor searches: (1) `WebSearch` for a Futurepedia/TAAFT
+November 2026 launch turned up only an undated "Futurepedia Now Builds You
+an AI Plan" feature (role+goals → a personalized tool/workflow plan) — this
+is the same role-aware-quiz pattern Toolnaut already ships, not a gap; (2)
+`WebSearch` for G2/Capterra reviewer-identity badges found only review-
+verification mechanics (G2's "Validated Reviewer"/"Verified Current User"
+labels, LinkedIn-verified reviews), which maps onto the already-OPEN
+testimonial/social-proof gap rather than adding a new one.
+
+Checked one genuinely new angle — non-English/multilingual support, since
+`grep -rn "i18n\|react-intl\|locale\b" src/` returns only two incidental
+comments, no actual localization. `WebSearch` for multilingual AI-directory
+competitors found the signal too thin to log: only one small, self-promoted
+directory (Toolify-listed MEGATEK.AI, 5.3K monthly visitors, unverified
+claims) and one niche directory ("Best of AI") adding Spanish — not the
+validated, dated, multiple-competitor pattern this file's own evidence bar
+asks for, and full-SPA i18n would be Build size L on a project explicitly
+scoped to "client-side SPA" work. Not logged.
+
+Nothing cleared the bar for a new backlog gap this run. `npm test` 365/365,
+`npm run build`, and `npm run smoke` — all 30 routes clean — all green on
+current `master` before this commit.
