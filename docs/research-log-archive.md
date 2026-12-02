@@ -7990,3 +7990,56 @@ clean in prerender output and smoke, sitemap now carries it.
 Nothing cleared the bar for a new backlog gap this run. `npm test` 365/365,
 `npm run build`, and `npm run smoke` — all 30 routes clean — all green on
 current `master` before this commit.
+
+---
+### Research check 2026-12-02 09:03 UTC — re-verified the two stalest true-OPEN entries, zero drift; no gap cleared the bar
+
+Research run (`date -u` read 09:03). `npm ci` clean. CI: `gh api
+repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=10` shows
+the latest `CI` run completed/success. The latest `Release` run (06:14 UTC)
+failed with `fatal: tag 'v0.72.37' already exists` — a concurrent-run race
+between two `release.yml` invocations, not a CI failure (already tracked in
+open issues #52 and #74, neither labelled `agent-fixable`; out of scope per
+CLAUDE.md's "never modify workflows" rule). No open issue labelled
+`agent-fixable`. `npm run radar:health` -> STATUS: OK (2 runs in the 26h
+window, published 2.1h ago, feed at 739 tools).
+
+Re-ran this file's own "stalest OPEN entry" check programmatically rather
+than by the `Found:` date alone — the prior approach a run earlier today used
+(oldest `Found:` timestamp) actually names the oldest-*created* entry, which
+is misleading once an entry has been repeatedly re-verified since; measured
+each OPEN section's most recent date mention instead (also had to exclude a
+false match: "PARTIALLY REOPENED" contains the substring "OPEN" and briefly
+miscounted a fully-SHIPPED entry, "Per-route page titles," as OPEN before the
+regex was tightened to anchor on `**Status:** OPEN`). By last-touch date, the
+two true-stalest OPEN entries are both from 2026-11-27: "Price-change
+detection" and "Track progress against your role, not generic benchmarks."
+
+Re-verified "Price-change detection already has its own content hash sitting
+unused": every citation still holds exactly as written —
+`radar/schema.js:49`'s `HASHED_FIELDS` includes `price`; `contentHash()` is
+still only called at creation time in `radar/enrich.js:34` and
+`radar/seed.js:35`; `radar/dedup.js`'s "nothing gets re-enriched day after
+day" comment and `isKnown()` skip are unchanged; `capabilityMatrix.js:52`'s
+`pro` row still reads `'Price changes, better alternatives, stack drift'` at
+`status: 'planned'`; `TrustPanel.jsx:87-89`'s Pricing row is unchanged. Its
+dependency, the sibling "never re-checked" entry's `radar/scripts/
+reverify-catalog.mjs`, still does not exist (confirmed by `ls`) — so this
+entry correctly stays blocked on that one shipping first, same as recorded.
+Zero drift; no change needed.
+
+Also independently confirmed the Pro-chat-assistant entry (next-stalest by
+raw `Found:` date, 2026-08-25, but last actually touched 2026-11-28, one day
+newer than the two above) is still accurate: `ChatPanel.jsx` is still the
+canned stub (header at line 53, `send()` unchanged), `api/chat.js` still has
+the reusable security scaffolding, `api/copilot.js` still does not exist —
+no new finding, already covered by the 11-28 pass.
+
+Nothing cleared the bar for a new backlog gap this run — the two entries
+checked were already complete, build-ready specs with no stale citations.
+Per this file's own rule, appending nothing new to `research-backlog.md`
+this run beyond this note.
+
+No code change (docs-only pass; `npm test` 365/365, `npm run build`, and
+`npm run smoke` — all 30 routes clean — all green on current `master` before
+this commit).
