@@ -2681,6 +2681,28 @@ without changing it, logs that in the archive file, not here.** Only append to
   Build size S, plan buildable exactly as scoped with the one corrected line
   number above — this remains the single most buildable backend-free OPEN
   gap in the file and a strong candidate for the next feature run.
+- **Correction 2026-12-02 12:03 UTC — this entry is not the roadmap's own
+  #1 promise, and that promise is still completely unbuilt.** The
+  2026-11-28 03:06 UTC deepening on the "No browsable gallery of shared
+  stacks" entry below asserted the public roadmap's first, highest-priority
+  item — "A live count of who's actually using each tool" — "is the
+  separate still-OPEN 'Popularity signal discarded' gap elsewhere in this
+  file." That identification doesn't hold up on a close read of the
+  roadmap's own words: `src/utils/roadmapData.js`'s copy for that entry is
+  "Instead of a curated pick, show how many Toolnaut members currently
+  have a tool in their own stack — real usage, not an editorial ranking."
+  That is explicitly Toolnaut's own first-party usage data (members with a
+  tool in `tool_refs`), contrasted deliberately with "editorial" — not the
+  GitHub-stars/HN-points field this entry adds, which is an external,
+  source-captured number with no connection to Toolnaut's own user base.
+  This entry stays exactly as scoped (stars/points are a real,
+  independently useful signal on their own merits), but it does not retire
+  the roadmap's actual top promise. Logged as its own new entry at the end
+  of this file ("Real stack-adoption count per tool"), since the data
+  source (`tool_refs`, already in Postgres) and the mechanism (a
+  security-definer aggregate function, same shape as
+  `explorer_count()`/`subscriber_count()`) are both unrelated to this
+  entry's radar-pipeline plan.
 
 ---
 
@@ -12265,3 +12287,114 @@ without changing it, logs that in the archive file, not here.** Only append to
   edits, one new optional `useHead()` param. No new dependency, no new
   `api/` route, no database change.
 - **Found:** 2026-12-01 09:04 UTC
+
+---
+
+### Real stack-adoption count per tool — the live roadmap's own #1 promise has zero implementation
+- **Status:** OPEN
+- **Seen in:** not a competitor pattern — this is Toolnaut's own public
+  commitment. `src/utils/roadmapData.js` (added `e0f3484`, rendered on
+  `/changelog` via `Changelog.jsx`'s "What's next" section — confirmed by
+  reading both files this run) lists, first and highest-priority of
+  exactly four items: *"A live count of who's actually using each tool"* /
+  *"Instead of a curated pick, show how many Toolnaut members currently
+  have a tool in their own stack — real usage, not an editorial ranking."*
+  A visitor can read this exact promise on the live site today. Nothing
+  behind it exists.
+- **Gap:** A prior pass (the "No browsable gallery of shared stacks" entry
+  above, 2026-11-28 deepening) identified this roadmap item with the
+  "Popularity signal discarded" gap elsewhere in this file. That's a
+  misidentification, corrected on that entry above — this one is a
+  distinct, unrelated gap. Confirmed nothing implements what the roadmap
+  copy actually describes: `grep -rn "in their stack\|members have\|have
+  this in\|stack_count\|usageCount" src` returns only `roadmapData.js`'s
+  own copy, no implementation anywhere, client or server.
+  - `supabase/migrations/0002_user_state.sql`'s `tool_refs` table already
+    holds exactly the data this needs — one row per `(user_id, tool_slug,
+    kind)`, with `kind = 'stack'` matching precisely the "in their own
+    stack" case the roadmap names (`kind in ('stack','saved')`,
+    `0002_user_state.sql`). But it is RLS-locked to `auth.uid() = user_id`
+    for every policy on that table, so no cross-user aggregate is readable
+    from the browser today — confirmed by reading every policy in
+    `0002_user_state.sql` and by `grep -rln tool_refs supabase/`, which
+    turns up only `0002` (table + policies) and `0006_rls_indexes.sql`
+    (one index), no function anywhere that reads it in aggregate.
+  - The product already has the exact proven pattern for "a number derived
+    from a private table, made public without exposing the rows":
+    `public.explorer_count()` (`0001_explorers.sql`) and
+    `public.subscriber_count()` (`0009_subscriber_count.sql`) are both
+    `security definer`, `stable` SQL functions with no SELECT policy on
+    their underlying table, `grant execute ... to anon, authenticated`,
+    read client-side by `src/utils/explorerCount.js` /
+    `subscriberCount.js` and rendered on `StatsSection.jsx` under that
+    file's own "null means unknown, never zero, no invented fallback"
+    contract (`StatsSection.jsx`'s header comment). Both existing functions
+    return one scalar; this gap needs a **set**-returning sibling (one
+    count per tool slug, not a single total) — same security shape, a
+    different return type.
+- **Why it matters:** this is the single highest-priority item on
+  Toolnaut's own public roadmap, visible to any visitor on `/changelog`
+  right now, and it has a cheaper build path than the roadmap's own #2 item
+  (the still-OPEN "browsable gallery of shared stacks" gap above, sized
+  S/M because it needs a brand-new table) — this one needs **no new
+  table**, since `tool_refs` already holds the exact rows; it needs a read
+  path over data that already exists. Leaving the top-ranked public
+  promise unaddressed while a lower-ranked one ships first repeats, inside
+  this project's own roadmap, the exact promise/reality gap this backlog
+  otherwise spends its time catching on competitors' marketing pages.
+- **Smallest useful version (what to actually build):**
+  - One new SQL migration adding **no new table**, only a function —
+    `0011_referrals.sql` is the newest file on disk, so this is `0012`
+    unless the sibling gallery or win-back entries elsewhere in this file
+    claim it first; whichever of the three ships first should confirm the
+    number is still free, same cross-entry build-order note those two
+    already give each other:
+    ```sql
+    create or replace function public.tool_stack_counts()
+      returns table(tool_slug text, member_count bigint)
+      language sql security definer set search_path = public stable
+    as $$
+      select tool_slug, count(*) from public.tool_refs
+       where kind = 'stack' group by tool_slug;
+    $$;
+    grant execute on function public.tool_stack_counts() to anon, authenticated;
+    ```
+    Same security shape as `explorer_count()`/`subscriber_count()`: zero
+    change to `tool_refs`'s existing SELECT policies, nobody can read
+    *who*, only the per-slug aggregate escapes.
+  - New `src/utils/stackCounts.js`, mirroring `explorerCount.js`'s
+    cache/null-contract shape line-for-line: one cached in-flight fetch, a
+    `Map<slug, count>` built from the RPC rows, resolving to `null` per
+    slug when the RPC fails or the migration hasn't run yet (same
+    `42P01`-tolerant catch `explorerCount()` already uses) — never a fake
+    zero.
+  - Surface it in the two places the roadmap copy points at: a small "in N
+    members' stacks" line on `ToolCard.jsx`, rendered only once the count
+    for that slug resolves (no skeleton number, no zero flash — a tool
+    with zero adoptions shows nothing, same honesty contract
+    `StatsSection.jsx` already applies project-wide); and a fourth
+    `Discover.jsx` sort pill next to `match`/`newest`/`name` (`SORTS`,
+    line 29) — "Most added" — backed by a new `compareByMemberCount` in
+    `sortResults.js`, same null-last shape as the existing comparators.
+    This is deliberately a **different** pill from the "popular" one the
+    sibling GitHub-stars/HN-points gap already plans — the two draw on
+    different data (real Toolnaut usage vs. external repo/post
+    popularity) and nothing about building this one depends on that one
+    shipping first, or vice versa.
+  - **What this would NOT include:** no new index yet — `tool_refs` only
+    has `(user_id, kind)` indexed (`0006_rls_indexes.sql`), not bare
+    `tool_slug`, so the `group by` does a filtered scan; fine at today's
+    row count, and if it's ever measured as slow the fix is one more
+    index, not a redesign — out of scope for this first ship. No
+    real-time/live updates (same once-per-session fetch pattern
+    `explorerCount()` already uses, not a subscription). No per-tool count
+    shown on `ToolDetail.jsx` or `Compare.jsx` in v1 — `ToolCard.jsx` only,
+    kept small; those are natural, separate follow-ups once the data
+    exists. No backfill or synthetic seeding of counts for tools nobody
+    has actually added yet.
+- **Build size:** S/M — one new SQL function (no new table, direct reuse
+  of a proven two-function precedent already in this exact schema), one
+  new client util mirroring an existing one almost line-for-line, one
+  `ToolCard.jsx` addition, one new sort comparator + pill. Smaller than the
+  roadmap's own #2 item specifically because no schema change is needed.
+- **Found:** 2026-12-02 12:03 UTC
