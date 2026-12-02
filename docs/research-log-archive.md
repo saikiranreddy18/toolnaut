@@ -7940,3 +7940,53 @@ deepening. Per this file's own rule, appending nothing new to
 No code change (docs-only pass; `npm test` 365/365, `npm run build`, and
 `npm run smoke` — all 30 routes clean — all green on current `master`
 before this commit).
+
+---
+### Research check 2026-12-02 06:04 UTC — no new gap found, small SEO bug fixed instead
+
+Research run (UTC hour 06). `npm ci` clean. CI green on master (`gh api
+repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=5` — latest
+`CI` and `Release` runs both `completed`/`success`). No open issue labelled
+`agent-fixable` (`gh api .../issues?labels=agent-fixable&state=open` → `[]`).
+`npm run radar:health` → STATUS: OK (1 run in 26h window, published 19.9h ago,
+feed at 727 tools).
+
+All 20 OPEN entries in `research-backlog.md` were measured programmatically
+(line count + last-touch date) before searching anything, per the cumulative
+-research rule — every one is already 100+ lines with a complete "Smallest
+useful version," file:line citations and a "what this would NOT include"
+scope line (the three prior runs today, at 00:03, 00:13 and 03:03 UTC, had
+already reached the same conclusion across a six-area sweep). None thin
+enough to deepen further without duplicating same-day work.
+
+Studied one angle those three runs hadn't touched: whether the project's
+architecture description in `CLAUDE.md` ("No backend: all user state lives
+in localStorage") is still accurate, since several OPEN entries reference
+server-side tables (`tool_refs`, `alert_subscribers`, `user_entitlements`).
+Confirmed via `find`/`ls`: a real `api/` directory (11 serverless routes) and
+a `supabase/migrations/` directory (11 migrations: accounts, payments,
+referrals, alerts, tool claims) both exist — the backend predates this run by
+months, `CLAUDE.md` is simply describing an earlier version of the app. Not
+this run's job to rewrite that file unasked (same restraint this backlog
+already applies to stale pricing copy), but noting it here so a future pass
+doesn't waste an hour re-deriving it.
+
+Cross-checked `src/components/sections/CTASection.jsx` (lowest citation count
+of the 11 section files, 11) against real behavior — its "no signup wall to
+get your first chart" and payments-flag-gated commitment copy both matched
+`openTarget`/`paymentsOn`'s actual logic. Clean, no gap.
+
+One concrete, demonstrable bug found and fixed instead of logged: every
+prerendered marketing page in `scripts/prerender.mjs`'s `ROUTES` array has a
+matching entry in `public/sitemap.xml` except `/developers` — a real content
+page (`Developers.jsx`, its own `useHead()` title/description, documents the
+public `tools.json` API the already-SHIPPED dev-API gap built) that was
+prerendered and crawlable per `robots.txt`'s explicit AI-crawler allowlist,
+but never submitted to any crawler via the sitemap. Added the one missing
+`<url>` line, same `changefreq`/`priority` shape as the other standalone
+pages (`/methodology`, `/about`). Verified post-build: `/developers` renders
+clean in prerender output and smoke, sitemap now carries it.
+
+Nothing cleared the bar for a new backlog gap this run. `npm test` 365/365,
+`npm run build`, and `npm run smoke` — all 30 routes clean — all green on
+current `master` before this commit.
