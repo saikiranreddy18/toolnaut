@@ -8101,3 +8101,54 @@ scoped to "client-side SPA" work. Not logged.
 Nothing cleared the bar for a new backlog gap this run. `npm test` 365/365,
 `npm run build`, and `npm run smoke` — all 30 routes clean — all green on
 current `master` before this commit.
+
+---
+### Research check 2026-12-03 00:03 UTC — all 18 OPEN entries already fully developed, five fresh competitor leads checked, nothing survives
+
+Research run (`date -u` read 00:04/00:08, on-schedule). `npm ci` clean. CI:
+`gh api repos/saikiranreddy18/toolnaut/commits/master/check-runs` shows both
+`verify` and `release` completed/success on current `master`'s head sha. No
+open issue labelled `agent-fixable` (`gh api -X GET repos/saikiranreddy18/
+toolnaut/issues -f state=open -f labels=agent-fixable` → empty). `npm run
+radar:health` → STATUS: OK (2 runs in 26h window, published 5 last run, 7.0h
+ago, feed at 744 tools).
+
+Measured every OPEN entry's length before searching anything, per the
+cumulative-research rule (`awk`/`python3` pass counting lines between each
+`### ` heading): 18 real OPEN entries (plus the format template), ranging
+112–331 lines each. Every one already carries competitor citations, code
+-grep evidence with file:line citations, a "why it matters," a fully scoped
+"smallest useful version" with concrete files/functions to touch, an
+explicit "what this would NOT include" exclusion list, and a build size —
+the shortest ("No welcome/onboarding email exists," 112 lines) is still a
+complete, feature-run-ready spec. None thin enough to deepen without
+repeating work already done.
+
+Delegated a fresh competitor/problem-area sweep (fork) against the
+not-yet-covered list. Five candidate angles were checked and none survived:
+(1) "tool of the day/editor's pick" — no real competitor pattern found,
+`Discover.jsx:179`'s "editorial" comment just describes the already-shipped
+Fresh Finds feature; (2) integration matrix ("tools that integrate with
+X" — AI Tools Atlas/StackShare pattern) — real pattern, but
+`radar/schema.js` has no `integrations` field and none of the 700+ catalog
+entries carry structured integration data; building it would mean
+hand-curating integration data for the whole catalog, the same
+data-entry-not-code-change shape the existing "popularity signal" entry
+already ruled out for its own backfill; (3) job-postings/skill-demand
+signal tying named tools to hiring trends — a real 2026 trend (LinkedIn,
+Dice) but nothing in the catalog or pipeline connects tools to job data,
+would need an entirely new scraping source, not anchored in existing code;
+(4) status-page/uptime aggregator (StatusGator/IncidentHub pattern) — real
+category, but radar runs daily batch only (no live polling), and it
+overlaps the already-OPEN "stack tool going Uncertain" notification entry,
+which already owns this exact need; (5) "ToolFinder," named in the standing
+competitor list — no distinct product by that name turned up; the closest
+match (AIGearBase: quiz → stack → shareable URL) is functionally identical
+to Toolnaut's own already-shipped quiz/share/compare flow. Also
+re-confirmed Team-tier/multi-seat collaboration stays correctly REJECTED —
+no org/seat model anywhere in `authStore.js`, no smaller buildable slice
+emerged.
+
+Nothing cleared the bar for a new backlog gap this run. `npm test` 373/373,
+`npm run build`, and `npm run smoke` — all 30 routes clean — all green on
+current `master` before this commit.
