@@ -11696,6 +11696,31 @@ without changing it, logs that in the archive file, not here.** Only append to
   additions, one small `TrustPanel.jsx` row addition. No new dependency, no
   new route, no schema migration (radar's own JSON store, not Supabase).
 - **Found:** 2026-11-27 09:10 UTC
+- **Re-verified 2026-12-03 09:04 UTC — zero drift, one sharper competitor
+  precedent found.** Re-checked every citation against current `master`:
+  `radar/schema.js:49`'s `HASHED_FIELDS` array, `radar/util/hash.js:4-6`'s
+  `contentHash()` comment, its two call sites (`radar/enrich.js:34`,
+  `radar/seed.js:35`, both still creation-time-only), `radar/dedup.js`'s
+  "refreshing an existing tool's data is a separate dedicated job" comment,
+  and `capabilityMatrix.js:52`'s unchanged `pro: { text: 'Price changes,
+  better alternatives, stack drift', status: 'planned' }` — all unchanged,
+  byte-for-byte. The sibling "never re-checked" entry this one depends on is
+  still OPEN and its `radar/scripts/reverify-catalog.mjs` still does not
+  exist (`ls radar/scripts/` — 2 files, `clean-catalog.mjs` and
+  `sync-to-app.js`, no reverify script). A fresh competitor pass this run
+  ("AI tool stack recommendation personalization feature SaaS directory
+  2026") surfaced **Choosely.ai** (toolify.ai/tool/choosely-ai, added
+  2026-06), described as "a smart operating system to find, track, and
+  manage your AI tools stack" whose own feature list includes monitoring an
+  existing stack **for price plan shifts** — a closer match to this entry's
+  shape than either competitor already cited (AI Pricing Index and AI Tool
+  Price Tracker both re-check a rotating slice of the whole market, not a
+  given user's own stack). Choosely doesn't change the build plan — it's
+  further confirmation the market has already validated "tell me when a
+  tool I'm using changes its price" as a feature people build and name,
+  which is exactly the shape `TrustPanel.jsx`'s planned "Changed from X on
+  Y" line would give Toolnaut per-tool rather than per-stack. Still OPEN,
+  Build size M, unchanged plan.
 
 ---
 
