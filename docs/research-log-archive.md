@@ -8152,3 +8152,54 @@ emerged.
 Nothing cleared the bar for a new backlog gap this run. `npm test` 373/373,
 `npm run build`, and `npm run smoke` — all 30 routes clean — all green on
 current `master` before this commit.
+
+---
+### Research check 2026-12-03 03:03 UTC — stalest OPEN entry re-verified (zero drift), two fresh angles checked, nothing survives
+
+Research run (`date -u` read 03:03). `npm ci` clean. No `mcp__github__*` tools
+are actually attached in this session despite the task prompt assuming them —
+used `gh api` (REST) instead, which the session's own tool instructions
+confirm works here. CI: `gh api
+repos/saikiranreddy18/toolnaut/actions/runs?branch=master&per_page=10` shows
+the latest `CI` run (00:12 UTC) completed/success. A separate `Agent ·
+Bugfix` workflow run (00:50 UTC, `.github/workflows/agent-bugfix.yml`) failed
+— that is a different automation's job, not this routine's `ci.yml` signal,
+and outside the defined priority list, so left alone. No open issue labelled
+`agent-fixable`. `npm run radar:health` -> STATUS: OK (2 runs in 26h window,
+published 5 last run, 10.0h ago, feed at 744 tools).
+
+Re-verified "Price-change detection already has its own content hash
+sitting unused" (stalest true-OPEN entry by last-touch date, 2026-11-27,
+6 days untouched — every other OPEN entry has a 2026-11-28+ touch): every
+citation still holds exactly as written — `radar/schema.js:49`'s
+`HASHED_FIELDS` still includes `price`; `contentHash()` still only called at
+creation time, `radar/enrich.js:34` and `radar/seed.js:35`; `radar/dedup.js`'s
+"nothing gets re-enriched day after day" comment and `isKnown()` skip
+unchanged; `capabilityMatrix.js:52`'s `pro` row still reads `'Price changes,
+better alternatives, stack drift'` at `status: 'planned'`. Its dependency,
+the sibling "never re-checked" entry's `radar/scripts/reverify-catalog.mjs`,
+still does not exist. Zero drift; no change needed.
+
+Checked two fresh angles not in the not-yet-covered list the 00:03 UTC pass
+already worked through: (1) dark/light theme toggle — `grep -rliE
+"dark.?mode|prefers-color-scheme|theme.?toggle" src/` is zero hits, but
+`src/index.css`'s own "SKY THEMES" block (`:450-474`) shows this is a
+deliberate choice, not an oversight: the app already ships three
+accent-tint variants (solar/toxic/synth) on top of one fixed black
+`--space-bg`, all monochrome-on-dark by design for the galaxy aesthetic — a
+true white-background light mode would conflict with that identity rather
+than complete it, so this doesn't clear the "gap" bar; (2) the PeerPush/
+"AI-generated-answers" discovery trend a WebSearch surfaced this run (a
+PeerPush blog post citing "17% of B2B SaaS discovery now happens through
+AI-generated answers") — already covered: `public/llms.txt` and
+`public/robots.txt`'s explicit answer-engine allowlist (GPTBot,
+PerplexityBot, ClaudeBot, etc., with a comment calling this "a distribution
+channel") predate this run, and `grep -ioc` on the backlog shows 7 prior
+AEO-adjacent mentions. Also confirmed `Compare.jsx`'s existing
+"Integrations" column and `ToolDetail.jsx`'s "Verified integrations"
+section already answer what looked like a possible gap before checking the
+actual pages.
+
+Nothing cleared the bar for a new backlog gap this run. `npm test` 373/373,
+`npm run build`, and `npm run smoke` — all 30 routes clean — all green on
+current `master` before this commit.
