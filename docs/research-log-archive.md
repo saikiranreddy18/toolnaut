@@ -9,6 +9,54 @@ stay in `research-backlog.md`. This archive is historical record only; future ru
 not need to read it to continue the backlog work.
 
 ---
+### Research check 2026-12-03 06:03 UTC — stalest OPEN entry re-verified again (zero drift), two fresh leads checked, nothing survives
+
+Research run (`date -u` read 06:04, on-schedule). `npm ci` clean. No
+`mcp__github__*` tools are attached in this session despite the task prompt
+assuming them (confirmed again, same as the 03:03 run) — used `gh api`
+(REST) instead. CI: `gh api repos/saikiranreddy18/toolnaut/commits/master/
+check-runs` shows `verify`/`release`/`report` all completed/success on
+current `master`'s head sha. A separate `Agent · Research` workflow run
+(03:17 UTC, `.github/workflows/agent-research.yml`) shows completed/failure
+— a different automation's job, not this routine's `ci.yml` signal, left
+alone per the same reasoning the 03:03 run applied to `Agent · Bugfix`. No
+open issue labelled `agent-fixable`. `npm run radar:health` → STATUS: OK (2
+runs in 26h window, published 5 last run, 13.0h ago, feed at 744 tools).
+
+Measured every OPEN entry's last-touch date (max of `Found`/`Deepened`/
+`Re-verified` timestamps) before searching anything. "Price-change detection
+already has its own content hash sitting unused" is still the stalest
+(2026-11-27, 6 days) — the 03:03 run already re-verified it this same cycle,
+but independently re-checked its citations anyway: `radar/schema.js:49`
+`HASHED_FIELDS` still includes `price`; `contentHash()` still only called at
+creation time (`radar/enrich.js:34`, `radar/seed.js:35`); `radar/dedup.js`'s
+"nothing gets re-enriched day after day" comment and `isKnown()` skip
+unchanged; `capabilityMatrix.js:52`'s `pro` row still `'Price changes,
+better alternatives, stack drift'` / `status: 'planned'`; its dependency
+`radar/scripts/reverify-catalog.mjs` and `radar/data/price-changes.json`
+still don't exist; no `previousPrice`/`priceChangedAt` in `sync-to-app.js`
+or `liveCatalog.js`. Byte-identical to the 03:03 finding — zero drift.
+
+Checked two fresh angles not in any prior run's not-yet-covered list: (1)
+AI-tool lifetime-deal aggregation (AppSumo/StackSocial-style) — real pattern
+for individual tool vendors selling deals through third-party marketplaces,
+but no AI-directory competitor curates or brokers those deals themselves,
+and doing so would need vendor partnership/deal-code data Toolnaut has no
+pipeline for — the same backend/external-data shape this file's own ranking
+rule already rejects Team-tier entries for; (2) referral/invite programs
+("refer a friend" credits) — every example found (Cursor, Notion, Runway,
+Adspirer) is an individual AI *product* rewarding its own users for
+referring other users of that same product, not a directory referring
+visitors to itself; the pattern doesn't transfer, and a credit-tracking
+referral system would need the same backend/accounts infrastructure the
+already-REJECTED Team-tier entry rules out for a client-side SPA with no
+payment/credit backend. Neither logged.
+
+Nothing cleared the bar for a new backlog gap this run. `npm test` 373/373,
+`npm run build`, and `npm run smoke` — all 29 routes clean — all green on
+current `master` before this commit.
+
+---
 ### Research check 2026-09-29 09:00 UTC — no new gap found, small fix shipped instead
 Research run (UTC hour 09). CI green on master, radar health OK (1 run in 26h
 window, feed at 382 tools, last publish 33h ago — inside window), no
