@@ -46419,5 +46419,468 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-depthfield-photo",
+    "toolSlug": "depthfield-photo",
+    "title": "Master DepthField Photo",
+    "objectives": [
+      "Accurately interpret captured depth maps in DepthField.",
+      "Apply selective background blurring (bokeh) to subjects.",
+      "Adjust depth transition points for natural focus falloff."
+    ],
+    "modules": [
+      {
+        "title": "Loading and Analyzing Depth Data",
+        "estMinutes": 10,
+        "steps": [
+          "Import a RAW/JPEG file originally captured with depth data into DepthField.",
+          "Examine the 'Depth Map Overlay' panel to verify accurate subject/background separation."
+        ]
+      },
+      {
+        "title": "Implementing Bokeh Effects",
+        "estMinutes": 15,
+        "steps": [
+          "Select the 'Portrait Mode' effect and adjust the 'Blur Intensity' slider.",
+          "Use the masking tool to refine the edge between the subject and the blurred background."
+        ]
+      },
+      {
+        "title": "Tuning Depth Transition",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the 'Depth Falloff Curve' tool within the settings.",
+          "Adjust the transition points to achieve a gradual, photorealistic focus shift rather than a hard edge."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-photo editing",
+      "skill-mac",
+      "skill-depth map",
+      "skill-image processing"
+    ],
+    "prerequisites": [
+      "Familiarity with standard macOS photo editing workflows.",
+      "Access to a camera capable of capturing depth information (e.g., LiDAR-equipped iPhone/iPad or specific DSLR setups compatible with DepthField import)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-squidmaps",
+    "toolSlug": "squidmaps",
+    "title": "Master Squidmaps",
+    "objectives": [
+      "Create a map from a simple set of addresses.",
+      "Customize map appearance with predefined styles.",
+      "Publish and share your map via a public URL."
+    ],
+    "modules": [
+      {
+        "title": "Quick Map Creation",
+        "estMinutes": 10,
+        "steps": [
+          "Sign up for a free Squidmaps account.",
+          "Click 'New Map' and paste 5-10 addresses into the input field.",
+          "Click 'Generate Map' to view the initial result."
+        ]
+      },
+      {
+        "title": "Styling Your Map",
+        "estMinutes": 8,
+        "steps": [
+          "Locate the 'Styles' panel on the sidebar.",
+          "Select a built-in style (e.g., 'Satellite' or 'Simple Markers').",
+          "Observe how the map visualization updates in real-time."
+        ]
+      },
+      {
+        "title": "Sharing Your Map",
+        "estMinutes": 5,
+        "steps": [
+          "Locate the 'Share' button at the top of the editor.",
+          "Copy the generated public URL.",
+          "Paste the URL into a test environment (like a private chat) to confirm sharing."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-webmap",
+      "skill-no-code",
+      "skill-mapping",
+      "skill-instant"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-locally",
+    "toolSlug": "locally",
+    "title": "Master Locally",
+    "objectives": [
+      "Initialize a new local Azure environment using Locally.",
+      "Connect a local Entra instance for offline identity testing.",
+      "Run a sample Azure resource deployment locally."
+    ],
+    "modules": [
+      {
+        "title": "Starting a Local Project",
+        "estMinutes": 15,
+        "steps": [
+          "Run `locally init --project-name my-test-app` in your terminal.",
+          "Navigate into the new directory: `cd my-test-app`."
+        ]
+      },
+      {
+        "title": "Emulating Entra ID",
+        "estMinutes": 20,
+        "steps": [
+          "Execute `locally entra start --tenant-id <YOUR_ID>`.",
+          "Verify the local endpoint using `locally entra status`."
+        ]
+      },
+      {
+        "title": "Local Deployment Test",
+        "estMinutes": 25,
+        "steps": [
+          "Place a sample Bicep/ARM file into the configured resource directory.",
+          "Run `locally deploy --file path/to/resource.bicep` to test offline deployment."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-azure",
+      "skill-entra",
+      "skill-emulator",
+      "skill-local"
+    ],
+    "prerequisites": [
+      "Basic familiarity with Azure concepts (e.g., Resource Groups).",
+      "Docker installed and running.",
+      "Node.js installed."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-octonous-ai-workflows-across-the-tools-we-use",
+    "toolSlug": "octonous-ai-workflows-across-the-tools-we-use",
+    "title": "Master Octonous: AI workflows across the tools we use",
+    "objectives": [
+      "Connect Octonous to a GitHub repository for automated ticket creation.",
+      "Implement a multi-step workflow triggering based on Slack message content.",
+      "Use Octonous to synthesize data from Google Sheets into a Notion summary."
+    ],
+    "modules": [
+      {
+        "title": "GitHub-to-Task Automation",
+        "estMinutes": 15,
+        "steps": [
+          "Authenticate Octonous with your GitHub OAuth token.",
+          "Define a trigger: 'New Pull Request opened'.",
+          "Set the action to 'Create Issue' in the target repository."
+        ]
+      },
+      {
+        "title": "Conditional Slack Triggering",
+        "estMinutes": 20,
+        "steps": [
+          "Configure the Slack integration credential.",
+          "Set the trigger: 'Message posted in #dev-alerts'.",
+          "Add a conditional filter: 'Message contains [ACTION_REQUIRED]'. "
+        ]
+      },
+      {
+        "title": "Sheets-to-Notion Synthesis",
+        "estMinutes": 25,
+        "steps": [
+          "Link the Google Sheet via service account credentials.",
+          "Define the Octonous transformation: aggregate rows > summarize text.",
+          "Set the destination action: 'Create Page' in the specified Notion database."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-workflow",
+      "skill-ai",
+      "skill-integration"
+    ],
+    "prerequisites": [
+      "Familiarity with GitHub/Slack/Notion APIs and authentication methods.",
+      "Basic understanding of workflow logic (triggers/actions)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
+    "toolSlug": "so-many-ai-agent-startups-so-we-created-smartass-ai",
+    "title": "Master So Many AI Agent Startups So We Created SmartAss AI",
+    "objectives": [
+      "Integrate SmartAss AI with a chosen business process (e.g., CRM update).",
+      "Configure a multi-step automation workflow within the platform.",
+      "Monitor and refine AI agent performance using built-in analytics."
+    ],
+    "modules": [
+      {
+        "title": "Connecting Data Sources",
+        "estMinutes": 15,
+        "steps": [
+          "Authenticate SmartAss AI with your primary data source (e.g., Salesforce/Airtable) via API key.",
+          "Map necessary input fields (e.g., 'New Lead Email') to SmartAss variables."
+        ]
+      },
+      {
+        "title": "Building a Smart Workflow",
+        "estMinutes": 25,
+        "steps": [
+          "Create a new workflow triggered by a specific event (e.g., 'Form Submission').",
+          "Chain at least two AI agent actions (e.g., 'Summarize' -> 'Draft Response') in sequence."
+        ]
+      },
+      {
+        "title": "Testing and Optimization",
+        "estMinutes": 20,
+        "steps": [
+          "Run the workflow in 'Test Mode' using sample data to validate output accuracy.",
+          "Review the execution log in the analytics dashboard and adjust prompt parameters for improved results."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agent",
+      "skill-workflow",
+      "skill-smart"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-provably",
+    "toolSlug": "provably",
+    "title": "Master Provably",
+    "objectives": [
+      "Connect Provably to a live Stripe account.",
+      "Configure Solana address verification within Provably.",
+      "Successfully process a test payment through the Provably integration."
+    ],
+    "modules": [
+      {
+        "title": "Stripe API Key Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to your Stripe Dashboard and locate the Secret API Key.",
+          "Input the key into the Provably 'Stripe Credentials' settings panel.",
+          "Click 'Test Connection' to validate the key handshake."
+        ]
+      },
+      {
+        "title": "Solana Address Whitelisting",
+        "estMinutes": 8,
+        "steps": [
+          "Obtain the target Solana recipient wallet address.",
+          "Add this address under the 'Solana Verification Targets' section in Provably.",
+          "Set the required minimum threshold amount for confirmation."
+        ]
+      },
+      {
+        "title": "End-to-End Test Transaction",
+        "estMinutes": 12,
+        "steps": [
+          "Initiate a simulated payment via the Provably frontend using the Stripe test card.",
+          "Monitor the Provably dashboard to track the payment status against the Stripe webhook.",
+          "Verify the payment status changes to 'Verified' once the corresponding Solana block confirmation is received."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-payments",
+      "skill-solana",
+      "skill-stripe"
+    ],
+    "prerequisites": [
+      "Active Stripe account with API access enabled.",
+      "Configured Solana wallet address for receiving funds.",
+      "Basic understanding of API keys/credentials."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-trotta-mail-secure-email-inboxes-for-ai-agents",
+    "toolSlug": "trotta-mail-secure-email-inboxes-for-ai-agents",
+    "title": "Master Trotta Mail, secure email inboxes for AI agents",
+    "objectives": [
+      "Configure a Trotta Mail inbox for an AI agent.",
+      "Implement secure message retrieval using agent-specific API calls.",
+      "Manage inbox state (read/unread, archived) programmatically."
+    ],
+    "modules": [
+      {
+        "title": "API Key Generation and Inbox Linking",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the Trotta Admin panel and generate a dedicated API key for the target AI agent.",
+          "Use the provided SDK snippet to link this API key to the agent's initialization script.",
+          "Verify connection by calling the `/inbox/status` endpoint."
+        ]
+      },
+      {
+        "title": "Secure Message Polling and Parsing",
+        "estMinutes": 20,
+        "steps": [
+          "Implement a polling loop using the Trotta Python library, setting a maximum wait time of 60 seconds.",
+          "Parse the raw message payload to extract sender, subject, and body into structured JSON.",
+          "Apply message filtering logic (e.g., only process emails from whitelisted domains)."
+        ]
+      },
+      {
+        "title": "State Management and Lifecycle Hooks",
+        "estMinutes": 15,
+        "steps": [
+          "After successful processing, call the `/inbox/mark_read` endpoint with the message ID.",
+          "Implement an asynchronous archive function using `/inbox/archive` upon task completion.",
+          "Test the state change by running a subsequent poll and confirming the message status is 'read'."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-email",
+      "skill-secure",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Familiarity with Python/Node.js API interaction (HTTP requests).",
+      "Understanding of basic agent lifecycle management.",
+      "Access to a functioning Trotta Mail account."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-taste",
+    "toolSlug": "taste",
+    "title": "Master Taste",
+    "objectives": [
+      "Create a functional session-taste package for a simple task.",
+      "Understand the zero-config deployment flow.",
+      "Inspect the generated agent artifact."
+    ],
+    "modules": [
+      {
+        "title": "Basic Agent Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Initialize a new taste package using `taste init --agent-type task-runner`.",
+          "Define a minimal task function within the `agent.py` file (e.g., return a greeting string).",
+          "Verify the structure using `taste validate`."
+        ]
+      },
+      {
+        "title": "Zero-Config Build and Run",
+        "estMinutes": 10,
+        "steps": [
+          "Execute the build command: `taste pack --target local`.",
+          "Run the resulting agent directly: `taste run --artifact ./dist/agent.taste`.",
+          "Confirm the expected output (greeting) is received."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-session",
+      "skill-packer"
+    ],
+    "prerequisites": [
+      "Familiarity with Python environments (venv/conda).",
+      "Basic command-line proficiency."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-macotron",
+    "toolSlug": "macotron",
+    "title": "Master Macotron",
+    "objectives": [
+      "Integrate a custom QuickJS script into Macotron.",
+      "Configure an agent action within the Macotron settings.",
+      "Test a menu bar plugin with dynamic state management."
+    ],
+    "modules": [
+      {
+        "title": "QuickJS Script Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Locate the 'scripts' directory within your Macotron configuration.",
+          "Create a minimal JS file (e.g., 'hello.js') exporting a function.",
+          "Reference 'hello.js' in the plugin manifest file."
+        ]
+      },
+      {
+        "title": "Defining Agent Actions",
+        "estMinutes": 10,
+        "steps": [
+          "Open the Macotron settings panel and navigate to 'Agents'.",
+          "Define a new action using the required JSON schema for agent communication.",
+          "Map the action trigger to a specific menu item within your plugin."
+        ]
+      },
+      {
+        "title": "State & UI Testing",
+        "estMinutes": 15,
+        "steps": [
+          "Implement a simple state variable (e.g., `is_active`) in your QuickJS code.",
+          "Bind this state variable to a UI element (e.g., a toggle) in the plugin definition.",
+          "Execute the plugin via the menu bar and verify state persistence across restarts."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-macos",
+      "skill-menu bar",
+      "skill-quickjs",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Basic familiarity with macOS menu bar extensions.",
+      "Working knowledge of JavaScript fundamentals.",
+      "Understanding of command-line configuration file parsing."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T21:11:07.698Z"
   }
 ]
