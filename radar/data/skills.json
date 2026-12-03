@@ -263,7 +263,10 @@
       "mash",
       "howdunnit",
       "dial-ai-coding-agent",
-      "ippon"
+      "ippon",
+      "heyatom-turning-coding-agent-into-a-voice-ai-assistant",
+      "vibefield-a-zooming-user-interface-for-llms",
+      "redwitness"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -524,7 +527,10 @@
       "course-mash",
       "course-howdunnit",
       "course-dial-ai-coding-agent",
-      "course-ippon"
+      "course-ippon",
+      "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant",
+      "course-vibefield-a-zooming-user-interface-for-llms",
+      "course-redwitness"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1489,7 +1495,11 @@
       "regentis",
       "kuriko",
       "pine",
-      "timbre"
+      "timbre",
+      "foragent",
+      "openbridge-wip",
+      "pencils-down",
+      "akshauhini"
     ],
     "courses": [
       "course-headless-tools",
@@ -1892,7 +1902,11 @@
       "course-regentis",
       "course-kuriko",
       "course-pine",
-      "course-timbre"
+      "course-timbre",
+      "course-foragent",
+      "course-openbridge-wip",
+      "course-pencils-down",
+      "course-akshauhini"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2123,7 +2137,8 @@
       "bunshin",
       "multica-shared-task-board-for-people-and-coding-agents",
       "pine",
-      "timbre"
+      "timbre",
+      "akshauhini"
     ],
     "courses": [
       "course-headless-tools",
@@ -2332,7 +2347,8 @@
       "course-bunshin",
       "course-multica-shared-task-board-for-people-and-coding-agents",
       "course-pine",
-      "course-timbre"
+      "course-timbre",
+      "course-akshauhini"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2454,7 +2470,10 @@
       "simplellmchat",
       "agent-harness",
       "cubebot",
-      "llm-security-pipeline"
+      "llm-security-pipeline",
+      "vibefield-a-zooming-user-interface-for-llms",
+      "resident",
+      "redwitness"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2526,7 +2545,10 @@
       "course-simplellmchat",
       "course-agent-harness",
       "course-cubebot",
-      "course-llm-security-pipeline"
+      "course-llm-security-pipeline",
+      "course-vibefield-a-zooming-user-interface-for-llms",
+      "course-resident",
+      "course-redwitness"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3065,7 +3087,8 @@
       "lintsure",
       "agent-guard",
       "cyber-monster",
-      "llm-security-pipeline"
+      "llm-security-pipeline",
+      "redwitness"
     ],
     "courses": [
       "course-gibson-adk-and-zero-trust-runtime",
@@ -3116,7 +3139,8 @@
       "course-lintsure",
       "course-agent-guard",
       "course-cyber-monster",
-      "course-llm-security-pipeline"
+      "course-llm-security-pipeline",
+      "course-redwitness"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3600,7 +3624,8 @@
       "subtitles-studio-ai",
       "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "superscore",
-      "mem-ai-labs"
+      "mem-ai-labs",
+      "resident"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3641,7 +3666,8 @@
       "course-subtitles-studio-ai",
       "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "course-superscore",
-      "course-mem-ai-labs"
+      "course-mem-ai-labs",
+      "course-resident"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4247,7 +4273,8 @@
       "agent-desktop-fleet",
       "opentimeline",
       "openbot-run-a-team-of-ai-agents-on-your-computer",
-      "hisn-fortress"
+      "hisn-fortress",
+      "foragent"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4325,7 +4352,8 @@
       "course-agent-desktop-fleet",
       "course-opentimeline",
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
-      "course-hisn-fortress"
+      "course-hisn-fortress",
+      "course-foragent"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4991,7 +5019,8 @@
       "anyhropic-launches-google-docs-alternative-claude-docs",
       "now",
       "multitool-office-next",
-      "lacuna"
+      "lacuna",
+      "heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "courses": [
       "course-aristra-your-life-os",
@@ -4999,7 +5028,8 @@
       "course-anyhropic-launches-google-docs-alternative-claude-docs",
       "course-now",
       "course-multitool-office-next",
-      "course-lacuna"
+      "course-lacuna",
+      "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5295,7 +5325,10 @@
       "dial-ai-coding-agent",
       "empathy",
       "veed-ai-pro",
-      "regentis"
+      "regentis",
+      "foragent",
+      "openbridge-wip",
+      "pencils-down"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5386,7 +5419,10 @@
       "course-dial-ai-coding-agent",
       "course-empathy",
       "course-veed-ai-pro",
-      "course-regentis"
+      "course-regentis",
+      "course-foragent",
+      "course-openbridge-wip",
+      "course-pencils-down"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5496,7 +5532,8 @@
       "pepper",
       "agentgraph",
       "dial-ai-coding-agent",
-      "empathy"
+      "empathy",
+      "pencils-down"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5540,7 +5577,8 @@
       "course-pepper",
       "course-agentgraph",
       "course-dial-ai-coding-agent",
-      "course-empathy"
+      "course-empathy",
+      "course-pencils-down"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -9183,14 +9221,16 @@
       "simonagent",
       "swarmauth",
       "search2o",
-      "ai-agents-zero-to-hero"
+      "ai-agents-zero-to-hero",
+      "openbridge-wip"
     ],
     "courses": [
       "course-simurg",
       "course-simonagent",
       "course-swarmauth",
       "course-search2o",
-      "course-ai-agents-zero-to-hero"
+      "course-ai-agents-zero-to-hero",
+      "course-openbridge-wip"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -9660,11 +9700,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "inworld-tts-open-evaluation-toolkit-reproducible-tts-evals",
-      "my-radio-station-calls-its-listeners"
+      "my-radio-station-calls-its-listeners",
+      "heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "courses": [
       "course-inworld-tts-open-evaluation-toolkit-reproducible-tts-evals",
-      "course-my-radio-station-calls-its-listeners"
+      "course-my-radio-station-calls-its-listeners",
+      "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -9843,14 +9885,16 @@
       "vocabdesign",
       "transitionsdev-ui-transitions-for-ai-agents",
       "ui-for-answering-agent-questions-async",
-      "fantastic-canvas"
+      "fantastic-canvas",
+      "vibefield-a-zooming-user-interface-for-llms"
     ],
     "courses": [
       "course-open-source-thinking-orb-animations-for-ai-agents",
       "course-vocabdesign",
       "course-transitionsdev-ui-transitions-for-ai-agents",
       "course-ui-for-answering-agent-questions-async",
-      "course-fantastic-canvas"
+      "course-fantastic-canvas",
+      "course-vibefield-a-zooming-user-interface-for-llms"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -10494,7 +10538,8 @@
       "robodiag-harness",
       "sulcus",
       "memdebug",
-      "costcatch"
+      "costcatch",
+      "akshauhini"
     ],
     "courses": [
       "course-selfshipai",
@@ -10504,7 +10549,8 @@
       "course-robodiag-harness",
       "course-sulcus",
       "course-memdebug",
-      "course-costcatch"
+      "course-costcatch",
+      "course-akshauhini"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -10847,7 +10893,8 @@
       "agentlytics",
       "redactpdfai-open-source-ai-based-pdf-redaction-tool",
       "smart-blur",
-      "lightweight-self-hosted-web-analytics-app"
+      "lightweight-self-hosted-web-analytics-app",
+      "resident"
     ],
     "courses": [
       "course-pearpie",
@@ -10869,7 +10916,8 @@
       "course-agentlytics",
       "course-redactpdfai-open-source-ai-based-pdf-redaction-tool",
       "course-smart-blur",
-      "course-lightweight-self-hosted-web-analytics-app"
+      "course-lightweight-self-hosted-web-analytics-app",
+      "course-resident"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -11233,7 +11281,8 @@
       "ufcagent",
       "tune-up",
       "simplellmchat",
-      "pepper"
+      "pepper",
+      "vibefield-a-zooming-user-interface-for-llms"
     ],
     "courses": [
       "course-local-ai-assistants-can-be-user-friendly-too",
@@ -11252,7 +11301,8 @@
       "course-ufcagent",
       "course-tune-up",
       "course-simplellmchat",
-      "course-pepper"
+      "course-pepper",
+      "course-vibefield-a-zooming-user-interface-for-llms"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -11494,7 +11544,8 @@
       "revix-ai",
       "reflektor",
       "merget",
-      "claude-code-token-accounting-statement"
+      "claude-code-token-accounting-statement",
+      "akshauhini"
     ],
     "courses": [
       "course-memcode-launches-github-code-review",
@@ -11504,7 +11555,8 @@
       "course-revix-ai",
       "course-reflektor",
       "course-merget",
-      "course-claude-code-token-accounting-statement"
+      "course-claude-code-token-accounting-statement",
+      "course-akshauhini"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -15108,7 +15160,8 @@
       "purple-flow",
       "billet",
       "xsquads",
-      "flowmaps"
+      "flowmaps",
+      "pencils-down"
     ],
     "courses": [
       "course-logitech-launches-mx-keypad-for-developers",
@@ -15120,7 +15173,8 @@
       "course-purple-flow",
       "course-billet",
       "course-xsquads",
-      "course-flowmaps"
+      "course-flowmaps",
+      "course-pencils-down"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -16646,12 +16700,14 @@
     "toolsTeaching": [
       "natively",
       "dialpad",
-      "empathy"
+      "empathy",
+      "foragent"
     ],
     "courses": [
       "course-natively",
       "course-dialpad",
-      "course-empathy"
+      "course-empathy",
+      "course-foragent"
     ],
     "updatedAt": "2026-09-10T23:24:02.732Z"
   },
@@ -17359,11 +17415,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "ai-refuge-contact-a-human",
-      "vigilator"
+      "vigilator",
+      "pencils-down"
     ],
     "courses": [
       "course-ai-refuge-contact-a-human",
-      "course-vigilator"
+      "course-vigilator",
+      "course-pencils-down"
     ],
     "updatedAt": "2026-09-11T23:32:03.204Z"
   },
@@ -20066,10 +20124,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "neurogrid-terminal-coding-agent"
+      "neurogrid-terminal-coding-agent",
+      "heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "courses": [
-      "course-neurogrid-terminal-coding-agent"
+      "course-neurogrid-terminal-coding-agent",
+      "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "updatedAt": "2026-09-16T23:51:17.133Z"
   },
@@ -23255,7 +23315,8 @@
       "nexus",
       "aether",
       "dev-mem",
-      "openbot-run-a-team-of-ai-agents-on-your-computer"
+      "openbot-run-a-team-of-ai-agents-on-your-computer",
+      "openbridge-wip"
     ],
     "courses": [
       "course-flagshiprouter",
@@ -23266,7 +23327,8 @@
       "course-nexus",
       "course-aether",
       "course-dev-mem",
-      "course-openbot-run-a-team-of-ai-agents-on-your-computer"
+      "course-openbot-run-a-team-of-ai-agents-on-your-computer",
+      "course-openbridge-wip"
     ],
     "updatedAt": "2026-10-06T15:59:06.042Z"
   },
@@ -23475,10 +23537,12 @@
     "domain": "automation",
     "level": "advanced",
     "toolsTeaching": [
-      "a-new-ai-agent-oriented-programming-language"
+      "a-new-ai-agent-oriented-programming-language",
+      "heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "courses": [
-      "course-a-new-ai-agent-oriented-programming-language"
+      "course-a-new-ai-agent-oriented-programming-language",
+      "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant"
     ],
     "updatedAt": "2026-10-08T06:11:53.861Z"
   },
@@ -26028,11 +26092,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "strukto-first-virtual-terminal-for-ai-agents",
-      "behavioral-drift-detector-for-ai-agents"
+      "behavioral-drift-detector-for-ai-agents",
+      "akshauhini"
     ],
     "courses": [
       "course-strukto-first-virtual-terminal-for-ai-agents",
-      "course-behavioral-drift-detector-for-ai-agents"
+      "course-behavioral-drift-detector-for-ai-agents",
+      "course-akshauhini"
     ],
     "updatedAt": "2026-11-25T04:35:53.480Z"
   },
@@ -27345,5 +27411,109 @@
       "course-ippon"
     ],
     "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "skill-phone",
+    "name": "phone",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "foragent"
+    ],
+    "courses": [
+      "course-foragent"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-interface",
+    "name": "interface",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "vibefield-a-zooming-user-interface-for-llms"
+    ],
+    "courses": [
+      "course-vibefield-a-zooming-user-interface-for-llms"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-tv",
+    "name": "tv",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "openbridge-wip"
+    ],
+    "courses": [
+      "course-openbridge-wip"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-watch",
+    "name": "watch",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "openbridge-wip"
+    ],
+    "courses": [
+      "course-openbridge-wip"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-local llm",
+    "name": "local llm",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "resident"
+    ],
+    "courses": [
+      "course-resident"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-ai app",
+    "name": "ai app",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "resident"
+    ],
+    "courses": [
+      "course-resident"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-penetration-testing",
+    "name": "penetration testing",
+    "domain": "code",
+    "level": "advanced",
+    "toolsTeaching": [
+      "redwitness"
+    ],
+    "courses": [
+      "course-redwitness"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "skill-redteaming",
+    "name": "redteaming",
+    "domain": "code",
+    "level": "advanced",
+    "toolsTeaching": [
+      "redwitness"
+    ],
+    "courses": [
+      "course-redwitness"
+    ],
+    "updatedAt": "2026-12-03T11:40:12.927Z"
   }
 ]

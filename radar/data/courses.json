@@ -45993,5 +45993,431 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-02T17:01:50.242Z"
+  },
+  {
+    "id": "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant",
+    "toolSlug": "heyatom-turning-coding-agent-into-a-voice-ai-assistant",
+    "title": "Master HeyAtom turning coding agent into a voice AI Assistant",
+    "objectives": [
+      "Integrate an existing coding agent with HeyAtom.",
+      "Configure voice input/output within the HeyAtom environment.",
+      "Test multi-turn, voice-driven code generation/refactoring."
+    ],
+    "modules": [
+      {
+        "title": "Agent Hookup & Initial Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Export the API endpoint/SDK from your chosen coding agent.",
+          "Import the agent configuration into the HeyAtom project structure.",
+          "Verify basic text-based interaction within the HeyAtom console."
+        ]
+      },
+      {
+        "title": "Voice I/O Configuration",
+        "estMinutes": 20,
+        "steps": [
+          "Select and configure a preferred Speech-to-Text (STT) engine in HeyAtom settings.",
+          "Map the STT output to the agent's input prompt field.",
+          "Enable Text-to-Speech (TTS) output to stream agent responses back to the microphone."
+        ]
+      },
+      {
+        "title": "Voice Interaction Workflow Test",
+        "estMinutes": 15,
+        "steps": [
+          "Initiate a voice command (e.g., 'Refactor this function to use async/await').",
+          "Monitor the full cycle: Voice Input -> Agent Processing -> Voice Output.",
+          "Execute a follow-up clarification command (e.g., 'Make it handle errors') to confirm context retention."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-voice-ai",
+      "skill-coding-agent",
+      "skill-ai-assistant",
+      "skill-developer-tool"
+    ],
+    "prerequisites": [
+      "Intermediate proficiency in a programming language supported by your coding agent (e.g., Python, JavaScript).",
+      "Familiarity with API configuration and environment variables.",
+      "Basic understanding of asynchronous programming concepts."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-foragent",
+    "toolSlug": "foragent",
+    "title": "Master ForAgent",
+    "objectives": [
+      "Configure cross-agent private number routing in ForAgent",
+      "Implement secure agent-to-agent message exchanges",
+      "Troubleshoot failed private communication links"
+    ],
+    "modules": [
+      {
+        "title": "Setting up Private Number Linking",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the 'Agent Profiles' section in ForAgent.",
+          "Select Agent Alpha and assign a dedicated private number ID.",
+          "Map Agent Beta's configuration to recognize Alpha's private ID."
+        ]
+      },
+      {
+        "title": "Testing Secure Handshakes",
+        "estMinutes": 10,
+        "steps": [
+          "Initiate a test communication from Agent Alpha to Agent Beta's private number.",
+          "Verify the received message payload in Agent Beta's communication log.",
+          "Confirm encryption status via the network trace panel."
+        ]
+      },
+      {
+        "title": "Debugging Communication Failures",
+        "estMinutes": 15,
+        "steps": [
+          "Check the 'Routing Rules' to ensure no access restrictions block the private numbers.",
+          "Review the individual agent logs for 'Number Not Found' or 'Permission Denied' errors.",
+          "Use the built-in diagnostic tool to verify both agents are active on the ForAgent network."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agents",
+      "skill-phone",
+      "skill-communication"
+    ],
+    "prerequisites": [
+      "Basic understanding of API interaction",
+      "Access to a running ForAgent environment with at least two configured agents"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-vibefield-a-zooming-user-interface-for-llms",
+    "toolSlug": "vibefield-a-zooming-user-interface-for-llms",
+    "title": "Master Vibefield, a zooming user interface for LLMs",
+    "objectives": [
+      "Master multi-level context navigation in Vibefield.",
+      "Efficiently refine LLM prompts using focused zoom levels.",
+      "Implement collaborative review workflows within the zoomed interface."
+    ],
+    "modules": [
+      {
+        "title": "Deep Dive: Context Zooming Mechanics",
+        "estMinutes": 15,
+        "steps": [
+          "Load a complex LLM session exceeding 50 turns.",
+          "Use the 'Context Zoom In' gesture (e.g., two-finger pinch) to isolate the last 10 turns.",
+          "Verify that the zoomed context accurately reflects the core tension point in the conversation history."
+        ]
+      },
+      {
+        "title": "Targeted Prompt Refinement",
+        "estMinutes": 20,
+        "steps": [
+          "Zoom out to the 'Global Overview' view of the session.",
+          "Select a specific low-level chunk (e.g., a single instruction from 30 turns ago) using the selection tool.",
+          "Re-prompt the LLM, anchoring the request specifically to the selected chunk rather than the entire transcript."
+        ]
+      },
+      {
+        "title": "Shared Session Review",
+        "estMinutes": 15,
+        "steps": [
+          "Invite a team member via the session share link.",
+          "Use the 'View Layer Pin' feature to lock a specific zoomed state for synchronized review.",
+          "Annotate the pinned view and observe real-time collaborative markup on the shared session."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-llm",
+      "skill-ui",
+      "skill-chatbot",
+      "skill-interface"
+    ],
+    "prerequisites": [
+      "Familiarity with standard LLM interaction (e.g., ChatGPT, Claude).",
+      "Basic proficiency in using desktop/tablet multi-touch gestures."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-openbridge-wip",
+    "toolSlug": "openbridge-wip",
+    "title": "Master OpenBridge (WIP)",
+    "objectives": [
+      "Connect OpenBridge to a local TV/Watch API endpoint.",
+      "Execute a basic AI control command (e.g., volume up) via Python.",
+      "Implement simple state reading (e.g., current volume) from the device."
+    ],
+    "modules": [
+      {
+        "title": "API Connection Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Install required dependencies: `pip install openbridge requests`",
+          "Configure `config.yaml` with target device IP/port.",
+          "Run `openbridge init` to verify local endpoint accessibility."
+        ]
+      },
+      {
+        "title": "Executing Control Commands",
+        "estMinutes": 20,
+        "steps": [
+          "Write a Python function `send_command(device_id, action)` using `openbridge.client.send()`",
+          "Test sending a known command, e.g., `send_command('tv1', 'volume_up')`",
+          "Inspect the returned HTTP status code for success confirmation."
+        ]
+      },
+      {
+        "title": "Reading Device State",
+        "estMinutes": 15,
+        "steps": [
+          "Use `openbridge.client.get_state(device_id, attribute)` to query device data",
+          "Call `get_state('tv1', 'volume')` and print the resulting integer value",
+          "Wrap state retrieval in a try/except block to handle temporary network disconnects."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-python",
+      "skill-tv",
+      "skill-watch",
+      "skill-ai",
+      "skill-local"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Python (functions, imports)",
+      "Familiarity with local API endpoints (HTTP GET/POST)",
+      "OpenBridge source code/WIP environment running locally"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-resident",
+    "toolSlug": "resident",
+    "title": "Master Resident",
+    "objectives": [
+      "Integrate local documents into Resident context.",
+      "Execute a multi-step query using Resident's chain features.",
+      "Configure specific local model parameters for performance tuning."
+    ],
+    "modules": [
+      {
+        "title": "Loading Knowledge Bases (RAG Setup)",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the 'Data Sources' panel in Resident.",
+          "Select 'Local File Upload' and import a PDF or TXT document.",
+          "Verify the document chunks appear in the 'Indexed Documents' view."
+        ]
+      },
+      {
+        "title": "Chaining Queries for Complex Tasks",
+        "estMinutes": 20,
+        "steps": [
+          "Create a new 'Chain' in the query builder.",
+          "Define the first step: 'Summarize Document X'.",
+          "Define the second step: 'Compare the summary against user input Y'."
+        ]
+      },
+      {
+        "title": "Tuning Model Parameters",
+        "estMinutes": 10,
+        "steps": [
+          "Open the 'Settings' tab and locate the 'LLM Configuration'.",
+          "Change the 'Temperature' from 0.7 to 0.3 for deterministic outputs.",
+          "Adjust 'Max Tokens' based on desired response length, saving the profile."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-local llm",
+      "skill-ai app",
+      "skill-privacy",
+      "skill-llm"
+    ],
+    "prerequisites": [
+      "Basic familiarity with command-line operations (for initial setup).",
+      "A working local LLM backend (e.g., Ollama) installed and accessible."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-pencils-down",
+    "toolSlug": "pencils-down",
+    "title": "Master Pencils Down",
+    "objectives": [
+      "Configure a Pencils Down workflow for mandatory human checkpoints.",
+      "Implement feedback loops from human reviewers back into the AI agent.",
+      "Audit a completed workflow to verify all mandatory pauses occurred."
+    ],
+    "modules": [
+      {
+        "title": "Setting Up Review Gates",
+        "estMinutes": 15,
+        "steps": [
+          "Open the target AI workflow in the Pencils Down editor.",
+          "Insert a 'Human Review' node immediately after the data ingestion phase.",
+          "Define the required input fields for the reviewer in the node configuration."
+        ]
+      },
+      {
+        "title": "Handling Reviewer Input",
+        "estMinutes": 10,
+        "steps": [
+          "Test the workflow until it pauses at the 'Human Review' node.",
+          "Submit a review with a correction (e.g., data validation failure).",
+          "Verify the agent successfully restarts using the provided correction as input."
+        ]
+      },
+      {
+        "title": "Verification and Auditing",
+        "estMinutes": 15,
+        "steps": [
+          "Run the workflow multiple times with intentional skips (if possible in testing).",
+          "Access the workflow execution log and filter by 'Human_Gate_Status'.",
+          "Confirm that every designated review node shows a 'Completed_Approved' status in the final report."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-workflow",
+      "skill-human-in-the-loop"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-akshauhini",
+    "toolSlug": "akshauhini",
+    "title": "Master Akshauhini",
+    "objectives": [
+      "Set up Akshauhini monitoring for a running AI agent.",
+      "Analyze a failed agent execution trace in the Akshauhini interface.",
+      "Configure specific error logging for intermittent agent issues."
+    ],
+    "modules": [
+      {
+        "title": "Basic Agent Monitoring Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Integrate Akshauhini SDK into your agent's entry point.",
+          "Run the agent once while observing the Akshauhini dashboard update."
+        ]
+      },
+      {
+        "title": "Debugging a Failure Trace",
+        "estMinutes": 15,
+        "steps": [
+          "Trigger a known agent failure (e.g., API timeout).",
+          "Open the specific failure ID in Akshauhini and review the step-by-step execution log."
+        ]
+      },
+      {
+        "title": "Custom Error Configuration",
+        "estMinutes": 10,
+        "steps": [
+          "Define a custom exception handler within your agent code.",
+          "Configure Akshauhini to specifically tag and alert on that custom error type."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-debugging",
+      "skill-llms",
+      "skill-github"
+    ],
+    "prerequisites": [
+      "Familiarity with Python/Agent runtime environment.",
+      "A working, testable AI agent implementation."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
+  },
+  {
+    "id": "course-redwitness",
+    "toolSlug": "redwitness",
+    "title": "Master redwitness",
+    "objectives": [
+      "Execute targeted red teaming scenarios against deployed LLM endpoints.",
+      "Analyze RedWitness reports to pinpoint specific injection vectors (e.g., prompt injection, jailbreaks).",
+      "Implement mitigation strategies based on platform findings."
+    ],
+    "modules": [
+      {
+        "title": "Configuring Advanced Scans",
+        "estMinutes": 15,
+        "steps": [
+          "Integrate target LLM API endpoints via the RedWitness configuration dashboard.",
+          "Define custom attack payloads targeting known LLM vulnerabilities (e.g., system prompt leakage).",
+          "Initiate a targeted penetration test scan against the defined scope."
+        ]
+      },
+      {
+        "title": "Deep Dive Report Analysis",
+        "estMinutes": 20,
+        "steps": [
+          "Filter scan results specifically for 'Prompt Injection' and 'Data Exfiltration' findings.",
+          "Examine the 'Attack Chain' detail within a high-severity finding to trace input/output.",
+          "Export the raw evidence log for detailed security team review."
+        ]
+      },
+      {
+        "title": "Remediation Mapping",
+        "estMinutes": 10,
+        "steps": [
+          "Correlate platform findings with OWASP Top 10 for LLMs.",
+          "Use RedWitness's suggested defense patterns (e.g., input validation schema) as mitigation blueprints.",
+          "Rerun verification scans against patched endpoints to confirm vulnerability closure."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-llm",
+      "skill-security",
+      "skill-penetration-testing",
+      "skill-redteaming"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-03T11:40:12.927Z"
   }
 ]
