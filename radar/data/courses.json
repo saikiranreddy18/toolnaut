@@ -46984,5 +46984,220 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "id": "course-doom-mcp",
+    "toolSlug": "doom-mcp",
+    "title": "Master Doom MCP",
+    "objectives": [
+      "Set up Doom MCP for Voice Mode integration.",
+      "Execute a basic command within the game via voice.",
+      "Refine voice recognition for in-game actions."
+    ],
+    "modules": [
+      {
+        "title": "Initial Voice Configuration",
+        "estMinutes": 15,
+        "steps": [
+          "Locate the voice configuration file (e.g., 'voice_config.ini').",
+          "Specify your microphone input device ID in the config.",
+          "Run the 'mcp_init' script to test basic audio capture."
+        ]
+      },
+      {
+        "title": "Executing Voice Commands in Doom",
+        "estMinutes": 20,
+        "steps": [
+          "Ensure a simple game state (e.g., standing still in a map) is loaded.",
+          "Issue a clear voice command like 'move north' or 'attack' to the running Doom instance.",
+          "Verify the in-game action occurs corresponding to the voice input."
+        ]
+      },
+      {
+        "title": "Improving Voice Accuracy",
+        "estMinutes": 15,
+        "steps": [
+          "Adjust the voice recognition sensitivity threshold in the MCP settings.",
+          "Test commands in a noisy vs. quiet environment.",
+          "Re-train or calibrate the voice model using 5-10 repetitions of target commands."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-chatgpt",
+      "skill-doom",
+      "skill-voice",
+      "skill-gaming"
+    ],
+    "prerequisites": [
+      "Functional installation of Doom (via relevant engine).",
+      "Working microphone setup on the operating system.",
+      "Basic familiarity with command-line file editing (e.g., Notepad++, nano)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "id": "course-padarai",
+    "toolSlug": "padarai",
+    "title": "Master Padar.ai",
+    "objectives": [
+      "Set up a multi-agent development pipeline in Padar.ai.",
+      "Configure agent roles and communication flows.",
+      "Run and iterate on an agentic product prototype within the workspace."
+    ],
+    "modules": [
+      {
+        "title": "Initializing a Multi-Agent Workspace",
+        "estMinutes": 15,
+        "steps": [
+          "Create a new workspace in Padar.ai and select the 'Product Dev' template.",
+          "Define the core project goal (e.g., 'Build a simple task manager API').",
+          "Invite and assign the first two required agent roles (e.g., 'Product Owner' and 'Lead Developer')."
+        ]
+      },
+      {
+        "title": "Defining Agent Interactions",
+        "estMinutes": 20,
+        "steps": [
+          "Access the Agent Configuration panel and specify the communication protocol between the 'Product Owner' and 'Lead Developer'.",
+          "Set constraints for the 'Lead Developer' (e.g., 'Must use Python/FastAPI only').",
+          "Test the initial handover by triggering a 'Requirement Review' task."
+        ]
+      },
+      {
+        "title": "Executing and Inspecting the Prototype",
+        "estMinutes": 25,
+        "steps": [
+          "Initiate the full development cycle run within the workspace console.",
+          "Monitor the collaborative log to identify a point of conflict or iteration need.",
+          "Instruct the 'Product Owner' agent to adjust the initial requirement based on the observed code/output, and re-run the cycle."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agentic",
+      "skill-development",
+      "skill-multiplayer",
+      "skill-ai"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "id": "course-dolton",
+    "toolSlug": "dolton",
+    "title": "Master Dolton",
+    "objectives": [
+      "Configure a custom team agent workflow in Dolton.",
+      "Integrate an external API call within a Dolton agent.",
+      "Monitor and debug agent execution logs effectively."
+    ],
+    "modules": [
+      {
+        "title": "Defining Agent Dependencies",
+        "estMinutes": 15,
+        "steps": [
+          "Open the 'Agents' panel and select an existing workspace.",
+          "Edit the agent YAML, adding a `depends_on` field referencing another internal tool.",
+          "Commit the configuration change and verify dependency resolution in the console."
+        ]
+      },
+      {
+        "title": "External API Integration",
+        "estMinutes": 20,
+        "steps": [
+          "Define an `external_tool` block in your agent config, specifying the HTTP method and endpoint.",
+          "Write a function within the agent logic to call this tool, ensuring required headers (e.g., API key) are passed via environment variables.",
+          "Run the agent simulation and inspect the output payload returned by the external service."
+        ]
+      },
+      {
+        "title": "Log Inspection and Tracing",
+        "estMinutes": 10,
+        "steps": [
+          "Initiate an agent run via the CLI (`dolton run --trace <agent_name>`).",
+          "Open the associated log file and filter entries by `ERROR` or `WARN` severity.",
+          "Use the built-in tracing feature to step through function calls leading up to the failure point."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agents",
+      "skill-open-source",
+      "skill-workspace",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with YAML configuration files.",
+      "Basic understanding of asynchronous programming concepts.",
+      "Access to a running Dolton workspace instance."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "id": "course-jay",
+    "toolSlug": "jay",
+    "title": "Master Jay",
+    "objectives": [
+      "Define and instantiate a basic Jay Agent.",
+      "Implement a tool-using capability within the Agent.",
+      "Execute the Agent with an external prompt and analyze the output."
+    ],
+    "modules": [
+      {
+        "title": "Basic Agent Setup in Jay",
+        "estMinutes": 15,
+        "steps": [
+          "Install Jay via pip: `pip install jay`",
+          "Create a file `agent_test.py` and import `JayAgent`.",
+          "Instantiate the agent: `agent = JayAgent(model='gpt-3.5-turbo')`"
+        ]
+      },
+      {
+        "title": "Adding a Simple Tool",
+        "estMinutes": 20,
+        "steps": [
+          "Define a Python function, e.g., `get_current_time()`, decorated for Jay.",
+          "Register the function with the agent: `agent.add_tool(get_current_time)`.",
+          "Verify tool registration by calling `agent.list_tools()`"
+        ]
+      },
+      {
+        "title": "Running an Agent with Tools",
+        "estMinutes": 15,
+        "steps": [
+          "Send a prompt that requires the tool, e.g., 'What time is it now?'",
+          "Execute the agent: `response = agent.run('What time is it now?')`.",
+          "Print the final structured response: `print(response.final_output)`"
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-ai",
+      "skill-framework",
+      "skill-web",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Basic Python programming knowledge (functions, classes).",
+      "Familiarity with OpenAI API keys or equivalent LLM access."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T18:02:27.645Z"
   }
 ]

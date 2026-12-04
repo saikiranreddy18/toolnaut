@@ -266,7 +266,8 @@
       "ippon",
       "heyatom-turning-coding-agent-into-a-voice-ai-assistant",
       "vibefield-a-zooming-user-interface-for-llms",
-      "redwitness"
+      "redwitness",
+      "jay"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -530,7 +531,8 @@
       "course-ippon",
       "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant",
       "course-vibefield-a-zooming-user-interface-for-llms",
-      "course-redwitness"
+      "course-redwitness",
+      "course-jay"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -544,14 +546,16 @@
       "crew",
       "radio",
       "ufo-core-multiplayer-agentic-environs",
-      "agor-multiplayer-ai"
+      "agor-multiplayer-ai",
+      "padarai"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
       "course-crew",
       "course-radio",
       "course-ufo-core-multiplayer-agentic-environs",
-      "course-agor-multiplayer-ai"
+      "course-agor-multiplayer-ai",
+      "course-padarai"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -743,7 +747,8 @@
       "trnrt",
       "redcat-an-open-source-ai-agent-for-your-desktop",
       "raven-recon",
-      "velorn"
+      "velorn",
+      "dolton"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -851,7 +856,8 @@
       "course-trnrt",
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
       "course-raven-recon",
-      "course-velorn"
+      "course-velorn",
+      "course-dolton"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1511,7 +1517,10 @@
       "trotta-mail-secure-email-inboxes-for-ai-agents",
       "taste",
       "macotron",
-      "dney-guard"
+      "dney-guard",
+      "doom-mcp",
+      "padarai",
+      "dolton"
     ],
     "courses": [
       "course-headless-tools",
@@ -1926,7 +1935,10 @@
       "course-trotta-mail-secure-email-inboxes-for-ai-agents",
       "course-taste",
       "course-macotron",
-      "course-dney-guard"
+      "course-dney-guard",
+      "course-doom-mcp",
+      "course-padarai",
+      "course-dolton"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2930,12 +2942,14 @@
     "toolsTeaching": [
       "ecdeos",
       "loss-a-tiny-satire-about-ai-progress",
-      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "jay"
     ],
     "courses": [
       "course-ecdeos",
       "course-loss-a-tiny-satire-about-ai-progress",
-      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "course-jay"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3883,7 +3897,8 @@
       "chloe-is-a-typescript-ai-agent",
       "pi-forge",
       "guilds",
-      "fleetlayer"
+      "fleetlayer",
+      "jay"
     ],
     "courses": [
       "course-mrea",
@@ -3896,7 +3911,8 @@
       "course-chloe-is-a-typescript-ai-agent",
       "course-pi-forge",
       "course-guilds",
-      "course-fleetlayer"
+      "course-fleetlayer",
+      "course-jay"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4305,7 +4321,8 @@
       "openbot-run-a-team-of-ai-agents-on-your-computer",
       "hisn-fortress",
       "foragent",
-      "trotta-mail-secure-email-inboxes-for-ai-agents"
+      "trotta-mail-secure-email-inboxes-for-ai-agents",
+      "dolton"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4385,7 +4402,8 @@
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
       "course-hisn-fortress",
       "course-foragent",
-      "course-trotta-mail-secure-email-inboxes-for-ai-agents"
+      "course-trotta-mail-secure-email-inboxes-for-ai-agents",
+      "course-dolton"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5367,7 +5385,10 @@
       "pencils-down",
       "octonous-ai-workflows-across-the-tools-we-use",
       "provably",
-      "trotta-mail-secure-email-inboxes-for-ai-agents"
+      "trotta-mail-secure-email-inboxes-for-ai-agents",
+      "padarai",
+      "dolton",
+      "jay"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5464,7 +5485,10 @@
       "course-pencils-down",
       "course-octonous-ai-workflows-across-the-tools-we-use",
       "course-provably",
-      "course-trotta-mail-secure-email-inboxes-for-ai-agents"
+      "course-trotta-mail-secure-email-inboxes-for-ai-agents",
+      "course-padarai",
+      "course-dolton",
+      "course-jay"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5576,7 +5600,8 @@
       "dial-ai-coding-agent",
       "empathy",
       "pencils-down",
-      "macotron"
+      "macotron",
+      "jay"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5622,7 +5647,8 @@
       "course-dial-ai-coding-agent",
       "course-empathy",
       "course-pencils-down",
-      "course-macotron"
+      "course-macotron",
+      "course-jay"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6858,13 +6884,15 @@
       "bytedance-launches-ai-office-product-doubao-work",
       "crew",
       "turnpanel-is-a-local-first-ai-workspace",
-      "verzeta-studio"
+      "verzeta-studio",
+      "dolton"
     ],
     "courses": [
       "course-bytedance-launches-ai-office-product-doubao-work",
       "course-crew",
       "course-turnpanel-is-a-local-first-ai-workspace",
-      "course-verzeta-studio"
+      "course-verzeta-studio",
+      "course-dolton"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -13607,14 +13635,16 @@
       "we-got-ai-to-wombo-combo",
       "ai-game-coach",
       "graphics-optimizer-ai",
-      "game-settings-optimizer"
+      "game-settings-optimizer",
+      "doom-mcp"
     ],
     "courses": [
       "course-cs2-aim-toolkit",
       "course-we-got-ai-to-wombo-combo",
       "course-ai-game-coach",
       "course-graphics-optimizer-ai",
-      "course-game-settings-optimizer"
+      "course-game-settings-optimizer",
+      "course-doom-mcp"
     ],
     "updatedAt": "2026-09-05T12:45:39.833Z"
   },
@@ -18269,7 +18299,8 @@
       "i-built-a-spa-for-ai-agents",
       "strix-halo-ai-toolboxes",
       "agent-harness",
-      "flowmaps"
+      "flowmaps",
+      "padarai"
     ],
     "courses": [
       "course-agentsdock-an-ide-designed-for-agentic-ai-research",
@@ -18279,7 +18310,8 @@
       "course-i-built-a-spa-for-ai-agents",
       "course-strix-halo-ai-toolboxes",
       "course-agent-harness",
-      "course-flowmaps"
+      "course-flowmaps",
+      "course-padarai"
     ],
     "updatedAt": "2026-09-13T13:49:13.602Z"
   },
@@ -19776,11 +19808,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "openai-expands-chatgpt-ads-with-sponsored-agents",
-      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "doom-mcp"
     ],
     "courses": [
       "course-openai-expands-chatgpt-ads-with-sponsored-agents",
-      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api"
+      "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
+      "course-doom-mcp"
     ],
     "updatedAt": "2026-09-16T14:13:20.724Z"
   },
@@ -21816,13 +21850,15 @@
       "talktome",
       "call4me-an-ai-agent-that-handles-phone-calls-for-you",
       "turn-spoken-thoughts-into-system-design-diagrams",
-      "voicehook"
+      "voicehook",
+      "doom-mcp"
     ],
     "courses": [
       "course-talktome",
       "course-call4me-an-ai-agent-that-handles-phone-calls-for-you",
       "course-turn-spoken-thoughts-into-system-design-diagrams",
-      "course-voicehook"
+      "course-voicehook",
+      "course-doom-mcp"
     ],
     "updatedAt": "2026-09-29T15:55:26.286Z"
   },
@@ -24583,12 +24619,14 @@
     "toolsTeaching": [
       "e2e",
       "billet",
-      "ultracite-linter-and-formatter-for-agentic-development"
+      "ultracite-linter-and-formatter-for-agentic-development",
+      "padarai"
     ],
     "courses": [
       "course-e2e",
       "course-billet",
-      "course-ultracite-linter-and-formatter-for-agentic-development"
+      "course-ultracite-linter-and-formatter-for-agentic-development",
+      "course-padarai"
     ],
     "updatedAt": "2026-10-12T19:05:40.043Z"
   },
@@ -27795,5 +27833,18 @@
       "course-scio"
     ],
     "updatedAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "id": "skill-doom",
+    "name": "doom",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "doom-mcp"
+    ],
+    "courses": [
+      "course-doom-mcp"
+    ],
+    "updatedAt": "2026-12-04T18:02:27.645Z"
   }
 ]

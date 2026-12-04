@@ -18064,5 +18064,97 @@
       "llm"
     ],
     "discoveredAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "slug": "doom-mcp",
+    "name": "Doom MCP",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "ChatGPT playing games like Doom in Voice Mode.",
+    "audience": "AI enthusiasts",
+    "dev": "ionut85",
+    "year": 2026,
+    "website": "https://github.com/ionut85/doom-mcp-app",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "chatgpt",
+      "doom",
+      "voice",
+      "gaming"
+    ],
+    "discoveredAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "slug": "padarai",
+    "name": "Padar.ai",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "Multiplayer workspace for agentic product development.",
+    "audience": "Developers & Product Teams",
+    "dev": "Padar.ai",
+    "year": 2026,
+    "website": "https://www.padar.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agentic",
+      "development",
+      "multiplayer",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "slug": "dolton",
+    "name": "Dolton",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open-source",
+    "level": "intermediate",
+    "blurb": "Open-source workspace for AI-native team agents.",
+    "audience": "AI Developers",
+    "dev": "dolton-hq",
+    "year": 2026,
+    "website": "https://github.com/dolton-hq/dolton",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agents",
+      "open-source",
+      "workspace",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "slug": "jay",
+    "name": "Jay",
+    "category": "code",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Open Source/Usage Tiered",
+    "level": "intermediate",
+    "blurb": "A web framework specifically designed for building AI Agents.",
+    "audience": "Developers building AI agents",
+    "dev": "Wix",
+    "year": 2026,
+    "website": "https://www.jay-framework.dev",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "framework",
+      "web",
+      "agent"
+    ],
+    "discoveredAt": "2026-12-04T18:02:27.645Z"
   }
 ]
