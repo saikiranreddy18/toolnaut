@@ -18018,5 +18018,51 @@
       "agent"
     ],
     "discoveredAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "slug": "dney-guard",
+    "name": "DNey Guard",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Stops sensitive data from being sent to ChatGPT or Claude via a Chrome extension.",
+    "audience": "Developers & Privacy-conscious users",
+    "dev": "gkasinath2020",
+    "year": 2026,
+    "website": "https://github.com/gkasinath2020/dney-guard-chrome",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "privacy",
+      "data masking",
+      "chrome",
+      "llm"
+    ],
+    "discoveredAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "slug": "scio",
+    "name": "Scio",
+    "category": "writing",
+    "sourceCategory": "LLMs & Chatbots",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "AI agent-built knowledge library for personalized learning and information retrieval.",
+    "audience": "Knowledge seekers and researchers",
+    "dev": "Scio",
+    "year": 2026,
+    "website": "https://scio.md/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "knowledge",
+      "ai agents",
+      "library",
+      "llm"
+    ],
+    "discoveredAt": "2026-12-04T10:49:12.486Z"
   }
 ]

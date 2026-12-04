@@ -1510,7 +1510,8 @@
       "provably",
       "trotta-mail-secure-email-inboxes-for-ai-agents",
       "taste",
-      "macotron"
+      "macotron",
+      "dney-guard"
     ],
     "courses": [
       "course-headless-tools",
@@ -1924,7 +1925,8 @@
       "course-provably",
       "course-trotta-mail-secure-email-inboxes-for-ai-agents",
       "course-taste",
-      "course-macotron"
+      "course-macotron",
+      "course-dney-guard"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2157,7 +2159,8 @@
       "pine",
       "timbre",
       "akshauhini",
-      "taste"
+      "taste",
+      "scio"
     ],
     "courses": [
       "course-headless-tools",
@@ -2368,7 +2371,8 @@
       "course-pine",
       "course-timbre",
       "course-akshauhini",
-      "course-taste"
+      "course-taste",
+      "course-scio"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2493,7 +2497,9 @@
       "llm-security-pipeline",
       "vibefield-a-zooming-user-interface-for-llms",
       "resident",
-      "redwitness"
+      "redwitness",
+      "dney-guard",
+      "scio"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2568,7 +2574,9 @@
       "course-llm-security-pipeline",
       "course-vibefield-a-zooming-user-interface-for-llms",
       "course-resident",
-      "course-redwitness"
+      "course-redwitness",
+      "course-dney-guard",
+      "course-scio"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3645,7 +3653,8 @@
       "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "superscore",
       "mem-ai-labs",
-      "resident"
+      "resident",
+      "scio"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3687,7 +3696,8 @@
       "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "course-superscore",
       "course-mem-ai-labs",
-      "course-resident"
+      "course-resident",
+      "course-scio"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4618,10 +4628,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "limitless-library"
+      "limitless-library",
+      "scio"
     ],
     "courses": [
-      "course-limitless-library"
+      "course-limitless-library",
+      "course-scio"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -10936,7 +10948,8 @@
       "redactpdfai-open-source-ai-based-pdf-redaction-tool",
       "smart-blur",
       "lightweight-self-hosted-web-analytics-app",
-      "resident"
+      "resident",
+      "dney-guard"
     ],
     "courses": [
       "course-pearpie",
@@ -10959,7 +10972,8 @@
       "course-redactpdfai-open-source-ai-based-pdf-redaction-tool",
       "course-smart-blur",
       "course-lightweight-self-hosted-web-analytics-app",
-      "course-resident"
+      "course-resident",
+      "course-dney-guard"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -13951,12 +13965,14 @@
     "toolsTeaching": [
       "nimvarya",
       "chrome-bridge",
-      "glasshour"
+      "glasshour",
+      "dney-guard"
     ],
     "courses": [
       "course-nimvarya",
       "course-chrome-bridge",
-      "course-glasshour"
+      "course-glasshour",
+      "course-dney-guard"
     ],
     "updatedAt": "2026-09-06T12:54:08.108Z"
   },
@@ -27753,5 +27769,31 @@
       "course-macotron"
     ],
     "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "skill-data masking",
+    "name": "data masking",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "dney-guard"
+    ],
+    "courses": [
+      "course-dney-guard"
+    ],
+    "updatedAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "id": "skill-knowledge",
+    "name": "knowledge",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "scio"
+    ],
+    "courses": [
+      "course-scio"
+    ],
+    "updatedAt": "2026-12-04T10:49:12.486Z"
   }
 ]

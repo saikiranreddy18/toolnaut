@@ -46882,5 +46882,107 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-03T21:11:07.698Z"
+  },
+  {
+    "id": "course-dney-guard",
+    "toolSlug": "dney-guard",
+    "title": "Master DNey Guard",
+    "objectives": [
+      "Verify DNey Guard blocks specific sensitive data transmissions to LLMs.",
+      "Configure exceptions for necessary internal tools within DNey Guard.",
+      "Monitor and interpret block logs within the extension interface."
+    ],
+    "modules": [
+      {
+        "title": "Testing Sensitive Data Blocking",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to a ChatGPT interface and paste a test string containing a mock PII (e.g., 'SSN: 123-45-6789').",
+          "Observe the DNey Guard notification confirming the block before submission.",
+          "Attempt to submit the data and confirm the submission fails or is blocked by the extension."
+        ]
+      },
+      {
+        "title": "Setting Whitelist Exceptions",
+        "estMinutes": 15,
+        "steps": [
+          "Open the DNey Guard extension options panel.",
+          "Add the URL of your internal, approved data endpoint to the exclusion list.",
+          "Save settings and re-test transmission to the internal endpoint to ensure it passes."
+        ]
+      },
+      {
+        "title": "Reviewing Block Logs",
+        "estMinutes": 10,
+        "steps": [
+          "Access the detailed logging section within the DNey Guard extension.",
+          "Filter logs specifically for 'Claude' or 'ChatGPT' transmissions.",
+          "Examine the log entry to confirm the blocked data type and the time of the event."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-privacy",
+      "skill-data masking",
+      "skill-chrome",
+      "skill-llm"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T10:49:12.486Z"
+  },
+  {
+    "id": "course-scio",
+    "toolSlug": "scio",
+    "title": "Master Scio",
+    "objectives": [
+      "Integrate Scio with a custom data source (e.g., Notion)",
+      "Refine AI agent prompts for domain-specific query accuracy",
+      "Implement knowledge citation verification within generated summaries"
+    ],
+    "modules": [
+      {
+        "title": "Connecting External Knowledge Bases",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to Scio's 'Data Sources' panel.",
+          "Select and authenticate a Notion API connection.",
+          "Map specific Notion databases to Scio knowledge partitions."
+        ]
+      },
+      {
+        "title": "Advanced Prompt Engineering for Scio Agents",
+        "estMinutes": 20,
+        "steps": [
+          "Create a new agent profile and define its persona/role (e.g., 'Senior Data Analyst').",
+          "Append a mandatory instruction block defining output format constraints (e.g., 'Respond only in Markdown tables').",
+          "Test the agent using a query requiring synthesis across two connected data sources."
+        ]
+      },
+      {
+        "title": "Verifying Information Grounding",
+        "estMinutes": 15,
+        "steps": [
+          "Set the 'Citation Mode' toggle to 'Strict Verification' in agent settings.",
+          "Run a query known to require information from a specific source.",
+          "Review the output to confirm inline citations link directly to the original source document/page."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-knowledge",
+      "skill-ai agents",
+      "skill-library",
+      "skill-llm"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-04T10:49:12.486Z"
   }
 ]
