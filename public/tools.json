@@ -18202,5 +18202,97 @@
       "detector"
     ],
     "discoveredAt": "2026-12-05T03:05:38.755Z"
+  },
+  {
+    "slug": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+    "name": "Mistral Vibe: The coding agent for chonky codebases",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "An AI coding agent designed to assist with large and complex codebases.",
+    "audience": "Developers working on large projects",
+    "dev": "Mistral AI",
+    "year": 2026,
+    "website": "https://mistral.ai/products/vibe/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "coding",
+      "agent",
+      "codebase",
+      "mistral"
+    ],
+    "discoveredAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "slug": "roundtable-agent",
+    "name": "Roundtable-agent",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "An agent powered by Claude Code that manages AI apps on an Android phone.",
+    "audience": "Android power users",
+    "dev": "bluelikeness",
+    "year": 2026,
+    "website": "https://github.com/bluelikeness/roundtable-agent",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "claude",
+      "android",
+      "agent",
+      "automation"
+    ],
+    "discoveredAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "slug": "uikitstech",
+    "name": "Uikits.tech",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "free",
+    "pricing": "Open-source",
+    "level": "intermediate",
+    "blurb": "84 open-source UI Skill Packs designed for AI coding agents.",
+    "audience": "AI Developers",
+    "dev": "Uikits.tech",
+    "year": 2026,
+    "website": "https://uikits.tech",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ui",
+      "coding",
+      "ai",
+      "skillpacks"
+    ],
+    "discoveredAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "slug": "pulse",
+    "name": "Pulse",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Open Source/Usage Tiered",
+    "level": "intermediate",
+    "blurb": "Pulse provides subscription usage context for AI harnesses.",
+    "audience": "AI Developers",
+    "dev": "ashwnn",
+    "year": 2026,
+    "website": "https://github.com/ashwnn/pulse",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "subscription",
+      "context",
+      "harness"
+    ],
+    "discoveredAt": "2026-12-05T18:03:40.249Z"
   }
 ]

@@ -47308,5 +47308,216 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-05T03:05:38.755Z"
+  },
+  {
+    "id": "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
+    "toolSlug": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+    "title": "Master Mistral Vibe: The coding agent for chonky codebases",
+    "objectives": [
+      "Integrate Mistral Vibe into an existing large codebase structure.",
+      "Guide Vibe to refactor a specific, complex module effectively.",
+      "Verify and test Vibe-generated code changes using existing CI/CD pipelines."
+    ],
+    "modules": [
+      {
+        "title": "Initial Project Setup and Context Loading",
+        "estMinutes": 15,
+        "steps": [
+          "Install the Mistral Vibe CLI or necessary IDE extension.",
+          "Run `vibe init --context ./path/to/large_repo` to map the codebase structure.",
+          "Confirm Vibe correctly indexes critical configuration files (e.g., `package.json`, `pom.xml`)."
+        ]
+      },
+      {
+        "title": "Targeted Refactoring Prompting",
+        "estMinutes": 25,
+        "steps": [
+          "Identify a complex, high-coupling function within a designated module.",
+          "Prompt Vibe: `vibe refactor --target <file> --goal 'Improve X complexity using pattern Y'`.",
+          "Review Vibe's proposed diff output in a dedicated review pane, ensuring no side-effects are introduced."
+        ]
+      },
+      {
+        "title": "Verification and Commit Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Execute the local test suite against Vibe's changes using `npm test` (or equivalent).",
+          "If tests pass, run `vibe stage --prereview` to check integration with existing linters/static analysis.",
+          "Commit the verified changes via standard Git workflow, referencing the Vibe session ID."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-coding",
+      "skill-agent",
+      "skill-codebase",
+      "skill-mistral"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "course-roundtable-agent",
+    "toolSlug": "roundtable-agent",
+    "title": "Master Roundtable-agent",
+    "objectives": [
+      "Integrate Roundtable-agent with a custom Android AI app.",
+      "Configure agent-level permissions for background task execution.",
+      "Troubleshoot common connection failures between the agent and the Android OS."
+    ],
+    "modules": [
+      {
+        "title": "Connecting Custom Apps",
+        "estMinutes": 15,
+        "steps": [
+          "Ensure your Android app exposes a recognized IPC endpoint.",
+          "Use the 'app_register' command within the agent prompt to map the endpoint."
+        ]
+      },
+      {
+        "title": "Setting Background Permissions",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the agent configuration file (`config.toml`) and set `background_mode = true`.",
+          "Verify the necessary Android accessibility permissions are granted via device settings."
+        ]
+      },
+      {
+        "title": "Diagnosing Connection Errors",
+        "estMinutes": 20,
+        "steps": [
+          "Run the agent with logging verbosity set to 'debug' (`--log-level debug`).",
+          "Check the Android system logs (Logcat) for permission denial or socket timeout errors reported by the agent."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-claude",
+      "skill-android",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Familiarity with Android development lifecycle.",
+      "Basic proficiency in Claude Code prompting for agent configuration.",
+      "Roundtable-agent installed and running on the target Android device."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "course-uikitstech",
+    "toolSlug": "uikitstech",
+    "title": "Master Uikits.tech",
+    "objectives": [
+      "Integrate a specific Uikits Skill Pack into an existing AI coding agent workflow.",
+      "Customize a Skill Pack component for a unique application requirement.",
+      "Evaluate the performance gain using a Uikits-enhanced code generation vs. baseline."
+    ],
+    "modules": [
+      {
+        "title": "Loading a Base Skill Pack",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the Uikits.tech repository and identify the target Skill Pack (e.g., 'React-Form').",
+          "Clone the Skill Pack repository into your agent's working directory.",
+          "Configure your agent's ingestion pipeline to recognize and load the Skill Pack manifest."
+        ]
+      },
+      {
+        "title": "Component Adaptation & Overriding",
+        "estMinutes": 25,
+        "steps": [
+          "Locate the primary component file within the Skill Pack (e.g., `Input.tsx`).",
+          "Override a specific prop or utility function to match your project's design system (e.g., change primary color hex code).",
+          "Run a local test build to validate the modified component integration."
+        ]
+      },
+      {
+        "title": "Agent Workflow Integration & Testing",
+        "estMinutes": 30,
+        "steps": [
+          "Update your agent's prompt/tool definitions to explicitly call the Uikits component generation endpoint.",
+          "Issue a targeted generation prompt (e.g., 'Generate a login form using the React-Form Skill Pack').",
+          "Compare the generated code output against a manual implementation to quantify efficiency improvement."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-ui",
+      "skill-coding",
+      "skill-ai",
+      "skill-skillpacks"
+    ],
+    "prerequisites": [
+      "Familiarity with AI coding agent architecture (e.g., LangChain, AutoGen).",
+      "Intermediate proficiency in the primary technology of the chosen Skill Pack (e.g., React, Vue).",
+      "Basic Git and command-line usage."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "course-pulse",
+    "toolSlug": "pulse",
+    "title": "Master Pulse",
+    "objectives": [
+      "Locate subscription usage dashboards in Pulse.",
+      "Filter usage data by specific AI harness IDs.",
+      "Generate and interpret usage reports for cost optimization."
+    ],
+    "modules": [
+      {
+        "title": "Filtering Harness Usage",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the 'Usage Overview' tab within Pulse.",
+          "Use the Harness ID search bar to select a specific AI harness.",
+          "Apply a date range filter covering the last 30 days."
+        ]
+      },
+      {
+        "title": "Interpreting Cost Metrics",
+        "estMinutes": 15,
+        "steps": [
+          "Identify the 'Token Consumption' vs. 'Compute Time' breakdown on the chart.",
+          "Check the associated 'Estimated Cost' column for the selected harness.",
+          "Compare the current month's cost against the previous month's baseline."
+        ]
+      },
+      {
+        "title": "Exporting for Review",
+        "estMinutes": 8,
+        "steps": [
+          "Click the 'Export to CSV' button above the detailed usage table.",
+          "Save the resulting file to your local analysis folder.",
+          "Use the CSV data to cross-reference with internal project billing records."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-subscription",
+      "skill-context",
+      "skill-harness"
+    ],
+    "prerequisites": [
+      "Basic navigation skills within the Pulse application.",
+      "Familiarity with AI harness identification (Harness ID format)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T18:03:40.249Z"
   }
 ]

@@ -267,7 +267,9 @@
       "heyatom-turning-coding-agent-into-a-voice-ai-assistant",
       "vibefield-a-zooming-user-interface-for-llms",
       "redwitness",
-      "jay"
+      "jay",
+      "mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "uikitstech"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -532,7 +534,9 @@
       "course-heyatom-turning-coding-agent-into-a-voice-ai-assistant",
       "course-vibefield-a-zooming-user-interface-for-llms",
       "course-redwitness",
-      "course-jay"
+      "course-jay",
+      "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "course-uikitstech"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1521,7 +1525,9 @@
       "doom-mcp",
       "padarai",
       "dolton",
-      "arsguard"
+      "arsguard",
+      "roundtable-agent",
+      "pulse"
     ],
     "courses": [
       "course-headless-tools",
@@ -1940,7 +1946,9 @@
       "course-doom-mcp",
       "course-padarai",
       "course-dolton",
-      "course-arsguard"
+      "course-arsguard",
+      "course-roundtable-agent",
+      "course-pulse"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2639,7 +2647,9 @@
       "voicehook",
       "multica-shared-task-board-for-people-and-coding-agents",
       "mergelock",
-      "dial-ai-coding-agent"
+      "dial-ai-coding-agent",
+      "mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "uikitstech"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2668,7 +2678,9 @@
       "course-voicehook",
       "course-multica-shared-task-board-for-people-and-coding-agents",
       "course-mergelock",
-      "course-dial-ai-coding-agent"
+      "course-dial-ai-coding-agent",
+      "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "course-uikitstech"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3322,7 +3334,8 @@
       "claude-code-unlimited",
       "claude-code-token-accounting-statement",
       "ai-coding-agent-tool",
-      "howdunnit"
+      "howdunnit",
+      "roundtable-agent"
     ],
     "courses": [
       "course-coolplugz",
@@ -3336,7 +3349,8 @@
       "course-claude-code-unlimited",
       "course-claude-code-token-accounting-statement",
       "course-ai-coding-agent-tool",
-      "course-howdunnit"
+      "course-howdunnit",
+      "course-roundtable-agent"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5396,7 +5410,9 @@
       "trotta-mail-secure-email-inboxes-for-ai-agents",
       "padarai",
       "dolton",
-      "jay"
+      "jay",
+      "uikitstech",
+      "pulse"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5496,7 +5512,9 @@
       "course-trotta-mail-secure-email-inboxes-for-ai-agents",
       "course-padarai",
       "course-dolton",
-      "course-jay"
+      "course-jay",
+      "course-uikitstech",
+      "course-pulse"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5609,7 +5627,9 @@
       "empathy",
       "pencils-down",
       "macotron",
-      "jay"
+      "jay",
+      "mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "roundtable-agent"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5656,7 +5676,9 @@
       "course-empathy",
       "course-pencils-down",
       "course-macotron",
-      "course-jay"
+      "course-jay",
+      "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "course-roundtable-agent"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6542,7 +6564,8 @@
       "kryzz-ai",
       "an-open-source-harness-for-android-devs-in-the-terminal",
       "aether",
-      "an-on-device-ai-agent-for-android"
+      "an-on-device-ai-agent-for-android",
+      "roundtable-agent"
     ],
     "courses": [
       "course-devx",
@@ -6554,7 +6577,8 @@
       "course-kryzz-ai",
       "course-an-open-source-harness-for-android-devs-in-the-terminal",
       "course-aether",
-      "course-an-on-device-ai-agent-for-android"
+      "course-an-on-device-ai-agent-for-android",
+      "course-roundtable-agent"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -9124,13 +9148,15 @@
       "obsessing-over-ai-agent-harnesses",
       "sokit",
       "nine",
-      "mash"
+      "mash",
+      "pulse"
     ],
     "courses": [
       "course-obsessing-over-ai-agent-harnesses",
       "course-sokit",
       "course-nine",
-      "course-mash"
+      "course-mash",
+      "course-pulse"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -9234,7 +9260,8 @@
       "ai-coding-agents-forget-the-codebase-between-sessions",
       "remarc",
       "ihmt",
-      "agentgraph"
+      "agentgraph",
+      "pulse"
     ],
     "courses": [
       "course-opencontext",
@@ -9243,7 +9270,8 @@
       "course-ai-coding-agents-forget-the-codebase-between-sessions",
       "course-remarc",
       "course-ihmt",
-      "course-agentgraph"
+      "course-agentgraph",
+      "course-pulse"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -9980,7 +10008,8 @@
       "transitionsdev-ui-transitions-for-ai-agents",
       "ui-for-answering-agent-questions-async",
       "fantastic-canvas",
-      "vibefield-a-zooming-user-interface-for-llms"
+      "vibefield-a-zooming-user-interface-for-llms",
+      "uikitstech"
     ],
     "courses": [
       "course-open-source-thinking-orb-animations-for-ai-agents",
@@ -9988,7 +10017,8 @@
       "course-transitionsdev-ui-transitions-for-ai-agents",
       "course-ui-for-answering-agent-questions-async",
       "course-fantastic-canvas",
-      "course-vibefield-a-zooming-user-interface-for-llms"
+      "course-vibefield-a-zooming-user-interface-for-llms",
+      "course-uikitstech"
     ],
     "updatedAt": "2026-09-01T00:47:42.422Z"
   },
@@ -19490,11 +19520,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "meta-launches-subscriptions-with-enhanced-ai-features",
-      "meta-launches-subscription-bundles"
+      "meta-launches-subscription-bundles",
+      "pulse"
     ],
     "courses": [
       "course-meta-launches-subscriptions-with-enhanced-ai-features",
-      "course-meta-launches-subscription-bundles"
+      "course-meta-launches-subscription-bundles",
+      "course-pulse"
     ],
     "updatedAt": "2026-09-15T23:42:46.820Z"
   },
@@ -27877,5 +27909,44 @@
       "course-arsguard"
     ],
     "updatedAt": "2026-12-05T03:05:38.755Z"
+  },
+  {
+    "id": "skill-codebase",
+    "name": "codebase",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mistral-vibe-the-coding-agent-for-chonky-codebases"
+    ],
+    "courses": [
+      "course-mistral-vibe-the-coding-agent-for-chonky-codebases"
+    ],
+    "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "skill-mistral",
+    "name": "mistral",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mistral-vibe-the-coding-agent-for-chonky-codebases"
+    ],
+    "courses": [
+      "course-mistral-vibe-the-coding-agent-for-chonky-codebases"
+    ],
+    "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "skill-skillpacks",
+    "name": "skillpacks",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "uikitstech"
+    ],
+    "courses": [
+      "course-uikitstech"
+    ],
+    "updatedAt": "2026-12-05T18:03:40.249Z"
   }
 ]
