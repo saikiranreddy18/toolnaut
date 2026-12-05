@@ -18156,5 +18156,51 @@
       "agent"
     ],
     "discoveredAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "slug": "ferrow",
+    "name": "Ferrow",
+    "category": "writing",
+    "sourceCategory": "LLMs & Chatbots",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "A local-first Markdown vault with reversible AI agents.",
+    "audience": "Knowledge workers",
+    "dev": "Ferrow",
+    "year": 2026,
+    "website": "https://ferrow.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "markdown",
+      "local-first",
+      "ai-agents",
+      "knowledge-base"
+    ],
+    "discoveredAt": "2026-12-05T03:05:38.755Z"
+  },
+  {
+    "slug": "arsguard",
+    "name": "ArsGuard",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Open-source prompt-injection detector for AI agents.",
+    "audience": "AI Developers",
+    "dev": "arsentev-ai",
+    "year": 2026,
+    "website": "https://github.com/arsentev-ai/arsguard",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "prompt-injection",
+      "security",
+      "ai-agents",
+      "detector"
+    ],
+    "discoveredAt": "2026-12-05T03:05:38.755Z"
   }
 ]

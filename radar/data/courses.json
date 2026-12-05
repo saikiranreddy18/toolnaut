@@ -47199,5 +47199,114 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "id": "course-ferrow",
+    "toolSlug": "ferrow",
+    "title": "Master Ferrow",
+    "objectives": [
+      "Set up a Ferrow vault with local-first sync.",
+      "Implement a reversible AI agent for note summarization.",
+      "Use the agent output to generate structured Markdown."
+    ],
+    "modules": [
+      {
+        "title": "Vault Initialization and Sync Check",
+        "estMinutes": 10,
+        "steps": [
+          "Run `ferrow init --path ./my_notes` in your desired directory.",
+          "Verify local availability by opening the vault via the Ferrow UI/CLI.",
+          "Confirm synchronization status (if using remote storage) via the status command."
+        ]
+      },
+      {
+        "title": "Creating and Testing a Reversible Agent",
+        "estMinutes": 15,
+        "steps": [
+          "Define an agent configuration file (`agent_summary.yml`) specifying the desired prompt and model.",
+          "Execute the agent on a sample Markdown file: `ferrow agent run agent_summary.yml --input file.md`.",
+          "Inspect the output artifact to confirm the operation is logged and reversible."
+        ]
+      },
+      {
+        "title": "Agent-Driven Structured Output",
+        "estMinutes": 12,
+        "steps": [
+          "Modify the agent prompt to enforce YAML or Markdown table output (e.g., 'Output must be a Markdown table with columns: Topic, Summary, Tags').",
+          "Run the agent on a long-form document to generate the structured output file.",
+          "Import the generated structured Markdown artifact back into the vault using the appropriate Ferrow command."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-markdown",
+      "skill-local-first",
+      "skill-ai-agents",
+      "skill-knowledge-base"
+    ],
+    "prerequisites": [
+      "Basic familiarity with Markdown syntax.",
+      "Node.js/Python environment setup (as required by Ferrow installation).",
+      "Understanding of local-first data principles."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T03:05:38.755Z"
+  },
+  {
+    "id": "course-arsguard",
+    "toolSlug": "arsguard",
+    "title": "Master ArsGuard",
+    "objectives": [
+      "Integrate ArsGuard into an existing Python agent workflow.",
+      "Configure detection thresholds for false positive reduction.",
+      "Analyze and interpret ArsGuard's injection report output."
+    ],
+    "modules": [
+      {
+        "title": "Basic Setup and Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Install ArsGuard via pip in your virtual environment.",
+          "Wrap your LLM call with the `ArsGuard.check()` function.",
+          "Run a pre-defined prompt injection test case."
+        ]
+      },
+      {
+        "title": "Threshold Tuning for Accuracy",
+        "estMinutes": 20,
+        "steps": [
+          "Locate the configuration file (e.g., `config.yaml`) for threshold settings.",
+          "Adjust the sensitivity score (e.g., from 0.8 to 0.6) based on observed false positives.",
+          "Rerun tests, logging the resulting detection rate improvement."
+        ]
+      },
+      {
+        "title": "Interpreting Detection Reports",
+        "estMinutes": 15,
+        "steps": [
+          "Examine the JSON output from a blocked request.",
+          "Identify the specific injection vector (e.g., role manipulation, data exfiltration attempt) flagged by ArsGuard.",
+          "Modify the upstream prompt or input sanitization logic based on the report's vector description."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-prompt-injection",
+      "skill-security",
+      "skill-ai-agents",
+      "skill-detector"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Python and command-line usage.",
+      "Familiarity with LLM integration patterns (e.g., using OpenAI or Llama APIs)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-05T03:05:38.755Z"
   }
 ]

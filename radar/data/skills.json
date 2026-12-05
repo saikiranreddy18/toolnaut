@@ -1520,7 +1520,8 @@
       "dney-guard",
       "doom-mcp",
       "padarai",
-      "dolton"
+      "dolton",
+      "arsguard"
     ],
     "courses": [
       "course-headless-tools",
@@ -1938,7 +1939,8 @@
       "course-dney-guard",
       "course-doom-mcp",
       "course-padarai",
-      "course-dolton"
+      "course-dolton",
+      "course-arsguard"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3130,7 +3132,8 @@
       "agent-guard",
       "cyber-monster",
       "llm-security-pipeline",
-      "redwitness"
+      "redwitness",
+      "arsguard"
     ],
     "courses": [
       "course-gibson-adk-and-zero-trust-runtime",
@@ -3182,7 +3185,8 @@
       "course-agent-guard",
       "course-cyber-monster",
       "course-llm-security-pipeline",
-      "course-redwitness"
+      "course-redwitness",
+      "course-arsguard"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3668,7 +3672,8 @@
       "superscore",
       "mem-ai-labs",
       "resident",
-      "scio"
+      "scio",
+      "ferrow"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3711,7 +3716,8 @@
       "course-superscore",
       "course-mem-ai-labs",
       "course-resident",
-      "course-scio"
+      "course-scio",
+      "course-ferrow"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3738,10 +3744,12 @@
     "domain": "writing",
     "level": "beginner",
     "toolsTeaching": [
-      "try-to-beat-this-ai-writing-detector"
+      "try-to-beat-this-ai-writing-detector",
+      "arsguard"
     ],
     "courses": [
-      "course-try-to-beat-this-ai-writing-detector"
+      "course-try-to-beat-this-ai-writing-detector",
+      "course-arsguard"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6107,7 +6115,9 @@
       "ariodb",
       "my-radio-station-calls-its-listeners",
       "laya-guard",
-      "awesome-iran-mcp"
+      "awesome-iran-mcp",
+      "ferrow",
+      "arsguard"
     ],
     "courses": [
       "course-placeroot",
@@ -6152,7 +6162,9 @@
       "course-ariodb",
       "course-my-radio-station-calls-its-listeners",
       "course-laya-guard",
-      "course-awesome-iran-mcp"
+      "course-awesome-iran-mcp",
+      "course-ferrow",
+      "course-arsguard"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -6703,7 +6715,8 @@
       "texposit",
       "web2md",
       "solipsist",
-      "snippai"
+      "snippai",
+      "ferrow"
     ],
     "courses": [
       "course-serve-markdown-to-ai-agents-with-accept-headers",
@@ -6714,7 +6727,8 @@
       "course-texposit",
       "course-web2md",
       "course-solipsist",
-      "course-snippai"
+      "course-snippai",
+      "course-ferrow"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -8892,7 +8906,8 @@
       "railcall",
       "gal",
       "bitterbot",
-      "agentgraph"
+      "agentgraph",
+      "ferrow"
     ],
     "courses": [
       "course-datazen",
@@ -8911,7 +8926,8 @@
       "course-railcall",
       "course-gal",
       "course-bitterbot",
-      "course-agentgraph"
+      "course-agentgraph",
+      "course-ferrow"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -25573,10 +25589,12 @@
     "domain": "writing",
     "level": "intermediate",
     "toolsTeaching": [
-      "relic"
+      "relic",
+      "ferrow"
     ],
     "courses": [
-      "course-relic"
+      "course-relic",
+      "course-ferrow"
     ],
     "updatedAt": "2026-11-20T02:36:23.907Z"
   },
@@ -27846,5 +27864,18 @@
       "course-doom-mcp"
     ],
     "updatedAt": "2026-12-04T18:02:27.645Z"
+  },
+  {
+    "id": "skill-prompt-injection",
+    "name": "prompt injection",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "arsguard"
+    ],
+    "courses": [
+      "course-arsguard"
+    ],
+    "updatedAt": "2026-12-05T03:05:38.755Z"
   }
 ]
