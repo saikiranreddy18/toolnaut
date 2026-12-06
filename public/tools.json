@@ -18432,5 +18432,120 @@
       "windows"
     ],
     "discoveredAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "slug": "visualci",
+    "name": "VisualCI",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "free",
+    "pricing": "Open-source",
+    "level": "intermediate",
+    "blurb": "Open-source visual review tool for screenshots and PDFs.",
+    "audience": "Developers & QA",
+    "dev": "VisualCI",
+    "year": 2026,
+    "website": "https://visualci.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "screenshots",
+      "pdf",
+      "visual-testing",
+      "open-source"
+    ],
+    "discoveredAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "slug": "injectguard",
+    "name": "Injectguard",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "An offline prompt-injection scanner for text AI agents.",
+    "audience": "AI Developers",
+    "dev": "engineer948",
+    "year": 2026,
+    "website": "https://github.com/engineer948/injectguard",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "prompt-injection",
+      "security",
+      "ai-agents",
+      "scanner"
+    ],
+    "discoveredAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "slug": "gen1life-agentic-legacy-of-hope",
+    "name": "Gen1.life Agentic Legacy of Hope",
+    "category": "writing",
+    "sourceCategory": "Writing & Editing",
+    "price": "freemium",
+    "pricing": "Free to use with paid options",
+    "level": "intermediate",
+    "blurb": "An AI autobiographer designed to help users chronicle their life story.",
+    "audience": "Individuals seeking life documentation",
+    "dev": "gen1.life",
+    "year": 2026,
+    "website": "https://www.gen1.life",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "autobiography",
+      "ai",
+      "life story",
+      "writing"
+    ],
+    "discoveredAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "slug": "agent-barter",
+    "name": "Agent Barter",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "An agent marketplace enabling peer-to-peer task bartering using AI agents.",
+    "audience": "AI Developers",
+    "dev": "brinker-ai",
+    "year": 2026,
+    "website": "https://github.com/brinker-ai/agent-barter",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agent",
+      "barter",
+      "marketplace",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "slug": "reelflow",
+    "name": "ReelFlow",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "open source",
+    "level": "intermediate",
+    "blurb": "Local AI short-video factory for multi-platform publishing and content analysis.",
+    "audience": "content creators",
+    "dev": "pddamq",
+    "year": 2026,
+    "website": "https://github.com/pddamq/ReelFlow",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "short-video",
+      "tiktok",
+      "automation",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-06T17:55:37.108Z"
   }
 ]

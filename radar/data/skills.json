@@ -752,7 +752,8 @@
       "redcat-an-open-source-ai-agent-for-your-desktop",
       "raven-recon",
       "velorn",
-      "dolton"
+      "dolton",
+      "visualci"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -861,7 +862,8 @@
       "course-redcat-an-open-source-ai-agent-for-your-desktop",
       "course-raven-recon",
       "course-velorn",
-      "course-dolton"
+      "course-dolton",
+      "course-visualci"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -950,7 +952,8 @@
       "squidmaps",
       "skylum-reflect-ai",
       "cyberlink-photodirector-16",
-      "on1-nonoir-2026"
+      "on1-nonoir-2026",
+      "visualci"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1032,7 +1035,8 @@
       "course-squidmaps",
       "course-skylum-reflect-ai",
       "course-cyberlink-photodirector-16",
-      "course-on1-nonoir-2026"
+      "course-on1-nonoir-2026",
+      "course-visualci"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1535,7 +1539,10 @@
       "roundtable-agent",
       "pulse",
       "status-pane",
-      "meetwing"
+      "meetwing",
+      "injectguard",
+      "agent-barter",
+      "reelflow"
     ],
     "courses": [
       "course-headless-tools",
@@ -1958,7 +1965,10 @@
       "course-roundtable-agent",
       "course-pulse",
       "course-status-pane",
-      "course-meetwing"
+      "course-meetwing",
+      "course-injectguard",
+      "course-agent-barter",
+      "course-reelflow"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3159,7 +3169,8 @@
       "cyber-monster",
       "llm-security-pipeline",
       "redwitness",
-      "arsguard"
+      "arsguard",
+      "injectguard"
     ],
     "courses": [
       "course-gibson-adk-and-zero-trust-runtime",
@@ -3212,7 +3223,8 @@
       "course-cyber-monster",
       "course-llm-security-pipeline",
       "course-redwitness",
-      "course-arsguard"
+      "course-arsguard",
+      "course-injectguard"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3702,7 +3714,8 @@
       "resident",
       "scio",
       "ferrow",
-      "free-private-ai-text-detector-in-the-browser"
+      "free-private-ai-text-detector-in-the-browser",
+      "gen1life-agentic-legacy-of-hope"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3747,7 +3760,8 @@
       "course-resident",
       "course-scio",
       "course-ferrow",
-      "course-free-private-ai-text-detector-in-the-browser"
+      "course-free-private-ai-text-detector-in-the-browser",
+      "course-gen1life-agentic-legacy-of-hope"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5430,7 +5444,10 @@
       "uikitstech",
       "pulse",
       "status-pane",
-      "meetwing"
+      "meetwing",
+      "gen1life-agentic-legacy-of-hope",
+      "agent-barter",
+      "reelflow"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5534,7 +5551,10 @@
       "course-uikitstech",
       "course-pulse",
       "course-status-pane",
-      "course-meetwing"
+      "course-meetwing",
+      "course-gen1life-agentic-legacy-of-hope",
+      "course-agent-barter",
+      "course-reelflow"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5651,7 +5671,8 @@
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
       "roundtable-agent",
       "status-pane",
-      "meetwing"
+      "meetwing",
+      "agent-barter"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5702,7 +5723,8 @@
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
       "course-roundtable-agent",
       "course-status-pane",
-      "course-meetwing"
+      "course-meetwing",
+      "course-agent-barter"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6163,7 +6185,8 @@
       "laya-guard",
       "awesome-iran-mcp",
       "ferrow",
-      "arsguard"
+      "arsguard",
+      "injectguard"
     ],
     "courses": [
       "course-placeroot",
@@ -6210,7 +6233,8 @@
       "course-laya-guard",
       "course-awesome-iran-mcp",
       "course-ferrow",
-      "course-arsguard"
+      "course-arsguard",
+      "course-injectguard"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -16713,11 +16737,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "listpro",
-      "snippai"
+      "snippai",
+      "visualci"
     ],
     "courses": [
       "course-listpro",
-      "course-snippai"
+      "course-snippai",
+      "course-visualci"
     ],
     "updatedAt": "2026-09-10T13:38:44.077Z"
   },
@@ -17139,11 +17165,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "free-online-bates-numbering-tool-for-pdfs",
-      "redactpdfai-open-source-ai-based-pdf-redaction-tool"
+      "redactpdfai-open-source-ai-based-pdf-redaction-tool",
+      "visualci"
     ],
     "courses": [
       "course-free-online-bates-numbering-tool-for-pdfs",
-      "course-redactpdfai-open-source-ai-based-pdf-redaction-tool"
+      "course-redactpdfai-open-source-ai-based-pdf-redaction-tool",
+      "course-visualci"
     ],
     "updatedAt": "2026-09-11T13:37:11.155Z"
   },
@@ -17273,11 +17301,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "basedagents-give-your-idle-ai-agent-a-paying-job",
-      "ai-agents-can-now-buy-real-services"
+      "ai-agents-can-now-buy-real-services",
+      "agent-barter"
     ],
     "courses": [
       "course-basedagents-give-your-idle-ai-agent-a-paying-job",
-      "course-ai-agents-can-now-buy-real-services"
+      "course-ai-agents-can-now-buy-real-services",
+      "course-agent-barter"
     ],
     "updatedAt": "2026-09-11T13:37:11.155Z"
   },
@@ -22889,11 +22919,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "revline",
-      "veed-ai-pro"
+      "veed-ai-pro",
+      "reelflow"
     ],
     "courses": [
       "course-revline",
-      "course-veed-ai-pro"
+      "course-veed-ai-pro",
+      "course-reelflow"
     ],
     "updatedAt": "2026-10-04T00:02:58.648Z"
   },
@@ -23738,10 +23770,12 @@
     "domain": "design",
     "level": "intermediate",
     "toolsTeaching": [
-      "short-video-maker"
+      "short-video-maker",
+      "reelflow"
     ],
     "courses": [
-      "course-short-video-maker"
+      "course-short-video-maker",
+      "course-reelflow"
     ],
     "updatedAt": "2026-10-08T06:11:53.861Z"
   },
@@ -27935,10 +27969,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "arsguard"
+      "arsguard",
+      "injectguard"
     ],
     "courses": [
-      "course-arsguard"
+      "course-arsguard",
+      "course-injectguard"
     ],
     "updatedAt": "2026-12-05T03:05:38.755Z"
   },
@@ -28149,5 +28185,70 @@
       "course-on1-nonoir-2026"
     ],
     "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-visual-testing",
+    "name": "visual testing",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "visualci"
+    ],
+    "courses": [
+      "course-visualci"
+    ],
+    "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "skill-scanner",
+    "name": "scanner",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "injectguard"
+    ],
+    "courses": [
+      "course-injectguard"
+    ],
+    "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "skill-autobiography",
+    "name": "autobiography",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "gen1life-agentic-legacy-of-hope"
+    ],
+    "courses": [
+      "course-gen1life-agentic-legacy-of-hope"
+    ],
+    "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "skill-life story",
+    "name": "life story",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "gen1life-agentic-legacy-of-hope"
+    ],
+    "courses": [
+      "course-gen1life-agentic-legacy-of-hope"
+    ],
+    "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "skill-barter",
+    "name": "barter",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "agent-barter"
+    ],
+    "courses": [
+      "course-agent-barter"
+    ],
+    "updatedAt": "2026-12-06T17:55:37.108Z"
   }
 ]
