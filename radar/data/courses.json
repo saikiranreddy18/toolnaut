@@ -47519,5 +47519,310 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "course-free-private-ai-text-detector-in-the-browser",
+    "toolSlug": "free-private-ai-text-detector-in-the-browser",
+    "title": "Master Free Private AI Text Detector in the Browser",
+    "objectives": [
+      "Locate a suitable free, private AI text detector in your browser.",
+      "Paste sample text into the tool for analysis.",
+      "Interpret the resulting AI detection score or probability."
+    ],
+    "modules": [
+      {
+        "title": "Finding a Private Detector",
+        "estMinutes": 5,
+        "steps": [
+          "Open a new browser tab (e.g., Chrome or Firefox).",
+          "Search for 'free private AI text detector in browser' and select a highly-rated, privacy-focused result.",
+          "Navigate to the chosen tool's landing page."
+        ]
+      },
+      {
+        "title": "Running a Test Scan",
+        "estMinutes": 3,
+        "steps": [
+          "Copy a short paragraph (5-7 sentences) of human-written text.",
+          "Paste the copied text into the detector's input box.",
+          "Click the 'Detect' or 'Analyze' button."
+        ]
+      },
+      {
+        "title": "Understanding the Output",
+        "estMinutes": 4,
+        "steps": [
+          "Observe the displayed AI detection percentage or confidence score.",
+          "Note any accompanying explanations the tool provides (e.g., 'Likely Human' vs. 'Likely AI').",
+          "Repeat the process with a known AI-generated sample to calibrate your understanding."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-ai detector",
+      "skill-text analysis",
+      "skill-plagiarism",
+      "skill-writing assistance"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "course-status-pane",
+    "toolSlug": "status-pane",
+    "title": "Master Status Pane",
+    "objectives": [
+      "Interpret real-time planning status from the Status Pane.",
+      "Execute a tactical plan override via the terminal pane.",
+      "Monitor and adjust agent focus based on pane feedback."
+    ],
+    "modules": [
+      {
+        "title": "Reading Agent Status Indicators",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the 'Current Goal' and 'Confidence Score' within the Status Pane.",
+          "Identify the active 'Sub-Task' and its progress percentage.",
+          "Note any high-priority 'Alerts' displayed in the pane footer."
+        ]
+      },
+      {
+        "title": "Implementing a Plan Override",
+        "estMinutes": 15,
+        "steps": [
+          "Identify the correct override command syntax (e.g., `override [TASK_ID] --new_target [TARGET]`).",
+          "Execute the command in the terminal pane, verifying input syntax.",
+          "Confirm the Status Pane updates to reflect the immediate plan change."
+        ]
+      },
+      {
+        "title": "Fine-Tuning Focus Mid-Run",
+        "estMinutes": 10,
+        "steps": [
+          "Observe if the agent drifts from the desired path in the Status Pane.",
+          "Use a soft guidance command (e.g., `guide --focus [RESOURCE]`) to nudge the agent.",
+          "Verify the agent's subsequent actions align with the adjusted focus."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-terminal",
+      "skill-ai"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "course-meetwing",
+    "toolSlug": "meetwing",
+    "title": "Master Meetwing",
+    "objectives": [
+      "Automate cross-timezone scheduling using Meetwing's integration features.",
+      "Refine AI suggestions by providing contextual preference data.",
+      "Monitor and manage recurring meetup sequences through the dashboard."
+    ],
+    "modules": [
+      {
+        "title": "Setting Complex Scheduling Parameters",
+        "estMinutes": 10,
+        "steps": [
+          "Connect Meetwing to your primary calendar (e.g., Google Calendar) via OAuth.",
+          "Define acceptable time windows across three or more distinct time zones within the 'Scheduling Preferences' panel.",
+          "Test a cross-timezone booking request using the 'Simulate Match' function."
+        ]
+      },
+      {
+        "title": "Contextual Refinement & Bias Correction",
+        "estMinutes": 12,
+        "steps": [
+          "In a new prompt, specify constraints beyond time (e.g., 'Must be coffee-friendly' or 'Requires presentation access').",
+          "Review the AI's first suggestion and use the 'Feedback Loop' button to state *why* it failed the context.",
+          "Re-prompt the AI with the refined context until the generated options meet all stated needs."
+        ]
+      },
+      {
+        "title": "Managing Ongoing Meetup Sequences",
+        "estMinutes": 8,
+        "steps": [
+          "Locate a successfully scheduled series on the Meetwing 'Activity Log'.",
+          "Use the 'Extend Series' option, specifying the new interval (e.g., every 3 weeks).",
+          "Verify the auto-invitation setup is correctly linked to the target participant list."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-meetups",
+      "skill-agent",
+      "skill-scheduling"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "course-skylum-reflect-ai",
+    "toolSlug": "skylum-reflect-ai",
+    "title": "Master skylum-reflect-ai",
+    "objectives": [
+      "Accurately identify and select complex reflections in a photograph.",
+      "Apply AI reflection removal while preserving underlying texture and detail.",
+      "Refine blended areas to achieve a natural, non-artificial result for professional output."
+    ],
+    "modules": [
+      {
+        "title": "Targeted Reflection Selection",
+        "estMinutes": 10,
+        "steps": [
+          "Open the image in Skylum Reflect AI and navigate to the Reflection Removal tool.",
+          "Use the brush tool with low opacity to carefully mask the brightest reflection areas.",
+          "Review the mask preview to ensure edges align with object boundaries, not just bright spots."
+        ]
+      },
+      {
+        "title": "AI Processing & Initial Cleanup",
+        "estMinutes": 15,
+        "steps": [
+          "Execute the AI removal process, adjusting the 'Intensity' slider from 50% to 85% initially.",
+          "Zoom to 100% and examine areas previously covered by reflection for complete removal.",
+          "Apply the tool once, saving the initial processed version to review before refinement."
+        ]
+      },
+      {
+        "title": "Detail Preservation & Final Polish",
+        "estMinutes": 10,
+        "steps": [
+          "Use the 'Detail Preservation' setting (if available) to mitigate smudging in complex textures (e.g., skin, metal).",
+          "Apply targeted localized adjustments (e.g., small clone/heal brush passes) over any residual artifacts.",
+          "Export the final image at the required professional resolution (e.g., 300 DPI JPEG/TIFF) for client use."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-reflection removal",
+      "skill-photo editing",
+      "skill-glare cleanup",
+      "skill-windows"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "course-cyberlink-photodirector-16",
+    "toolSlug": "cyberlink-photodirector-16",
+    "title": "Master cyberlink-photodirector-16",
+    "objectives": [
+      "Perform non-destructive edits on RAW files using PhotoDirector 16.",
+      "Utilize the AI Sky Replacement feature for dramatic landscape edits.",
+      "Batch export processed images to maintain workflow efficiency."
+    ],
+    "modules": [
+      {
+        "title": "Non-Destructive Workflow Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Open a RAW file directly in PhotoDirector 16.",
+          "Verify that edits appear in the 'History' or 'Adjustments' panel, not directly on the original file.",
+          "Apply basic exposure and white balance adjustments."
+        ]
+      },
+      {
+        "title": "AI Sky Replacement Mastery",
+        "estMinutes": 20,
+        "steps": [
+          "Select the Sky Replacement tool on a landscape image.",
+          "Import a desired sky image and use the automatic masking feature.",
+          "Fine-tune the blending and color grading between the original foreground and the new sky."
+        ]
+      },
+      {
+        "title": "Efficient Batch Export",
+        "estMinutes": 10,
+        "steps": [
+          "Select multiple edited photos in the project view.",
+          "Navigate to the Batch Export function and select the desired output format (e.g., high-quality JPEG).",
+          "Define an output folder path and initiate the batch export."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-photo editing",
+      "skill-non-destructive",
+      "skill-ai sky",
+      "skill-collage"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "course-on1-nonoir-2026",
+    "toolSlug": "on1-nonoir-2026",
+    "title": "Master on1-nonoir-2026",
+    "objectives": [
+      "Apply RAW noise reduction effectively for high-ISO images.",
+      "Utilize the batch processing tool for consistent workflow.",
+      "Fine-tune noise reduction settings to preserve image detail."
+    ],
+    "modules": [
+      {
+        "title": "RAW Denoising Workflow",
+        "estMinutes": 15,
+        "steps": [
+          "Import a high-ISO .CR2 or .NEF file into on1-nonoir-2026.",
+          "Select 'RAW Denoise' and adjust the Luminance Noise slider to 40-60.",
+          "Export the denoised file as a high-quality TIFF for further editing."
+        ]
+      },
+      {
+        "title": "Batch Noise Reduction Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Drag a folder containing 10+ RAW files into the batch processing window.",
+          "Apply the saved 'High-ISO Standard' preset to all selected files.",
+          "Set the output folder and initiate the batch export."
+        ]
+      },
+      {
+        "title": "Detail Preservation Tuning",
+        "estMinutes": 10,
+        "steps": [
+          "Increase the 'Detail Preservation' slider by 15% after initial denoising.",
+          "Check the local contrast preview and reduce the 'Smoothness' slider slightly if textures look plastic.",
+          "Save this refined setting as a new project preset named 'DetailPreserved'."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-noise reduction",
+      "skill-raw editing",
+      "skill-low-light",
+      "skill-windows"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-06T02:46:01.803Z"
   }
 ]

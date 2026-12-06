@@ -947,7 +947,10 @@
       "veed-ai-pro",
       "corel-paintshop-pro-2026",
       "depthfield-photo",
-      "squidmaps"
+      "squidmaps",
+      "skylum-reflect-ai",
+      "cyberlink-photodirector-16",
+      "on1-nonoir-2026"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1026,7 +1029,10 @@
       "course-veed-ai-pro",
       "course-corel-paintshop-pro-2026",
       "course-depthfield-photo",
-      "course-squidmaps"
+      "course-squidmaps",
+      "course-skylum-reflect-ai",
+      "course-cyberlink-photodirector-16",
+      "course-on1-nonoir-2026"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1527,7 +1533,9 @@
       "dolton",
       "arsguard",
       "roundtable-agent",
-      "pulse"
+      "pulse",
+      "status-pane",
+      "meetwing"
     ],
     "courses": [
       "course-headless-tools",
@@ -1948,7 +1956,9 @@
       "course-dolton",
       "course-arsguard",
       "course-roundtable-agent",
-      "course-pulse"
+      "course-pulse",
+      "course-status-pane",
+      "course-meetwing"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2818,7 +2828,9 @@
       "game-settings-optimizer",
       "file-organizer-ai",
       "driver-tool-ai",
-      "slides-maker-x"
+      "slides-maker-x",
+      "skylum-reflect-ai",
+      "on1-nonoir-2026"
     ],
     "courses": [
       "course-edify",
@@ -2830,7 +2842,9 @@
       "course-game-settings-optimizer",
       "course-file-organizer-ai",
       "course-driver-tool-ai",
-      "course-slides-maker-x"
+      "course-slides-maker-x",
+      "course-skylum-reflect-ai",
+      "course-on1-nonoir-2026"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3687,7 +3701,8 @@
       "mem-ai-labs",
       "resident",
       "scio",
-      "ferrow"
+      "ferrow",
+      "free-private-ai-text-detector-in-the-browser"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3731,7 +3746,8 @@
       "course-mem-ai-labs",
       "course-resident",
       "course-scio",
-      "course-ferrow"
+      "course-ferrow",
+      "course-free-private-ai-text-detector-in-the-browser"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5412,7 +5428,9 @@
       "dolton",
       "jay",
       "uikitstech",
-      "pulse"
+      "pulse",
+      "status-pane",
+      "meetwing"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5514,7 +5532,9 @@
       "course-dolton",
       "course-jay",
       "course-uikitstech",
-      "course-pulse"
+      "course-pulse",
+      "course-status-pane",
+      "course-meetwing"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5629,7 +5649,9 @@
       "macotron",
       "jay",
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "roundtable-agent"
+      "roundtable-agent",
+      "status-pane",
+      "meetwing"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5678,7 +5700,9 @@
       "course-macotron",
       "course-jay",
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "course-roundtable-agent"
+      "course-roundtable-agent",
+      "course-status-pane",
+      "course-meetwing"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -8095,7 +8119,9 @@
       "freepik-ai-pro-2026",
       "pixelmator-pro-windows",
       "corel-paintshop-pro-2026",
-      "depthfield-photo"
+      "depthfield-photo",
+      "skylum-reflect-ai",
+      "cyberlink-photodirector-16"
     ],
     "courses": [
       "course-clipdrop-desktop-clipdrop-ai-tools-2026",
@@ -8105,7 +8131,9 @@
       "course-freepik-ai-pro-2026",
       "course-pixelmator-pro-windows",
       "course-corel-paintshop-pro-2026",
-      "course-depthfield-photo"
+      "course-depthfield-photo",
+      "course-skylum-reflect-ai",
+      "course-cyberlink-photodirector-16"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -10460,13 +10488,15 @@
       "calprep",
       "bee",
       "402cron-pay-per-delivery-cron-scheduling-for-ai-agents",
-      "my-ai-agent-gets-his-own-calendar"
+      "my-ai-agent-gets-his-own-calendar",
+      "meetwing"
     ],
     "courses": [
       "course-calprep",
       "course-bee",
       "course-402cron-pay-per-delivery-cron-scheduling-for-ai-agents",
-      "course-my-ai-agent-gets-his-own-calendar"
+      "course-my-ai-agent-gets-his-own-calendar",
+      "course-meetwing"
     ],
     "updatedAt": "2026-09-01T14:10:39.887Z"
   },
@@ -10613,7 +10643,8 @@
       "nexus",
       "an-open-source-harness-for-android-devs-in-the-terminal",
       "trix",
-      "strukto-first-virtual-terminal-for-ai-agents"
+      "strukto-first-virtual-terminal-for-ai-agents",
+      "status-pane"
     ],
     "courses": [
       "course-tenux",
@@ -10628,7 +10659,8 @@
       "course-nexus",
       "course-an-open-source-harness-for-android-devs-in-the-terminal",
       "course-trix",
-      "course-strukto-first-virtual-terminal-for-ai-agents"
+      "course-strukto-first-virtual-terminal-for-ai-agents",
+      "course-status-pane"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -27948,5 +27980,174 @@
       "course-uikitstech"
     ],
     "updatedAt": "2026-12-05T18:03:40.249Z"
+  },
+  {
+    "id": "skill-ai detector",
+    "name": "ai detector",
+    "domain": "writing",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free-private-ai-text-detector-in-the-browser"
+    ],
+    "courses": [
+      "course-free-private-ai-text-detector-in-the-browser"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-text analysis",
+    "name": "text analysis",
+    "domain": "writing",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free-private-ai-text-detector-in-the-browser"
+    ],
+    "courses": [
+      "course-free-private-ai-text-detector-in-the-browser"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-plagiarism",
+    "name": "plagiarism",
+    "domain": "writing",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free-private-ai-text-detector-in-the-browser"
+    ],
+    "courses": [
+      "course-free-private-ai-text-detector-in-the-browser"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-writing assistance",
+    "name": "writing assistance",
+    "domain": "writing",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free-private-ai-text-detector-in-the-browser"
+    ],
+    "courses": [
+      "course-free-private-ai-text-detector-in-the-browser"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-meetups",
+    "name": "meetups",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "meetwing"
+    ],
+    "courses": [
+      "course-meetwing"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-reflection removal",
+    "name": "reflection removal",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "skylum-reflect-ai"
+    ],
+    "courses": [
+      "course-skylum-reflect-ai"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-glare cleanup",
+    "name": "glare cleanup",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "skylum-reflect-ai"
+    ],
+    "courses": [
+      "course-skylum-reflect-ai"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-non-destructive",
+    "name": "non destructive",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "cyberlink-photodirector-16"
+    ],
+    "courses": [
+      "course-cyberlink-photodirector-16"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-ai sky",
+    "name": "ai sky",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "cyberlink-photodirector-16"
+    ],
+    "courses": [
+      "course-cyberlink-photodirector-16"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-collage",
+    "name": "collage",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "cyberlink-photodirector-16"
+    ],
+    "courses": [
+      "course-cyberlink-photodirector-16"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-noise reduction",
+    "name": "noise reduction",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "on1-nonoir-2026"
+    ],
+    "courses": [
+      "course-on1-nonoir-2026"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-raw editing",
+    "name": "raw editing",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "on1-nonoir-2026"
+    ],
+    "courses": [
+      "course-on1-nonoir-2026"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
+  },
+  {
+    "id": "skill-low-light",
+    "name": "low light",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "on1-nonoir-2026"
+    ],
+    "courses": [
+      "course-on1-nonoir-2026"
+    ],
+    "updatedAt": "2026-12-06T02:46:01.803Z"
   }
 ]

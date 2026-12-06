@@ -38073,5 +38073,63 @@
     "enrichedBy": "fallback:rules",
     "lifecycle": "in_review",
     "version": 1
+  },
+  {
+    "slug": "production-companies-literary-agents-foreign-languages-ai-dr",
+    "name": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation",
+      "agent"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50779873",
+    "discoveredAt": "2026-12-06T02:46:01.803Z",
+    "updatedAt": "2026-12-06T02:46:01.803Z",
+    "contentHash": "5849dcded178ecdd",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
+  },
+  {
+    "slug": "observer-effect-in-ai-agents",
+    "name": "Observer Effect in AI Agents",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Observer Effect in AI Agents",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://twitter.com/srikar1651/status/2129314190296809860",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation",
+      "agent"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50779619",
+    "discoveredAt": "2026-12-06T02:46:01.803Z",
+    "updatedAt": "2026-12-06T02:46:01.803Z",
+    "contentHash": "d5fb6d2fc0098161",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
   }
 ]
