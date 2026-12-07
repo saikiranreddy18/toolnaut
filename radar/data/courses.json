@@ -48067,5 +48067,157 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "course-studybolt",
+    "toolSlug": "studybolt",
+    "title": "Master StudyBolt",
+    "objectives": [
+      "Integrate AI summarization for lecture notes within StudyBolt.",
+      "Configure flashcard generation directly from uploaded PDF content.",
+      "Utilize the integrated spaced repetition scheduler for targeted review."
+    ],
+    "modules": [
+      {
+        "title": "AI Summarization Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Upload a 10-page lecture PDF to the 'Sources' tab.",
+          "Select the document and click 'AI Summarize' using the 'Key Concepts' prompt template."
+        ]
+      },
+      {
+        "title": "PDF to Flashcard Automation",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the 'Flashcards' section and select the source document.",
+          "Choose 'Generate Q&A Pairs' and set the complexity level to 'Intermediate'."
+        ]
+      },
+      {
+        "title": "Scheduler Calibration",
+        "estMinutes": 12,
+        "steps": [
+          "Access the 'Review Schedule' dashboard for the generated deck.",
+          "Adjust the review interval for weak cards from 3 days to 2 days via the settings menu."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-learning",
+      "skill-study",
+      "skill-ai",
+      "skill-education"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "id": "course-droidpath",
+    "toolSlug": "droidpath",
+    "title": "Master DroidPath",
+    "objectives": [
+      "Set up a DroidPath environment for remote Android control",
+      "Implement a basic AI task execution loop using DroidPath commands",
+      "Optimize command sequences for reduced execution time"
+    ],
+    "modules": [
+      {
+        "title": "Environment Initialization",
+        "estMinutes": 15,
+        "steps": [
+          "Install DroidPath agent on target Android device via ADB",
+          "Verify connection status using `droidpath connect <device_id>`",
+          "Run `droidpath list_apps` to confirm accessible targets"
+        ]
+      },
+      {
+        "title": "Basic Task Scripting",
+        "estMinutes": 20,
+        "steps": [
+          "Write a script sequence: `droidpath launch_app com.example.app` followed by `droidpath tap 500,1000`",
+          "Execute the sequence and monitor the console output for success codes",
+          "Capture the resulting state data using `droidpath get_state`"
+        ]
+      },
+      {
+        "title": "Performance Tuning",
+        "estMinutes": 15,
+        "steps": [
+          "Replace chained `wait` commands with conditional execution blocks in your agent logic",
+          "Profile execution using DroidPath logging to identify unnecessary polling steps",
+          "Refactor to use direct action calls instead of broad UI region sweeps"
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-android",
+      "skill-ai agents",
+      "skill-uiautomator"
+    ],
+    "prerequisites": [
+      "Familiarity with ADB command line interface",
+      "Basic Python or shell scripting knowledge for agent integration",
+      "An Android device with developer options enabled"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "id": "course-seniorgate",
+    "toolSlug": "seniorgate",
+    "title": "Master SeniorGate",
+    "objectives": [
+      "Configure SeniorGate for a custom AI agent benchmark profile.",
+      "Execute the advanced LLM reasoning module within SeniorGate.",
+      "Analyze benchmark output using SeniorGate's comparative reporting features."
+    ],
+    "modules": [
+      {
+        "title": "Custom Profile Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to 'Profile Editor' and select 'Advanced AI Agent Template'.",
+          "Define custom constraints (e.g., RAG fidelity threshold) in the configuration panel.",
+          "Save and validate the new benchmark profile."
+        ]
+      },
+      {
+        "title": "Advanced Reasoning Execution",
+        "estMinutes": 20,
+        "steps": [
+          "Select the 'Complex Multi-Agent Interaction' benchmark from the module list.",
+          "Inject the target agent's API key and execution context.",
+          "Initiate the run via the command line interface (CLI) command: `seniorgate run --profile=custom_ai_v2`"
+        ]
+      },
+      {
+        "title": "Comparative Reporting Analysis",
+        "estMinutes": 15,
+        "steps": [
+          "Access the results dashboard and select the 'Peer Comparison' view.",
+          "Filter output by 'Code Generation Accuracy' and 'Long-Context Coherence'.",
+          "Export the structured report (JSON format) for further pipeline integration."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-benchmark",
+      "skill-senior"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T02:53:25.269Z"
   }
 ]

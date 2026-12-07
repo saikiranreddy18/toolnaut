@@ -18547,5 +18547,74 @@
       "ai"
     ],
     "discoveredAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "slug": "studybolt",
+    "name": "StudyBolt",
+    "category": "learning",
+    "sourceCategory": "Education & Learning",
+    "price": "freemium",
+    "pricing": "Free to start",
+    "level": "intermediate",
+    "blurb": "An all-in-one platform combining various AI tools for effective studying.",
+    "audience": "Students",
+    "dev": "StudyBolt",
+    "year": 2026,
+    "website": "https://studybolt.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "study",
+      "ai",
+      "learning",
+      "education"
+    ],
+    "discoveredAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "slug": "droidpath",
+    "name": "DroidPath",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Android control for AI agents, significantly faster than traditional automation tools.",
+    "audience": "AI Developers",
+    "dev": "V0val0x",
+    "year": 2026,
+    "website": "https://github.com/V0val0x/DroidPath",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "android",
+      "ai agents",
+      "automation",
+      "uiautomator"
+    ],
+    "discoveredAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "slug": "seniorgate",
+    "name": "SeniorGate",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "advanced",
+    "blurb": "Benchmark for 'senior engineer' skills in AI agents.",
+    "audience": "AI Developers",
+    "dev": "moelsaka01",
+    "year": 2026,
+    "website": "https://github.com/moelsaka01/seniorgate",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "agent",
+      "benchmark",
+      "senior"
+    ],
+    "discoveredAt": "2026-12-07T02:53:25.269Z"
   }
 ]

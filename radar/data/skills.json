@@ -1542,7 +1542,9 @@
       "meetwing",
       "injectguard",
       "agent-barter",
-      "reelflow"
+      "reelflow",
+      "droidpath",
+      "seniorgate"
     ],
     "courses": [
       "course-headless-tools",
@@ -1968,7 +1970,9 @@
       "course-meetwing",
       "course-injectguard",
       "course-agent-barter",
-      "course-reelflow"
+      "course-reelflow",
+      "course-droidpath",
+      "course-seniorgate"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2202,7 +2206,8 @@
       "timbre",
       "akshauhini",
       "taste",
-      "scio"
+      "scio",
+      "droidpath"
     ],
     "courses": [
       "course-headless-tools",
@@ -2414,7 +2419,8 @@
       "course-timbre",
       "course-akshauhini",
       "course-taste",
-      "course-scio"
+      "course-scio",
+      "course-droidpath"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4226,7 +4232,8 @@
       "syncopate",
       "shadowclone-skills-learned-from-your-coding-agent-correction",
       "educational-os-fundamentals-interactive-tool",
-      "scolast"
+      "scolast",
+      "studybolt"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4286,7 +4293,8 @@
       "course-syncopate",
       "course-shadowclone-skills-learned-from-your-coding-agent-correction",
       "course-educational-os-fundamentals-interactive-tool",
-      "course-scolast"
+      "course-scolast",
+      "course-studybolt"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5447,7 +5455,9 @@
       "meetwing",
       "gen1life-agentic-legacy-of-hope",
       "agent-barter",
-      "reelflow"
+      "reelflow",
+      "studybolt",
+      "seniorgate"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5554,7 +5564,9 @@
       "course-meetwing",
       "course-gen1life-agentic-legacy-of-hope",
       "course-agent-barter",
-      "course-reelflow"
+      "course-reelflow",
+      "course-studybolt",
+      "course-seniorgate"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5672,7 +5684,8 @@
       "roundtable-agent",
       "status-pane",
       "meetwing",
-      "agent-barter"
+      "agent-barter",
+      "seniorgate"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5724,7 +5737,8 @@
       "course-roundtable-agent",
       "course-status-pane",
       "course-meetwing",
-      "course-agent-barter"
+      "course-agent-barter",
+      "course-seniorgate"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6476,7 +6490,8 @@
       "an-open-add-search-evaluation-framework-for-agent-memory",
       "headline-arena",
       "hieraticbench",
-      "benchmark-coding-agents-on-deploying-apps"
+      "benchmark-coding-agents-on-deploying-apps",
+      "seniorgate"
     ],
     "courses": [
       "course-a-benchmark-for-safely-measuring-container-breakout-capabili",
@@ -6490,7 +6505,8 @@
       "course-an-open-add-search-evaluation-framework-for-agent-memory",
       "course-headline-arena",
       "course-hieraticbench",
-      "course-benchmark-coding-agents-on-deploying-apps"
+      "course-benchmark-coding-agents-on-deploying-apps",
+      "course-seniorgate"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -6613,7 +6629,8 @@
       "an-open-source-harness-for-android-devs-in-the-terminal",
       "aether",
       "an-on-device-ai-agent-for-android",
-      "roundtable-agent"
+      "roundtable-agent",
+      "droidpath"
     ],
     "courses": [
       "course-devx",
@@ -6626,7 +6643,8 @@
       "course-an-open-source-harness-for-android-devs-in-the-terminal",
       "course-aether",
       "course-an-on-device-ai-agent-for-android",
-      "course-roundtable-agent"
+      "course-roundtable-agent",
+      "course-droidpath"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -10445,7 +10463,8 @@
       "is-ai-solving-math-too-fast",
       "teacher-planner",
       "moodle-tool-human2human",
-      "educational-os-fundamentals-interactive-tool"
+      "educational-os-fundamentals-interactive-tool",
+      "studybolt"
     ],
     "courses": [
       "course-aicademy",
@@ -10456,7 +10475,8 @@
       "course-is-ai-solving-math-too-fast",
       "course-teacher-planner",
       "course-moodle-tool-human2human",
-      "course-educational-os-fundamentals-interactive-tool"
+      "course-educational-os-fundamentals-interactive-tool",
+      "course-studybolt"
     ],
     "updatedAt": "2026-09-01T14:10:39.887Z"
   },
@@ -20809,10 +20829,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "productivity-effects-across-generations-of-ai-coding-tools"
+      "productivity-effects-across-generations-of-ai-coding-tools",
+      "studybolt"
     ],
     "courses": [
-      "course-productivity-effects-across-generations-of-ai-coding-tools"
+      "course-productivity-effects-across-generations-of-ai-coding-tools",
+      "course-studybolt"
     ],
     "updatedAt": "2026-09-17T23:41:16.935Z"
   },
@@ -28250,5 +28272,31 @@
       "course-agent-barter"
     ],
     "updatedAt": "2026-12-06T17:55:37.108Z"
+  },
+  {
+    "id": "skill-uiautomator",
+    "name": "uiautomator",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "droidpath"
+    ],
+    "courses": [
+      "course-droidpath"
+    ],
+    "updatedAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "id": "skill-senior",
+    "name": "senior",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "seniorgate"
+    ],
+    "courses": [
+      "course-seniorgate"
+    ],
+    "updatedAt": "2026-12-07T02:53:25.269Z"
   }
 ]
