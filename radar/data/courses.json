@@ -48219,5 +48219,380 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "id": "course-kineviz-ai-powered-link-analysis-for-investigations",
+    "toolSlug": "kineviz-ai-powered-link-analysis-for-investigations",
+    "title": "Master Kineviz, AI powered link analysis for investigations",
+    "objectives": [
+      "Import a dataset into Kineviz for analysis.",
+      "Execute an AI-driven link analysis query.",
+      "Export structured findings for reporting."
+    ],
+    "modules": [
+      {
+        "title": "Dataset Ingestion and Preparation",
+        "estMinutes": 15,
+        "steps": [
+          "Upload a CSV file containing IP/domain pairs via the 'Data Import' panel.",
+          "Verify field mappings (e.g., 'Source', 'Target') in the data preview window.",
+          "Apply initial data cleansing filters (e.g., remove known benign entries)."
+        ]
+      },
+      {
+        "title": "Running AI Link Analysis",
+        "estMinutes": 20,
+        "steps": [
+          "Navigate to the 'AI Insights' tab and select the 'Community Detection' model.",
+          "Define the scope by setting minimum connection thresholds (e.g., min_edges=3).",
+          "Run the analysis and observe the automatically clustered entity groups."
+        ]
+      },
+      {
+        "title": "Interpreting and Exporting Results",
+        "estMinutes": 15,
+        "steps": [
+          "Click on a cluster to view the subgraph visualization and associated metadata.",
+          "Use the 'Export Findings' function, selecting JSON or CSV output.",
+          "Save the resulting file to your case management system for evidence chain."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-data",
+      "skill-link analysis",
+      "skill-investigation",
+      "skill-ai",
+      "skill-forensics"
+    ],
+    "prerequisites": [
+      "Basic familiarity with digital forensic data formats (CSV, JSON).",
+      "Understanding of network graph concepts (nodes, edges)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-wazza-os",
+    "toolSlug": "wazza-os",
+    "title": "Master Wazza OS",
+    "objectives": [
+      "Connect Wazza to a running Linux process",
+      "Inspect an agent's real-time interaction log",
+      "Send a context-aware command to an AI agent via Wazza"
+    ],
+    "modules": [
+      {
+        "title": "Attaching Wazza to a Service",
+        "estMinutes": 10,
+        "steps": [
+          "Identify the PID of your target Linux application (e.g., 'top').",
+          "Run `wazza attach --pid <PID>` in your terminal.",
+          "Verify connection status using `wazza status`."
+        ]
+      },
+      {
+        "title": "Analyzing Agent Interaction Streams",
+        "estMinutes": 15,
+        "steps": [
+          "Execute `wazza stream --filter=output` to view agent actions in real-time.",
+          "Use `wazza log --timeframe=last_10s` to review recent command sequences.",
+          "Filter output by agent ID: `wazza stream --agent=agent_alpha`."
+        ]
+      },
+      {
+        "title": "Controlling Agents with Context",
+        "estMinutes": 12,
+        "steps": [
+          "Determine the necessary context for the agent (e.g., current terminal state).",
+          "Send a command: `wazza send --agent=agent_alpha --command 'list_files /tmp/'`.",
+          "Monitor the resulting application output displayed within the Wazza interface."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-linux",
+      "skill-monitoring"
+    ],
+    "prerequisites": [
+      "Familiarity with standard Linux command line (e.g., `ps`, `top`).",
+      "Wazza OS installed and accessible in your PATH."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-kavanah",
+    "toolSlug": "kavanah",
+    "title": "Master Kavanah",
+    "objectives": [
+      "Automate task assignment using Kavanah's AI agent",
+      "Configure custom project workflows beyond templates",
+      "Integrate Kavanah with a connected communication tool (e.g., Slack)"
+    ],
+    "modules": [
+      {
+        "title": "AI Task Delegation Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to 'Agent Settings' and select your primary project board.",
+          "Define assignment criteria (e.g., skill tags, current load) in the AI prompt.",
+          "Run a test delegation cycle to verify task allocation accuracy."
+        ]
+      },
+      {
+        "title": "Custom Workflow Blueprinting",
+        "estMinutes": 20,
+        "steps": [
+          "Duplicate an existing template workflow to create a custom blueprint.",
+          "Add a conditional gate (e.g., 'If Reviewer Approves' $\rightarrow$ 'Ready for QA').",
+          "Save and apply the custom workflow to a new or existing project."
+        ]
+      },
+      {
+        "title": "External Tool Sync Configuration",
+        "estMinutes": 15,
+        "steps": [
+          "Go to 'Integrations' and authorize your chosen communication platform (e.g., Slack).",
+          "Map the 'Task Complete' event from Kavanah to a specific channel notification.",
+          "Test the end-to-end flow by completing a sample task and verifying the notification."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-project management",
+      "skill-ai agents",
+      "skill-task management"
+    ],
+    "prerequisites": [
+      "Basic proficiency in using standard Kanban/Scrum boards.",
+      "An active, populated project within Kavanah."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-actava-agent-cloud-automates-fde-workflow",
+    "toolSlug": "actava-agent-cloud-automates-fde-workflow",
+    "title": "Master Actava Agent Cloud automates FDE workflow",
+    "objectives": [
+      "Deploy a new FDE workflow agent in Actava.",
+      "Configure a state transition trigger within the workflow.",
+      "Monitor and debug a running FDE job in the Agent Cloud UI."
+    ],
+    "modules": [
+      {
+        "title": "Agent Deployment via API",
+        "estMinutes": 15,
+        "steps": [
+          "Authenticate to Actava Agent Cloud using a service key.",
+          "Execute the `deploy_agent` endpoint with the target environment ID.",
+          "Verify agent status as 'Active' in the dashboard."
+        ]
+      },
+      {
+        "title": "Trigger Configuration",
+        "estMinutes": 20,
+        "steps": [
+          "Navigate to the FDE workflow editor and select a state.",
+          "Set the state transition condition to monitor an external API webhook.",
+          "Save and validate the workflow configuration to prevent deployment errors."
+        ]
+      },
+      {
+        "title": "Job Monitoring and Logs",
+        "estMinutes": 10,
+        "steps": [
+          "Initiate a test FDE run through the UI.",
+          "Access the specific job ID logs via the 'Monitor' tab.",
+          "Use the built-in error code lookup to diagnose common FDE failures (e.g., permission denied)."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-fde",
+      "skill-workflow",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Basic understanding of FDE concepts.",
+      "Access credentials for the Actava Agent Cloud environment.",
+      "Familiarity with REST API calls (e.g., using Postman)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-aice-x",
+    "toolSlug": "aice-x",
+    "title": "Master Aice-x",
+    "objectives": [
+      "Deploy a pre-existing HTML agent template to Aice-x.",
+      "Configure basic environment variables for agent functionality.",
+      "Verify successful public access and agent execution via the provided URL."
+    ],
+    "modules": [
+      {
+        "title": "Initial Project Setup and Deployment",
+        "estMinutes": 15,
+        "steps": [
+          "Clone the official Aice-x agent template repository.",
+          "Run `aice-x deploy --input ./agent_files` to initiate the deployment pipeline.",
+          "Note the assigned public hosting URL from the CLI output."
+        ]
+      },
+      {
+        "title": "Environment Configuration",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the `.env` file in the project root.",
+          "Set the `AI_API_KEY` variable with your required provider key.",
+          "Run `aice-x validate --env-check` to confirm variable loading."
+        ]
+      },
+      {
+        "title": "Verification and Testing",
+        "estMinutes": 5,
+        "steps": [
+          "Open the public URL in a web browser.",
+          "Trigger the agent's primary function (e.g., via a specified button or input field).",
+          "Confirm the expected plain HTML output is generated successfully."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-hosting",
+      "skill-html",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Basic Git proficiency",
+      "Node.js installed (version >= 16)",
+      "A valid API key for the intended AI backend"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-autonomous-software-agency",
+    "toolSlug": "autonomous-software-agency",
+    "title": "Master autonomous-software-agency",
+    "objectives": [
+      "Implement verifiable accountability checks across all deployed agents.",
+      "Configure the secure daily deployment pipeline for production readiness.",
+      "Audit and optimize agent interaction patterns for maximum security posture."
+    ],
+    "modules": [
+      {
+        "title": "Enforcing Agent Contractual Compliance",
+        "estMinutes": 20,
+        "steps": [
+          "Define mandatory output schema validation for core task agents.",
+          "Integrate the 'Accountability Ledger' module before task execution.",
+          "Review logs for automated contract breach flagging."
+        ]
+      },
+      {
+        "title": "Daily Secure Deployment Blueprint",
+        "estMinutes": 35,
+        "steps": [
+          "Configure zero-trust network access specifically for deployment agents.",
+          "Execute the automated pre-deployment security scan hook (e.g., SAST/DAST).",
+          "Trigger the production release via the audited CI/CD gateway."
+        ]
+      },
+      {
+        "title": "Advanced Security Posture Tuning",
+        "estMinutes": 25,
+        "steps": [
+          "Map all external agent calls against least-privilege access policies.",
+          "Run an adversarial input simulation against the main project workflow.",
+          "Tune resource allocation limits to prevent unintentional resource exhaustion exploits."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-software",
+      "skill-agency",
+      "skill-agents"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
+    "toolSlug": "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
+    "title": "Master coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay-google-pay-guide",
+    "objectives": [
+      "Generate a virtual card from your coregold wallet.",
+      "Link the virtual card to Apple Pay or Google Pay.",
+      "Complete a small, real-world purchase using the virtual card."
+    ],
+    "modules": [
+      {
+        "title": "Generating Your Virtual Card",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the 'Virtual Cards' section within coregold-usdt-vcc.",
+          "Select 'USDT to Visa/Mastercard' and input the required USDT amount.",
+          "Confirm generation and save the resulting card number/CVV securely."
+        ]
+      },
+      {
+        "title": "Setting Up Mobile Wallet Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Open the Apple Wallet or Google Wallet app on your device.",
+          "Select 'Add Card' and manually input the details from your coregold virtual card.",
+          "Verify the card is successfully added and ready for tap-to-pay."
+        ]
+      },
+      {
+        "title": "First Real-World Transaction",
+        "estMinutes": 10,
+        "steps": [
+          "Use your mobile device (via Apple/Google Pay) to pay at a physical or online merchant.",
+          "Check your coregold transaction history to confirm USDT deduction.",
+          "Verify the purchase receipt reflects the successful conversion."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-usdt",
+      "skill-virtual card",
+      "skill-crypto spending",
+      "skill-apple pay"
+    ],
+    "prerequisites": [
+      "Active coregold account with sufficient USDT balance.",
+      "A smartphone with Apple Pay or Google Pay enabled.",
+      "Basic understanding of on-chain asset management."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-07T22:56:00.375Z"
   }
 ]

@@ -18616,5 +18616,168 @@
       "senior"
     ],
     "discoveredAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "slug": "kineviz-ai-powered-link-analysis-for-investigations",
+    "name": "Kineviz, AI powered link analysis for investigations",
+    "category": "data",
+    "sourceCategory": "Search & Research",
+    "price": "paid",
+    "pricing": "Contact for pricing",
+    "level": "intermediate",
+    "blurb": "AI-powered link analysis tool for digital investigations.",
+    "audience": "Investigators",
+    "dev": "Kineviz",
+    "year": 2026,
+    "website": "https://kineviz.com/investigations",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "link analysis",
+      "investigation",
+      "ai",
+      "data",
+      "forensics"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "wazza-os",
+    "name": "Wazza OS",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "Monitor and interact with AI agents working within real Linux applications.",
+    "audience": "Developers & Ops Teams",
+    "dev": "Wazza",
+    "year": 2026,
+    "website": "https://os.wazza.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai agents",
+      "linux",
+      "automation",
+      "monitoring"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "kavanah",
+    "name": "Kavanah",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "AI agent-operable project management solution.",
+    "audience": "Teams and project managers",
+    "dev": "kavanah",
+    "year": 2026,
+    "website": "https://kavanah.ai",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "project management",
+      "ai agents",
+      "automation",
+      "task management"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "actava-agent-cloud-automates-fde-workflow",
+    "name": "Actava Agent Cloud automates FDE workflow",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Check site",
+    "level": "intermediate",
+    "blurb": "Automates FDE workflows using an agent cloud platform.",
+    "audience": "IT professionals",
+    "dev": "Actava",
+    "year": 2026,
+    "website": "https://cloud.actava.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "fde",
+      "workflow",
+      "automation",
+      "agent"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "aice-x",
+    "name": "Aice-x",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "Private web hosting for AI agents publishing plain HTML.",
+    "audience": "AI developers",
+    "dev": "aice-x",
+    "year": 2026,
+    "website": "https://aice-x.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "hosting",
+      "html",
+      "agents"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "autonomous-software-agency",
+    "name": "autonomous-software-agency",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free AI failover included",
+    "level": "advanced",
+    "blurb": "An AI software agency that holds agents accountable, shipping secure projects daily.",
+    "audience": "Software development agencies",
+    "dev": "arjunkheni",
+    "year": 2026,
+    "website": "https://arjunkheni.github.io/autonomous-software-agency/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "automation",
+      "software",
+      "agency",
+      "agents"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
+    "name": "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay-google-pay-guide",
+    "category": "code",
+    "sourceCategory": "Finance & Accounting",
+    "price": "freemium",
+    "pricing": "Free to start",
+    "level": "intermediate",
+    "blurb": "Converts on-chain USDT to US-issued Visa/Mastercard via virtual cards.",
+    "audience": "Crypto users needing fiat spending",
+    "dev": "CoreGold",
+    "year": 2026,
+    "website": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "usdt",
+      "virtual card",
+      "crypto spending",
+      "apple pay"
+    ],
+    "discoveredAt": "2026-12-07T22:56:00.375Z"
   }
 ]

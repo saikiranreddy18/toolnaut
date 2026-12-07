@@ -269,7 +269,8 @@
       "redwitness",
       "jay",
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "uikitstech"
+      "uikitstech",
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -536,7 +537,8 @@
       "course-redwitness",
       "course-jay",
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "course-uikitstech"
+      "course-uikitstech",
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1544,7 +1546,12 @@
       "agent-barter",
       "reelflow",
       "droidpath",
-      "seniorgate"
+      "seniorgate",
+      "wazza-os",
+      "kavanah",
+      "actava-agent-cloud-automates-fde-workflow",
+      "aice-x",
+      "autonomous-software-agency"
     ],
     "courses": [
       "course-headless-tools",
@@ -1972,7 +1979,12 @@
       "course-agent-barter",
       "course-reelflow",
       "course-droidpath",
-      "course-seniorgate"
+      "course-seniorgate",
+      "course-wazza-os",
+      "course-kavanah",
+      "course-actava-agent-cloud-automates-fde-workflow",
+      "course-aice-x",
+      "course-autonomous-software-agency"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2207,7 +2219,9 @@
       "akshauhini",
       "taste",
       "scio",
-      "droidpath"
+      "droidpath",
+      "wazza-os",
+      "kavanah"
     ],
     "courses": [
       "course-headless-tools",
@@ -2420,7 +2434,9 @@
       "course-akshauhini",
       "course-taste",
       "course-scio",
-      "course-droidpath"
+      "course-droidpath",
+      "course-wazza-os",
+      "course-kavanah"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4382,7 +4398,9 @@
       "hisn-fortress",
       "foragent",
       "trotta-mail-secure-email-inboxes-for-ai-agents",
-      "dolton"
+      "dolton",
+      "aice-x",
+      "autonomous-software-agency"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4463,7 +4481,9 @@
       "course-hisn-fortress",
       "course-foragent",
       "course-trotta-mail-secure-email-inboxes-for-ai-agents",
-      "course-dolton"
+      "course-dolton",
+      "course-aice-x",
+      "course-autonomous-software-agency"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4852,7 +4872,8 @@
       "gmbrank",
       "dashprompts",
       "open-source-ai-tools-for-extracting-urls",
-      "regentis"
+      "regentis",
+      "kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -4926,7 +4947,8 @@
       "course-gmbrank",
       "course-dashprompts",
       "course-open-source-ai-tools-for-extracting-urls",
-      "course-regentis"
+      "course-regentis",
+      "course-kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5457,7 +5479,10 @@
       "agent-barter",
       "reelflow",
       "studybolt",
-      "seniorgate"
+      "seniorgate",
+      "kineviz-ai-powered-link-analysis-for-investigations",
+      "aice-x",
+      "autonomous-software-agency"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5566,7 +5591,10 @@
       "course-agent-barter",
       "course-reelflow",
       "course-studybolt",
-      "course-seniorgate"
+      "course-seniorgate",
+      "course-kineviz-ai-powered-link-analysis-for-investigations",
+      "course-aice-x",
+      "course-autonomous-software-agency"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5685,7 +5713,8 @@
       "status-pane",
       "meetwing",
       "agent-barter",
-      "seniorgate"
+      "seniorgate",
+      "actava-agent-cloud-automates-fde-workflow"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5738,7 +5767,8 @@
       "course-status-pane",
       "course-meetwing",
       "course-agent-barter",
-      "course-seniorgate"
+      "course-seniorgate",
+      "course-actava-agent-cloud-automates-fde-workflow"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5813,7 +5843,8 @@
       "glance",
       "dotpals",
       "sulcus",
-      "new-term-radar"
+      "new-term-radar",
+      "wazza-os"
     ],
     "courses": [
       "course-agenttrail",
@@ -5831,7 +5862,8 @@
       "course-glance",
       "course-dotpals",
       "course-sulcus",
-      "course-new-term-radar"
+      "course-new-term-radar",
+      "course-wazza-os"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -8754,7 +8786,8 @@
       "now",
       "isolated-linux-workstations-for-autonomous-ai-agents",
       "agent-desktop-fleet",
-      "bunshin"
+      "bunshin",
+      "wazza-os"
     ],
     "courses": [
       "course-grith",
@@ -8763,7 +8796,8 @@
       "course-now",
       "course-isolated-linux-workstations-for-autonomous-ai-agents",
       "course-agent-desktop-fleet",
-      "course-bunshin"
+      "course-bunshin",
+      "course-wazza-os"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -9353,12 +9387,14 @@
     "toolsTeaching": [
       "i-might-have-built-the-best-linear-alternative",
       "liniora",
-      "devboard"
+      "devboard",
+      "kavanah"
     ],
     "courses": [
       "course-i-might-have-built-the-best-linear-alternative",
       "course-liniora",
-      "course-devboard"
+      "course-devboard",
+      "course-kavanah"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -10845,11 +10881,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "high-agency-is-high-variance",
-      "lalabase"
+      "lalabase",
+      "autonomous-software-agency"
     ],
     "courses": [
       "course-high-agency-is-high-variance",
-      "course-lalabase"
+      "course-lalabase",
+      "course-autonomous-software-agency"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -15131,12 +15169,14 @@
     "toolsTeaching": [
       "ai-is-making-us-build-too-much",
       "ai-means-the-end-of-software-as-we-know-it",
-      "arkviz"
+      "arkviz",
+      "autonomous-software-agency"
     ],
     "courses": [
       "course-ai-is-making-us-build-too-much",
       "course-ai-means-the-end-of-software-as-we-know-it",
-      "course-arkviz"
+      "course-arkviz",
+      "course-autonomous-software-agency"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -15377,7 +15417,8 @@
       "flowmaps",
       "pencils-down",
       "octonous-ai-workflows-across-the-tools-we-use",
-      "so-many-ai-agent-startups-so-we-created-smartass-ai"
+      "so-many-ai-agent-startups-so-we-created-smartass-ai",
+      "actava-agent-cloud-automates-fde-workflow"
     ],
     "courses": [
       "course-logitech-launches-mx-keypad-for-developers",
@@ -15392,7 +15433,8 @@
       "course-flowmaps",
       "course-pencils-down",
       "course-octonous-ai-workflows-across-the-tools-we-use",
-      "course-so-many-ai-agent-startups-so-we-created-smartass-ai"
+      "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
+      "course-actava-agent-cloud-automates-fde-workflow"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -16605,10 +16647,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "static-hosting-a-coding-agent-can-drive-end-to-end"
+      "static-hosting-a-coding-agent-can-drive-end-to-end",
+      "aice-x"
     ],
     "courses": [
-      "course-static-hosting-a-coding-agent-can-drive-end-to-end"
+      "course-static-hosting-a-coding-agent-can-drive-end-to-end",
+      "course-aice-x"
     ],
     "updatedAt": "2026-09-10T13:38:44.077Z"
   },
@@ -17376,10 +17420,12 @@
     "domain": "learning",
     "level": "beginner",
     "toolsTeaching": [
-      "senator-hawley-opens-investigation-into-openai-huggingface-h"
+      "senator-hawley-opens-investigation-into-openai-huggingface-h",
+      "kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "courses": [
-      "course-senator-hawley-opens-investigation-into-openai-huggingface-h"
+      "course-senator-hawley-opens-investigation-into-openai-huggingface-h",
+      "course-kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "updatedAt": "2026-09-11T13:37:11.155Z"
   },
@@ -18701,11 +18747,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "botbin",
-      "herbarium"
+      "herbarium",
+      "aice-x"
     ],
     "courses": [
       "course-botbin",
-      "course-herbarium"
+      "course-herbarium",
+      "course-aice-x"
     ],
     "updatedAt": "2026-09-14T15:54:36.868Z"
   },
@@ -25906,10 +25954,12 @@
     "domain": "automation",
     "level": "advanced",
     "toolsTeaching": [
-      "cyber-monster"
+      "cyber-monster",
+      "kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "courses": [
-      "course-cyber-monster"
+      "course-cyber-monster",
+      "course-kineviz-ai-powered-link-analysis-for-investigations"
     ],
     "updatedAt": "2026-11-21T16:48:37.439Z"
   },
@@ -27211,10 +27261,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "aviran"
+      "aviran",
+      "actava-agent-cloud-automates-fde-workflow"
     ],
     "courses": [
-      "course-aviran"
+      "course-aviran",
+      "course-actava-agent-cloud-automates-fde-workflow"
     ],
     "updatedAt": "2026-11-30T22:39:14.619Z"
   },
@@ -27224,10 +27276,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "multica-shared-task-board-for-people-and-coding-agents"
+      "multica-shared-task-board-for-people-and-coding-agents",
+      "kavanah"
     ],
     "courses": [
-      "course-multica-shared-task-board-for-people-and-coding-agents"
+      "course-multica-shared-task-board-for-people-and-coding-agents",
+      "course-kavanah"
     ],
     "updatedAt": "2026-11-30T22:39:14.619Z"
   },
@@ -28298,5 +28352,70 @@
       "course-seniorgate"
     ],
     "updatedAt": "2026-12-07T02:53:25.269Z"
+  },
+  {
+    "id": "skill-link analysis",
+    "name": "link analysis",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "kineviz-ai-powered-link-analysis-for-investigations"
+    ],
+    "courses": [
+      "course-kineviz-ai-powered-link-analysis-for-investigations"
+    ],
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "skill-usdt",
+    "name": "usdt",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "courses": [
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "skill-virtual card",
+    "name": "virtual card",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "courses": [
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "skill-crypto spending",
+    "name": "crypto spending",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "courses": [
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "skill-apple pay",
+    "name": "apple pay",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "courses": [
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+    ],
+    "updatedAt": "2026-12-07T22:56:00.375Z"
   }
 ]
