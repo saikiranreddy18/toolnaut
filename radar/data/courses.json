@@ -48594,5 +48594,166 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "course-run-time-cost-enforcement-for-ai-coding-agents",
+    "toolSlug": "run-time-cost-enforcement-for-ai-coding-agents",
+    "title": "Master Run time cost enforcement for AI coding agents",
+    "objectives": [
+      "Set a hard runtime cost limit for a specific agent execution.",
+      "Monitor cost consumption during an active agent job.",
+      "Configure cost escalation/failure behavior based on limits."
+    ],
+    "modules": [
+      {
+        "title": "Setting the Initial Cost Cap",
+        "estMinutes": 10,
+        "steps": [
+          "Run `runtime-enforce --agent claude-code --max-cost 5.0`.",
+          "Verify the limit registration using `runtime-enforce --status claude-code`."
+        ]
+      },
+      {
+        "title": "Live Cost Monitoring",
+        "estMinutes": 8,
+        "steps": [
+          "Execute the agent job while running `runtime-enforce --monitor claude-code` in a separate terminal.",
+          "Observe the real-time cost counter updating in the monitor output."
+        ]
+      },
+      {
+        "title": "Configuring Enforcement Actions",
+        "estMinutes": 12,
+        "steps": [
+          "Set the failure policy: `runtime-enforce --agent claude-code --fail-on-exceed true`.",
+          "Run a test job designed to exceed the cost limit to confirm immediate termination."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-ai",
+      "skill-coding",
+      "skill-cost-control",
+      "skill-cli"
+    ],
+    "prerequisites": [
+      "Familiarity with CLI argument parsing (e.g., `--agent`, `--max-cost`).",
+      "Access and setup of the `runtime-enforce` CLI tool."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "id": "course-agent-drift-detection-for-organizations",
+    "toolSlug": "agent-drift-detection-for-organizations",
+    "title": "Master Agent Drift Detection for Organizations",
+    "objectives": [
+      "Implement real-time drift monitoring pipelines.",
+      "Configure threshold-based automated alerting for critical drift.",
+      "Establish rollback protocols based on detected agent deviation."
+    ],
+    "modules": [
+      {
+        "title": "Baseline Model Profiling & Feature Selection",
+        "estMinutes": 20,
+        "steps": [
+          "Extract production input/output distributions for the established baseline model.",
+          "Select key feature sets exhibiting high variance in operational logs.",
+          "Serialize the baseline profile into a central configuration store (e.g., S3/MLFlow Registry)."
+        ]
+      },
+      {
+        "title": "Drift Detection Algorithm Implementation",
+        "estMinutes": 35,
+        "steps": [
+          "Integrate KS-Test or Jensen-Shannon Divergence checks into the inference endpoint pipeline.",
+          "Configure streaming data ingestion (e.g., Kafka topic) to feed the drift checker.",
+          "Develop a microservice to compare live distribution against the stored baseline profile."
+        ]
+      },
+      {
+        "title": "Automated Remediation & Alerting",
+        "estMinutes": 25,
+        "steps": [
+          "Define tiered alert thresholds (Warning/Critical) within the monitoring service.",
+          "Connect critical drift alerts to PagerDuty/Slack hooks, specifying model version.",
+          "Script an automated canary rollout or switch-back to the last validated model version upon critical detection."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-drift",
+      "skill-aiops",
+      "skill-enterprise"
+    ],
+    "prerequisites": [
+      "Proficiency in MLOps practices (CI/CD for ML)",
+      "Familiarity with streaming data platforms (Kafka/Kinesis)",
+      "Experience with statistical distance metrics (KS, JS Divergence)"
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "id": "course-ooz",
+    "toolSlug": "ooz",
+    "title": "Master Ooz",
+    "objectives": [
+      "Deploy a multi-agent workflow using Ooz manifests.",
+      "Inspect running agent state and logs within Ooz.",
+      "Manage agent lifecycle (stop, restart) via Ooz commands."
+    ],
+    "modules": [
+      {
+        "title": "Deploying a Simple Agent Stack",
+        "estMinutes": 15,
+        "steps": [
+          "Create a `ooz.yaml` defining two interdependent agents (e.g., Planner and Executor).",
+          "Run `oz deploy --config ooz.yaml` in your terminal.",
+          "Verify deployment status using `oz status`."
+        ]
+      },
+      {
+        "title": "Monitoring and Debugging Agents",
+        "estMinutes": 10,
+        "steps": [
+          "Stream logs for a specific agent using `oz logs <agent_name>`.",
+          "Inspect the running environment using `oz inspect <agent_id>`.",
+          "Identify potential configuration errors within the manifest."
+        ]
+      },
+      {
+        "title": "Agent Lifecycle Management",
+        "estMinutes": 10,
+        "steps": [
+          "Gracefully halt the running stack with `oz stop --config ooz.yaml`.",
+          "Restart the exact same configuration using `oz deploy --config ooz.yaml`.",
+          "Verify cleanup by running `oz list` (should show no active deployments)."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-docker",
+      "skill-devops"
+    ],
+    "prerequisites": [
+      "Basic familiarity with YAML structure.",
+      "Docker installed and running.",
+      "Ooz CLI installed and authenticated."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-08T07:17:42.036Z"
   }
 ]

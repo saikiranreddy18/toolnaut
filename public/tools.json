@@ -18779,5 +18779,75 @@
       "apple pay"
     ],
     "discoveredAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "slug": "run-time-cost-enforcement-for-ai-coding-agents",
+    "name": "Run time cost enforcement for AI coding agents",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "CLI tool for enforcing run-time cost limits on AI coding agents like Claude Code and Codex.",
+    "audience": "AI Developers",
+    "dev": "dhanushkumarsivaji",
+    "year": 2026,
+    "website": "https://github.com/dhanushkumarsivaji/kerf-cli",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "coding",
+      "cost-control",
+      "cli"
+    ],
+    "discoveredAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "slug": "agent-drift-detection-for-organizations",
+    "name": "Agent Drift Detection for Organizations",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "paid",
+    "pricing": "Contact for pricing",
+    "level": "advanced",
+    "blurb": "Detects agent drift within organizations to maintain AI reliability.",
+    "audience": "Enterprise AI teams",
+    "dev": "zurah.ai",
+    "year": 2026,
+    "website": "https://zurah.ai",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agent",
+      "drift",
+      "aiops",
+      "enterprise"
+    ],
+    "discoveredAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "slug": "ooz",
+    "name": "Ooz",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Run AI agents like Docker containers, enabling reproducible agent workflows.",
+    "audience": "Developers",
+    "dev": "jb41",
+    "year": 2026,
+    "website": "https://github.com/jb41/ooz",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "agent",
+      "docker",
+      "automation",
+      "devops"
+    ],
+    "discoveredAt": "2026-12-08T07:17:42.036Z"
   }
 ]

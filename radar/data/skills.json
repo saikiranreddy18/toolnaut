@@ -270,7 +270,8 @@
       "jay",
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
       "uikitstech",
-      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+      "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
+      "run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -538,7 +539,8 @@
       "course-jay",
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
       "course-uikitstech",
-      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
+      "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
+      "course-run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1551,7 +1553,9 @@
       "kavanah",
       "actava-agent-cloud-automates-fde-workflow",
       "aice-x",
-      "autonomous-software-agency"
+      "autonomous-software-agency",
+      "agent-drift-detection-for-organizations",
+      "ooz"
     ],
     "courses": [
       "course-headless-tools",
@@ -1984,7 +1988,9 @@
       "course-kavanah",
       "course-actava-agent-cloud-automates-fde-workflow",
       "course-aice-x",
-      "course-autonomous-software-agency"
+      "course-autonomous-software-agency",
+      "course-agent-drift-detection-for-organizations",
+      "course-ooz"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2691,7 +2697,8 @@
       "mergelock",
       "dial-ai-coding-agent",
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "uikitstech"
+      "uikitstech",
+      "run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2722,7 +2729,8 @@
       "course-mergelock",
       "course-dial-ai-coding-agent",
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "course-uikitstech"
+      "course-uikitstech",
+      "course-run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -5482,7 +5490,9 @@
       "seniorgate",
       "kineviz-ai-powered-link-analysis-for-investigations",
       "aice-x",
-      "autonomous-software-agency"
+      "autonomous-software-agency",
+      "run-time-cost-enforcement-for-ai-coding-agents",
+      "ooz"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5594,7 +5604,9 @@
       "course-seniorgate",
       "course-kineviz-ai-powered-link-analysis-for-investigations",
       "course-aice-x",
-      "course-autonomous-software-agency"
+      "course-autonomous-software-agency",
+      "course-run-time-cost-enforcement-for-ai-coding-agents",
+      "course-ooz"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5714,7 +5726,9 @@
       "meetwing",
       "agent-barter",
       "seniorgate",
-      "actava-agent-cloud-automates-fde-workflow"
+      "actava-agent-cloud-automates-fde-workflow",
+      "agent-drift-detection-for-organizations",
+      "ooz"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5768,7 +5782,9 @@
       "course-meetwing",
       "course-agent-barter",
       "course-seniorgate",
-      "course-actava-agent-cloud-automates-fde-workflow"
+      "course-actava-agent-cloud-automates-fde-workflow",
+      "course-agent-drift-detection-for-organizations",
+      "course-ooz"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6716,7 +6732,8 @@
       "costcatch",
       "claude-code-unlimited",
       "turbotap",
-      "pepper"
+      "pepper",
+      "run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "courses": [
       "course-devx",
@@ -6749,7 +6766,8 @@
       "course-costcatch",
       "course-claude-code-unlimited",
       "course-turbotap",
-      "course-pepper"
+      "course-pepper",
+      "course-run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7059,7 +7077,8 @@
       "benchmark-coding-agents-on-deploying-apps",
       "r3",
       "an-open-source-harness-for-android-devs-in-the-terminal",
-      "merget"
+      "merget",
+      "ooz"
     ],
     "courses": [
       "course-propose-and-dual-control-for-dns-changes",
@@ -7070,7 +7089,8 @@
       "course-benchmark-coding-agents-on-deploying-apps",
       "course-r3",
       "course-an-open-source-harness-for-android-devs-in-the-terminal",
-      "course-merget"
+      "course-merget",
+      "course-ooz"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -12338,11 +12358,13 @@
     "level": "advanced",
     "toolsTeaching": [
       "scaling-agentic-ai-pilots-across-the-enterprise",
-      "agent-swarm-oss-multiplayer-ai-for-your-company"
+      "agent-swarm-oss-multiplayer-ai-for-your-company",
+      "agent-drift-detection-for-organizations"
     ],
     "courses": [
       "course-scaling-agentic-ai-pilots-across-the-enterprise",
-      "course-agent-swarm-oss-multiplayer-ai-for-your-company"
+      "course-agent-swarm-oss-multiplayer-ai-for-your-company",
+      "course-agent-drift-detection-for-organizations"
     ],
     "updatedAt": "2026-09-03T13:37:04.770Z"
   },
@@ -12479,10 +12501,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "claude2api"
+      "claude2api",
+      "ooz"
     ],
     "courses": [
-      "course-claude2api"
+      "course-claude2api",
+      "course-ooz"
     ],
     "updatedAt": "2026-09-03T13:37:04.770Z"
   },
@@ -23357,10 +23381,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "agentledger"
+      "agentledger",
+      "run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "courses": [
-      "course-agentledger"
+      "course-agentledger",
+      "course-run-time-cost-enforcement-for-ai-coding-agents"
     ],
     "updatedAt": "2026-10-05T18:31:10.418Z"
   },
@@ -28417,5 +28443,31 @@
       "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay"
     ],
     "updatedAt": "2026-12-07T22:56:00.375Z"
+  },
+  {
+    "id": "skill-drift",
+    "name": "drift",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "agent-drift-detection-for-organizations"
+    ],
+    "courses": [
+      "course-agent-drift-detection-for-organizations"
+    ],
+    "updatedAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "id": "skill-aiops",
+    "name": "aiops",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "agent-drift-detection-for-organizations"
+    ],
+    "courses": [
+      "course-agent-drift-detection-for-organizations"
+    ],
+    "updatedAt": "2026-12-08T07:17:42.036Z"
   }
 ]
