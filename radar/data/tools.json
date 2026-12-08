@@ -25225,5 +25225,36 @@
     "enrichedBy": "llm",
     "lifecycle": "published",
     "version": 1
+  },
+  {
+    "slug": "shatale",
+    "name": "Shatale",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free to use with tiers",
+    "level": "intermediate",
+    "blurb": "A card for AI agents with an MCP server for guest mode testing.",
+    "audience": "AI developers",
+    "dev": "Shatale",
+    "year": 2026,
+    "website": "https://shatale.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "agent",
+      "mcp",
+      "automation"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50811231",
+    "discoveredAt": "2026-12-08T21:24:41.800Z",
+    "updatedAt": "2026-12-08T21:24:41.800Z",
+    "contentHash": "9b2d7f37b5e6472e",
+    "confidence": 0.95,
+    "enrichedBy": "llm",
+    "lifecycle": "published",
+    "version": 1
   }
 ]

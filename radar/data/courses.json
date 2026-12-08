@@ -48755,5 +48755,55 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "id": "course-shatale",
+    "toolSlug": "shatale",
+    "title": "Master Shatale",
+    "objectives": [
+      "Configure Shatale for MCP server access in guest mode.",
+      "Deploy a test AI agent using the Shatale framework.",
+      "Validate agent interaction within the controlled guest environment."
+    ],
+    "modules": [
+      {
+        "title": "Setting up Guest Mode & MCP",
+        "estMinutes": 15,
+        "steps": [
+          "Run `shatale config --mode guest` to initialize the environment.",
+          "Verify MCP connectivity via `shatale status --mcp` on the host machine."
+        ]
+      },
+      {
+        "title": "Agent Deployment Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Prepare a simple agent manifest (e.g., `agent.shat` defining basic functions).",
+          "Execute deployment using `shatale deploy --manifest agent.shat`."
+        ]
+      },
+      {
+        "title": "Testing and Validation",
+        "estMinutes": 15,
+        "steps": [
+          "Initiate a test query against the deployed agent via `shatale interact agent_name --query 'What is 2+2?'`.",
+          "Confirm the response is processed strictly within the guest mode sandbox via logs."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-mcp"
+    ],
+    "prerequisites": [
+      "Basic familiarity with command-line interfaces (CLI).",
+      "A running Shatale core installation."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-08T21:24:41.800Z"
   }
 ]

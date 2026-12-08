@@ -1555,7 +1555,8 @@
       "aice-x",
       "autonomous-software-agency",
       "agent-drift-detection-for-organizations",
-      "ooz"
+      "ooz",
+      "shatale"
     ],
     "courses": [
       "course-headless-tools",
@@ -1990,7 +1991,8 @@
       "course-aice-x",
       "course-autonomous-software-agency",
       "course-agent-drift-detection-for-organizations",
-      "course-ooz"
+      "course-ooz",
+      "course-shatale"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3457,7 +3459,8 @@
       "gatool",
       "awesome-iran-mcp",
       "avva",
-      "bloque"
+      "bloque",
+      "shatale"
     ],
     "courses": [
       "course-coolplugz",
@@ -3501,7 +3504,8 @@
       "course-gatool",
       "course-awesome-iran-mcp",
       "course-avva",
-      "course-bloque"
+      "course-bloque",
+      "course-shatale"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5492,7 +5496,8 @@
       "aice-x",
       "autonomous-software-agency",
       "run-time-cost-enforcement-for-ai-coding-agents",
-      "ooz"
+      "ooz",
+      "shatale"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5606,7 +5611,8 @@
       "course-aice-x",
       "course-autonomous-software-agency",
       "course-run-time-cost-enforcement-for-ai-coding-agents",
-      "course-ooz"
+      "course-ooz",
+      "course-shatale"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5728,7 +5734,8 @@
       "seniorgate",
       "actava-agent-cloud-automates-fde-workflow",
       "agent-drift-detection-for-organizations",
-      "ooz"
+      "ooz",
+      "shatale"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5784,7 +5791,8 @@
       "course-seniorgate",
       "course-actava-agent-cloud-automates-fde-workflow",
       "course-agent-drift-detection-for-organizations",
-      "course-ooz"
+      "course-ooz",
+      "course-shatale"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
