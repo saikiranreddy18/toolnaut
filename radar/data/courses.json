@@ -48805,5 +48805,306 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-08T21:24:41.800Z"
+  },
+  {
+    "id": "course-corepage",
+    "toolSlug": "corepage",
+    "title": "Master Corepage",
+    "objectives": [
+      "Set up Corepage as your browser's start page.",
+      "Add and view a custom news feed source.",
+      "Quickly access a saved personal note within the dashboard."
+    ],
+    "modules": [
+      {
+        "title": "Initial Setup & Launch",
+        "estMinutes": 5,
+        "steps": [
+          "Install the Corepage extension for your browser (e.g., Chrome).",
+          "Set Corepage as your browser's default start page in settings."
+        ]
+      },
+      {
+        "title": "Customizing Your Feed",
+        "estMinutes": 8,
+        "steps": [
+          "Click the 'Add Source' button on the Corepage dashboard.",
+          "Enter a desired RSS or news URL (e.g., techcrunch.com/rss) and save it."
+        ]
+      },
+      {
+        "title": "Using Integrated Notes",
+        "estMinutes": 7,
+        "steps": [
+          "Navigate to the 'Notes' section within Corepage.",
+          "Click 'New Note' and type a short reminder (e.g., 'Call client tomorrow')."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-startpage",
+      "skill-productivity",
+      "skill-ai",
+      "skill-notes"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-comemor",
+    "toolSlug": "comemor",
+    "title": "Master CoMemor",
+    "objectives": [
+      "Identify recurring error patterns in a codebase.",
+      "Configure CoMemor to track and block specific repository issues.",
+      "Verify CoMemor prevents redundant debugging cycles."
+    ],
+    "modules": [
+      {
+        "title": "Pattern Detection and Tagging",
+        "estMinutes": 10,
+        "steps": [
+          "Analyze last 5 AI agent commit logs for identical error stack traces.",
+          "Use CoMemor UI to tag the identified recurring error (e.g., 'Auth_Token_Mismatch')."
+        ]
+      },
+      {
+        "title": "Setting Block Rules",
+        "estMinutes": 8,
+        "steps": [
+          "Define a CoMemor rule: IF error tag is 'Auth_Token_Mismatch' AND repo is 'ProjectX', THEN BLOCK.",
+          "Set the block duration to 48 hours to allow targeted fixes."
+        ]
+      },
+      {
+        "title": "Validation Run",
+        "estMinutes": 7,
+        "steps": [
+          "Trigger a new AI coding task targeting the tagged error in a test branch.",
+          "Confirm CoMemor logs 'Block Active' instead of generating debugging commits for that error."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-coding",
+      "skill-debugging",
+      "skill-llms"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-hermes-ai-agent-by-nous-research",
+    "toolSlug": "hermes-ai-agent-by-nous-research",
+    "title": "Master Hermes AI Agent by Nous Research",
+    "objectives": [
+      "Set up a basic Hermes environment for task execution.",
+      "Configure a custom tool/API endpoint for Hermes to use.",
+      "Execute a multi-step workflow utilizing the configured tool."
+    ],
+    "modules": [
+      {
+        "title": "Environment Initialization",
+        "estMinutes": 15,
+        "steps": [
+          "Clone the Hermes repository and install dependencies using `pip install -r requirements.txt`.",
+          "Set the necessary API keys (e.g., OpenAI/Anthropic) via environment variables in your shell."
+        ]
+      },
+      {
+        "title": "Tool Definition and Registration",
+        "estMinutes": 20,
+        "steps": [
+          "Define a Python function for your target API (e.g., `get_weather(city)`).",
+          "Register this function within the Hermes configuration file using the provided decorator/schema."
+        ]
+      },
+      {
+        "title": "Workflow Execution",
+        "estMinutes": 15,
+        "steps": [
+          "Create a task prompt specifying the desired outcome and referencing the registered tool.",
+          "Run the agent using the command: `hermes run --prompt \"Find the weather for London and summarize it.\"`"
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agent",
+      "skill-llm",
+      "skill-task-automation"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-perks-reminder",
+    "toolSlug": "perks-reminder",
+    "title": "Master Perks Reminder",
+    "objectives": [
+      "Integrate Perks Reminder via MCP endpoint",
+      "Query stored perks using CLI arguments",
+      "Automate perk retrieval in an AI agent workflow"
+    ],
+    "modules": [
+      {
+        "title": "MCP Endpoint Setup for Perks",
+        "estMinutes": 15,
+        "steps": [
+          "Configure MCP connection string with required API key.",
+          "Verify 'perks_sync' endpoint returns valid JSON data for test cards."
+        ]
+      },
+      {
+        "title": "CLI Perk Lookup",
+        "estMinutes": 10,
+        "steps": [
+          "Run `perks-cli lookup --card [XXXX] --date [YYYY-MM-DD]`.",
+          "Parse the resulting JSON output to isolate reward details."
+        ]
+      },
+      {
+        "title": "AI Agent Integration Snippet",
+        "estMinutes": 20,
+        "steps": [
+          "Wrap the CLI call within a shell script function accessible by the agent.",
+          "Pass the script's output directly into the AI agent's context variable for decision-making."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-agent",
+      "skill-credit card",
+      "skill-cli",
+      "skill-memory"
+    ],
+    "prerequisites": [
+      "Basic proficiency in CLI command-line usage.",
+      "Understanding of MCP API interaction patterns.",
+      "Familiarity with JSON data structures."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+    "toolSlug": "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+    "title": "Master Slashbooks, open-source bookkeeping your AI agent runs",
+    "objectives": [
+      "Integrate Slashbooks with an external data source (e.g., CSV/API).",
+      "Configure AI agent workflows for automated transaction categorization.",
+      "Generate and interpret a custom financial report using Slashbooks CLI."
+    ],
+    "modules": [
+      {
+        "title": "Data Ingestion Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Locate the `data_source.yaml` config file in your Slashbooks instance.",
+          "Update the connection parameters to point to your staging CSV file.",
+          "Run `slashbooks ingest --source=csv --file=data.csv`"
+        ]
+      },
+      {
+        "title": "AI Categorization Workflow",
+        "estMinutes": 20,
+        "steps": [
+          "Define a new categorization rule in `workflows/auto_categorize.json` targeting 'Vendor X'.",
+          "Ensure the AI agent has the necessary 'read_transaction' permission.",
+          "Execute the workflow: `slashbooks run workflow:auto_categorize`"
+        ]
+      },
+      {
+        "title": "CLI Reporting",
+        "estMinutes": 15,
+        "steps": [
+          "Generate a profit/loss statement for Q3 using `slashbooks report pnl --period=Q3`.",
+          "Pipe the output to a local file: `slashbooks report pnl --period=Q3 > q3_report.json`.",
+          "Use a local JSON parser to identify total operational expenses from the output."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-bookkeeping",
+      "skill-open-source",
+      "skill-ai-agent",
+      "skill-finance"
+    ],
+    "prerequisites": [
+      "Basic familiarity with command-line interfaces (CLI).",
+      "Working knowledge of YAML and JSON configuration files.",
+      "A running, initialized Slashbooks instance."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-zerog-agy-toolkit",
+    "toolSlug": "zerog-agy-toolkit",
+    "title": "Master ZeroG-AGY-Toolkit",
+    "objectives": [
+      "Switch between multiple Google Antigravity accounts using ZeroG-AGY-Toolkit.",
+      "Analyze local usage data exported by the toolkit.",
+      "Implement an AI helper prompt within the toolkit for task automation."
+    ],
+    "modules": [
+      {
+        "title": "Multi-Account Switching Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Run `zerog-config --add-account <email>` to register a new AGY account.",
+          "Execute `zerog-switch --to <account_id>` to activate the desired profile."
+        ]
+      },
+      {
+        "title": "Local Analytics Review",
+        "estMinutes": 15,
+        "steps": [
+          "Run `zerog-analyze --export-json` to generate the local usage report.",
+          "Open the resulting JSON file in VS Code and filter entries by 'interaction_type'."
+        ]
+      },
+      {
+        "title": "AI Helper Integration",
+        "estMinutes": 12,
+        "steps": [
+          "Navigate to the 'AI' tab in the GUI interface.",
+          "Input the prompt: 'Summarize the last 5 actionable items from Account X' and run the query."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-toolkit",
+      "skill-local-first",
+      "skill-ai-helpers"
+    ],
+    "prerequisites": [
+      "Basic familiarity with the Google Antigravity interface.",
+      "ZeroG-AGY-Toolkit installed via pip or package manager."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:09:39.021Z"
   }
 ]

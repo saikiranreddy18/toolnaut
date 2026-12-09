@@ -757,7 +757,8 @@
       "raven-recon",
       "velorn",
       "dolton",
-      "visualci"
+      "visualci",
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -867,7 +868,8 @@
       "course-raven-recon",
       "course-velorn",
       "course-dolton",
-      "course-visualci"
+      "course-visualci",
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -957,7 +959,8 @@
       "skylum-reflect-ai",
       "cyberlink-photodirector-16",
       "on1-nonoir-2026",
-      "visualci"
+      "visualci",
+      "corepage"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1040,7 +1043,8 @@
       "course-skylum-reflect-ai",
       "course-cyberlink-photodirector-16",
       "course-on1-nonoir-2026",
-      "course-visualci"
+      "course-visualci",
+      "course-corepage"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1556,7 +1560,12 @@
       "autonomous-software-agency",
       "agent-drift-detection-for-organizations",
       "ooz",
-      "shatale"
+      "shatale",
+      "comemor",
+      "hermes-ai-agent-by-nous-research",
+      "perks-reminder",
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "zerog-agy-toolkit"
     ],
     "courses": [
       "course-headless-tools",
@@ -1992,7 +2001,12 @@
       "course-autonomous-software-agency",
       "course-agent-drift-detection-for-organizations",
       "course-ooz",
-      "course-shatale"
+      "course-shatale",
+      "course-comemor",
+      "course-hermes-ai-agent-by-nous-research",
+      "course-perks-reminder",
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "course-zerog-agy-toolkit"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2229,7 +2243,8 @@
       "scio",
       "droidpath",
       "wazza-os",
-      "kavanah"
+      "kavanah",
+      "comemor"
     ],
     "courses": [
       "course-headless-tools",
@@ -2444,7 +2459,8 @@
       "course-scio",
       "course-droidpath",
       "course-wazza-os",
-      "course-kavanah"
+      "course-kavanah",
+      "course-comemor"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2571,7 +2587,8 @@
       "resident",
       "redwitness",
       "dney-guard",
-      "scio"
+      "scio",
+      "hermes-ai-agent-by-nous-research"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2648,7 +2665,8 @@
       "course-resident",
       "course-redwitness",
       "course-dney-guard",
-      "course-scio"
+      "course-scio",
+      "course-hermes-ai-agent-by-nous-research"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2700,7 +2718,8 @@
       "dial-ai-coding-agent",
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
       "uikitstech",
-      "run-time-cost-enforcement-for-ai-coding-agents"
+      "run-time-cost-enforcement-for-ai-coding-agents",
+      "comemor"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2732,7 +2751,8 @@
       "course-dial-ai-coding-agent",
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
       "course-uikitstech",
-      "course-run-time-cost-enforcement-for-ai-coding-agents"
+      "course-run-time-cost-enforcement-for-ai-coding-agents",
+      "course-comemor"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3638,7 +3658,8 @@
       "tofu",
       "i-put-an-ai-agent-on-a-nokia-110",
       "clawvet",
-      "neui"
+      "neui",
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "courses": [
       "course-hermes-agent",
@@ -3653,7 +3674,8 @@
       "course-tofu",
       "course-i-put-an-ai-agent-on-a-nokia-110",
       "course-clawvet",
-      "course-neui"
+      "course-neui",
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5085,7 +5107,8 @@
       "korosta",
       "listodo",
       "foolscap",
-      "glasshour"
+      "glasshour",
+      "corepage"
     ],
     "courses": [
       "course-aristra-your-life-os",
@@ -5116,7 +5139,8 @@
       "course-korosta",
       "course-listodo",
       "course-foolscap",
-      "course-glasshour"
+      "course-glasshour",
+      "course-corepage"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5243,7 +5267,8 @@
       "agent-doctor",
       "trix",
       "avva",
-      "so-many-ai-agent-startups-so-we-created-smartass-ai"
+      "so-many-ai-agent-startups-so-we-created-smartass-ai",
+      "hermes-ai-agent-by-nous-research"
     ],
     "courses": [
       "course-launch-hn-vendo-yc-s26",
@@ -5289,7 +5314,8 @@
       "course-agent-doctor",
       "course-trix",
       "course-avva",
-      "course-so-many-ai-agent-startups-so-we-created-smartass-ai"
+      "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
+      "course-hermes-ai-agent-by-nous-research"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5497,7 +5523,9 @@
       "autonomous-software-agency",
       "run-time-cost-enforcement-for-ai-coding-agents",
       "ooz",
-      "shatale"
+      "shatale",
+      "corepage",
+      "perks-reminder"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5612,7 +5640,9 @@
       "course-autonomous-software-agency",
       "course-run-time-cost-enforcement-for-ai-coding-agents",
       "course-ooz",
-      "course-shatale"
+      "course-shatale",
+      "course-corepage",
+      "course-perks-reminder"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5659,7 +5689,8 @@
       "investment-bets",
       "bananasplit-cli",
       "open-source-m-a-tools",
-      "openchart"
+      "openchart",
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5671,7 +5702,8 @@
       "course-investment-bets",
       "course-bananasplit-cli",
       "course-open-source-m-a-tools",
-      "course-openchart"
+      "course-openchart",
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5735,7 +5767,8 @@
       "actava-agent-cloud-automates-fde-workflow",
       "agent-drift-detection-for-organizations",
       "ooz",
-      "shatale"
+      "shatale",
+      "perks-reminder"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5792,7 +5825,8 @@
       "course-actava-agent-cloud-automates-fde-workflow",
       "course-agent-drift-detection-for-organizations",
       "course-ooz",
-      "course-shatale"
+      "course-shatale",
+      "course-perks-reminder"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5997,12 +6031,14 @@
     "toolsTeaching": [
       "text-editor-that-does-it-all",
       "keeplea",
-      "thread-to-self"
+      "thread-to-self",
+      "corepage"
     ],
     "courses": [
       "course-text-editor-that-does-it-all",
       "course-keeplea",
-      "course-thread-to-self"
+      "course-thread-to-self",
+      "course-corepage"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -6741,7 +6777,8 @@
       "claude-code-unlimited",
       "turbotap",
       "pepper",
-      "run-time-cost-enforcement-for-ai-coding-agents"
+      "run-time-cost-enforcement-for-ai-coding-agents",
+      "perks-reminder"
     ],
     "courses": [
       "course-devx",
@@ -6775,7 +6812,8 @@
       "course-claude-code-unlimited",
       "course-turbotap",
       "course-pepper",
-      "course-run-time-cost-enforcement-for-ai-coding-agents"
+      "course-run-time-cost-enforcement-for-ai-coding-agents",
+      "course-perks-reminder"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -9063,7 +9101,8 @@
       "gal",
       "bitterbot",
       "agentgraph",
-      "ferrow"
+      "ferrow",
+      "zerog-agy-toolkit"
     ],
     "courses": [
       "course-datazen",
@@ -9083,7 +9122,8 @@
       "course-gal",
       "course-bitterbot",
       "course-agentgraph",
-      "course-ferrow"
+      "course-ferrow",
+      "course-zerog-agy-toolkit"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -9210,7 +9250,8 @@
       "memdebug",
       "ihmt",
       "recall",
-      "lalabase"
+      "lalabase",
+      "perks-reminder"
     ],
     "courses": [
       "course-itsuki",
@@ -9233,7 +9274,8 @@
       "course-memdebug",
       "course-ihmt",
       "course-recall",
-      "course-lalabase"
+      "course-lalabase",
+      "course-perks-reminder"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -10805,7 +10847,8 @@
       "sulcus",
       "memdebug",
       "costcatch",
-      "akshauhini"
+      "akshauhini",
+      "comemor"
     ],
     "courses": [
       "course-selfshipai",
@@ -10816,7 +10859,8 @@
       "course-sulcus",
       "course-memdebug",
       "course-costcatch",
-      "course-akshauhini"
+      "course-akshauhini",
+      "course-comemor"
     ],
     "updatedAt": "2026-09-01T23:34:11.678Z"
   },
@@ -26423,12 +26467,14 @@
     "toolsTeaching": [
       "strukto-first-virtual-terminal-for-ai-agents",
       "behavioral-drift-detector-for-ai-agents",
-      "akshauhini"
+      "akshauhini",
+      "comemor"
     ],
     "courses": [
       "course-strukto-first-virtual-terminal-for-ai-agents",
       "course-behavioral-drift-detector-for-ai-agents",
-      "course-akshauhini"
+      "course-akshauhini",
+      "course-comemor"
     ],
     "updatedAt": "2026-11-25T04:35:53.480Z"
   },
@@ -28477,5 +28523,83 @@
       "course-agent-drift-detection-for-organizations"
     ],
     "updatedAt": "2026-12-08T07:17:42.036Z"
+  },
+  {
+    "id": "skill-startpage",
+    "name": "startpage",
+    "domain": "design",
+    "level": "beginner",
+    "toolsTeaching": [
+      "corepage"
+    ],
+    "courses": [
+      "course-corepage"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-task-automation",
+    "name": "task automation",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "hermes-ai-agent-by-nous-research"
+    ],
+    "courses": [
+      "course-hermes-ai-agent-by-nous-research"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-credit card",
+    "name": "credit card",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "perks-reminder"
+    ],
+    "courses": [
+      "course-perks-reminder"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-bookkeeping",
+    "name": "bookkeeping",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+    ],
+    "courses": [
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-toolkit",
+    "name": "toolkit",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "zerog-agy-toolkit"
+    ],
+    "courses": [
+      "course-zerog-agy-toolkit"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-ai-helpers",
+    "name": "ai helpers",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "zerog-agy-toolkit"
+    ],
+    "courses": [
+      "course-zerog-agy-toolkit"
+    ],
+    "updatedAt": "2026-12-09T06:09:39.021Z"
   }
 ]
