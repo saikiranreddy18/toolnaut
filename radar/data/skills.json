@@ -1587,7 +1587,8 @@
       "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "zerog-agy-toolkit",
       "partite-mesh",
-      "agentic-ai-based-hpc-simulation-platform"
+      "agentic-ai-based-hpc-simulation-platform",
+      "free"
     ],
     "courses": [
       "course-headless-tools",
@@ -2030,7 +2031,8 @@
       "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "course-zerog-agy-toolkit",
       "course-partite-mesh",
-      "course-agentic-ai-based-hpc-simulation-platform"
+      "course-agentic-ai-based-hpc-simulation-platform",
+      "course-free"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2614,7 +2616,8 @@
       "redwitness",
       "dney-guard",
       "scio",
-      "hermes-ai-agent-by-nous-research"
+      "hermes-ai-agent-by-nous-research",
+      "foliowiki"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2692,7 +2695,8 @@
       "course-redwitness",
       "course-dney-guard",
       "course-scio",
-      "course-hermes-ai-agent-by-nous-research"
+      "course-hermes-ai-agent-by-nous-research",
+      "course-foliowiki"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3805,7 +3809,8 @@
       "scio",
       "ferrow",
       "free-private-ai-text-detector-in-the-browser",
-      "gen1life-agentic-legacy-of-hope"
+      "gen1life-agentic-legacy-of-hope",
+      "foliowiki"
     ],
     "courses": [
       "course-try-to-beat-this-ai-writing-detector",
@@ -3851,7 +3856,8 @@
       "course-scio",
       "course-ferrow",
       "course-free-private-ai-text-detector-in-the-browser",
-      "course-gen1life-agentic-legacy-of-hope"
+      "course-gen1life-agentic-legacy-of-hope",
+      "course-foliowiki"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5318,7 +5324,8 @@
       "trix",
       "avva",
       "so-many-ai-agent-startups-so-we-created-smartass-ai",
-      "hermes-ai-agent-by-nous-research"
+      "hermes-ai-agent-by-nous-research",
+      "free"
     ],
     "courses": [
       "course-launch-hn-vendo-yc-s26",
@@ -5365,7 +5372,8 @@
       "course-trix",
       "course-avva",
       "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
-      "course-hermes-ai-agent-by-nous-research"
+      "course-hermes-ai-agent-by-nous-research",
+      "course-free"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -14125,13 +14133,15 @@
       "okf-agent-memory",
       "crt",
       "agentgit",
-      "howdunnit"
+      "howdunnit",
+      "foliowiki"
     ],
     "courses": [
       "course-okf-agent-memory",
       "course-crt",
       "course-agentgit",
-      "course-howdunnit"
+      "course-howdunnit",
+      "course-foliowiki"
     ],
     "updatedAt": "2026-09-05T23:19:13.483Z"
   },
@@ -24624,11 +24634,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "korosta",
-      "search-123-ai-labs-jobs-from-your-own-agent-no-signup"
+      "search-123-ai-labs-jobs-from-your-own-agent-no-signup",
+      "free"
     ],
     "courses": [
       "course-korosta",
-      "course-search-123-ai-labs-jobs-from-your-own-agent-no-signup"
+      "course-search-123-ai-labs-jobs-from-your-own-agent-no-signup",
+      "course-free"
     ],
     "updatedAt": "2026-10-11T15:44:45.634Z"
   },
@@ -28189,10 +28201,12 @@
     "domain": "writing",
     "level": "intermediate",
     "toolsTeaching": [
-      "scio"
+      "scio",
+      "foliowiki"
     ],
     "courses": [
-      "course-scio"
+      "course-scio",
+      "course-foliowiki"
     ],
     "updatedAt": "2026-12-04T10:49:12.486Z"
   },
@@ -28808,5 +28822,44 @@
       "course-trendrepo"
     ],
     "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-wiki",
+    "name": "wiki",
+    "domain": "writing",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "foliowiki"
+    ],
+    "courses": [
+      "course-foliowiki"
+    ],
+    "updatedAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "id": "skill-career coaching",
+    "name": "career coaching",
+    "domain": "automation",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free"
+    ],
+    "courses": [
+      "course-free"
+    ],
+    "updatedAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "id": "skill-interview practice",
+    "name": "interview practice",
+    "domain": "automation",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free"
+    ],
+    "courses": [
+      "course-free"
+    ],
+    "updatedAt": "2026-12-10T09:57:38.618Z"
   }
 ]

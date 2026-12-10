@@ -49692,5 +49692,108 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-foliowiki",
+    "toolSlug": "foliowiki",
+    "title": "Master FolioWiki",
+    "objectives": [
+      "Integrate FolioWiki with an existing Git repository.",
+      "Utilize real-time collaboration features for simultaneous editing.",
+      "Execute a basic workflow using a built-in FolioWiki agent."
+    ],
+    "modules": [
+      {
+        "title": "Initial Git Setup & Sync",
+        "estMinutes": 15,
+        "steps": [
+          "Clone the FolioWiki repository to your local machine.",
+          "Run `folio-init` in the root directory to set up the initial wiki structure.",
+          "Push the initialized wiki to your remote Git branch."
+        ]
+      },
+      {
+        "title": "Real-Time Editing in Practice",
+        "estMinutes": 10,
+        "steps": [
+          "Open the wiki via the web interface (or linked editor).",
+          "Invite a colleague to the same page.",
+          "Simultaneously edit different sections of the same page to confirm real-time updates."
+        ]
+      },
+      {
+        "title": "Agent Interaction Example",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to a topic page within the wiki.",
+          "Invoke the agent command (e.g., `/agent summarize`) in the editor.",
+          "Review and manually edit the agent-generated output to refine the content."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-writing",
+      "skill-llm",
+      "skill-wiki",
+      "skill-git",
+      "skill-knowledge"
+    ],
+    "prerequisites": [
+      "Basic Git commands (clone, push, pull).",
+      "Familiarity with markdown syntax.",
+      "Access to a GitHub/GitLab/Bitbucket environment."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "id": "course-free",
+    "toolSlug": "free",
+    "title": "Master Free",
+    "objectives": [
+      "Set up your first job search profile in Free.",
+      "Run a mock interview session with the AI.",
+      "Receive and review personalized coaching feedback."
+    ],
+    "modules": [
+      {
+        "title": "Getting Started & Profile Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Sign up to Free using your professional email.",
+          "Input your resume and desired job role into the profile builder."
+        ]
+      },
+      {
+        "title": "Running a Mock Interview",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the 'Interview Practice' tab.",
+          "Select a role matching your profile and start the AI interview session."
+        ]
+      },
+      {
+        "title": "Reviewing Coaching Insights",
+        "estMinutes": 10,
+        "steps": [
+          "Access the session transcript and the 'Feedback' summary.",
+          "Identify one specific area (e.g., STAR method use) to improve next time."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-job search",
+      "skill-career coaching",
+      "skill-ai agent",
+      "skill-interview practice"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T09:57:38.618Z"
   }
 ]

@@ -19264,5 +19264,51 @@
       "agents"
     ],
     "discoveredAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "slug": "foliowiki",
+    "name": "FolioWiki",
+    "category": "writing",
+    "sourceCategory": "LLMs & Chatbots",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "An LLM wiki built in Git with real-time editing and agent support.",
+    "audience": "Developers & Knowledge Workers",
+    "dev": "evergreen-it-dev",
+    "year": 2026,
+    "website": "https://github.com/evergreen-it-dev/folio",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "llm",
+      "wiki",
+      "git",
+      "knowledge"
+    ],
+    "discoveredAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "slug": "free",
+    "name": "Free",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "free",
+    "level": "beginner",
+    "blurb": "An AI agent to help users find jobs, practice interviews, and receive coaching.",
+    "audience": "job seekers",
+    "dev": "",
+    "year": 2026,
+    "website": "https://prepin.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "job search",
+      "career coaching",
+      "ai agent",
+      "interview practice"
+    ],
+    "discoveredAt": "2026-12-10T09:57:38.618Z"
   }
 ]
