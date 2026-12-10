@@ -49106,5 +49106,591 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "course-pgveil",
+    "toolSlug": "pgveil",
+    "title": "Master Pgveil",
+    "objectives": [
+      "Execute cross-engine masking via Pgveil CLI",
+      "Implement precise data subsetting filters",
+      "Integrate Pgveil masking into CI/CD pipelines"
+    ],
+    "modules": [
+      {
+        "title": "Cross-Engine Masking Deployment",
+        "estMinutes": 15,
+        "steps": [
+          "Configure a Pgveil profile targeting PostgreSQL and Snowflake simultaneously.",
+          "Run `pgveil apply --profile <name>` against the connected environments."
+        ]
+      },
+      {
+        "title": "Advanced Subsetting Logic",
+        "estMinutes": 20,
+        "steps": [
+          "Define a complex filtering predicate (e.g., `department='Sales' AND region='EMEA'`).",
+          "Apply the subsetting filter using the `--filter` flag during execution."
+        ]
+      },
+      {
+        "title": "Pipeline Integration & Validation",
+        "estMinutes": 10,
+        "steps": [
+          "Wrap the Pgveil command in a shell script for automated execution.",
+          "Use Pgveil's output manifest to assert successful masking/subsetting within a CI job."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-data",
+      "skill-db",
+      "skill-masking",
+      "skill-subsetting",
+      "skill-cli"
+    ],
+    "prerequisites": [
+      "Working knowledge of SQL/Database architecture",
+      "Familiarity with CLI tools and shell scripting (Bash/Zsh)",
+      "Active Pgveil installation and configuration files"
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-partite-mesh",
+    "toolSlug": "partite-mesh",
+    "title": "Master Partite Mesh",
+    "objectives": [
+      "Deploy a Partite agent using the CLI",
+      "Configure state persistence in the agent definition",
+      "Monitor agent execution via the provided dashboard endpoint"
+    ],
+    "modules": [
+      {
+        "title": "CLI Deployment Workflow",
+        "estMinutes": 15,
+        "steps": [
+          "Initialize a new agent project: `partite init my-task`",
+          "Define the main executable logic in `main.go`",
+          "Deploy the agent instance: `partite deploy --config=config.yaml`"
+        ]
+      },
+      {
+        "title": "State Persistence Configuration",
+        "estMinutes": 20,
+        "steps": [
+          "Update `config.yaml` to specify a persistent backend (e.g., PostgreSQL connection string)",
+          "Add state loading/saving hooks within the agent's lifecycle function",
+          "Run the agent locally to verify state recovery after termination"
+        ]
+      },
+      {
+        "title": "Runtime Monitoring and Logging",
+        "estMinutes": 15,
+        "steps": [
+          "Start the agent in a detached mode: `partite run --detached`",
+          "Access the agent's metrics endpoint (default: :8080/metrics)",
+          "Use `curl` or a browser to inspect the real-time execution log endpoint"
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-go",
+      "skill-platform"
+    ],
+    "prerequisites": [
+      "Basic proficiency in Go",
+      "Familiarity with Go module dependency management",
+      "Docker installed (for environment setup)"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-agentic-ai-based-hpc-simulation-platform",
+    "toolSlug": "agentic-ai-based-hpc-simulation-platform",
+    "title": "Master Agentic AI based HPC simulation platform",
+    "objectives": [
+      "Configure distributed agent workflows across multi-node HPC clusters.",
+      "Implement dynamic resource allocation using platform native APIs.",
+      "Analyze converged simulation results using built-in agent monitoring tools."
+    ],
+    "modules": [
+      {
+        "title": "Cluster Provisioning & Agent Deployment",
+        "estMinutes": 20,
+        "steps": [
+          "Authenticate to Slurm/PBS scheduler via platform CLI.",
+          "Define and submit a multi-node job script referencing required agent images.",
+          "Verify agent handshake status across the target compute nodes."
+        ]
+      },
+      {
+        "title": "Dynamic Resource Orchestration",
+        "estMinutes": 35,
+        "steps": [
+          "Examine the platform's resource negotiation API documentation.",
+          "Modify the agent configuration to implement adaptive checkpointing based on predicted memory load.",
+          "Test dynamic scaling by simulating a load spike and confirming auto-scaling event."
+        ]
+      },
+      {
+        "title": "Advanced Result Analysis & Debugging",
+        "estMinutes": 25,
+        "steps": [
+          "Access the centralized simulation telemetry dashboard for the run ID.",
+          "Use the platform's introspection tool to trace inter-agent communication latency.",
+          "Export convergence metrics directly to Parquet format via the CLI output hook."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-hpc",
+      "skill-simulation",
+      "skill-agentic",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with HPC job schedulers (Slurm/PBS).",
+      "Proficiency in Python scripting for API interaction.",
+      "Understanding of distributed computing paradigms."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-google-ai-ultra-pilot-for-third-party-coding-agents",
+    "toolSlug": "google-ai-ultra-pilot-for-third-party-coding-agents",
+    "title": "Master Google AI Ultra pilot for third-party coding agents",
+    "objectives": [
+      "Integrate a third-party agent with Google AI Ultra API endpoints.",
+      "Configure specific Ultra model parameters for complex code generation tasks.",
+      "Benchmark agent performance using Google AI Ultra against established baselines."
+    ],
+    "modules": [
+      {
+        "title": "API Key & Auth Setup for Ultra",
+        "estMinutes": 15,
+        "steps": [
+          "Obtain and secure the Google AI Ultra API key from the pilot portal.",
+          "Implement OAuth/API key credential handling within your agent's configuration file."
+        ]
+      },
+      {
+        "title": "Ultra Prompt Engineering for Code",
+        "estMinutes": 30,
+        "steps": [
+          "Test a complex system design prompt against the Ultra endpoint.",
+          "Tune temperature and top_p parameters to balance creativity vs. deterministic code output."
+        ]
+      },
+      {
+        "title": "Evaluation & Integration Testing",
+        "estMinutes": 45,
+        "steps": [
+          "Execute the agent on a predefined, complex coding challenge (e.g., multi-file refactor).",
+          "Log latency and correctness metrics against the pilot's benchmarking schema."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-coding",
+      "skill-agents",
+      "skill-google",
+      "skill-ai-ultra"
+    ],
+    "prerequisites": [
+      "Familiarity with REST API integration.",
+      "Working knowledge of agent frameworks (e.g., LangChain, AutoGen).",
+      "Access approval for the Google AI Ultra pilot program."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-boxcop",
+    "toolSlug": "boxcop",
+    "title": "Master BoxCop",
+    "objectives": [
+      "Integrate BoxCop into a local macOS development environment.",
+      "Configure specific coding rulesets within BoxCop.",
+      "Run BoxCop against a targeted code module to identify violations."
+    ],
+    "modules": [
+      {
+        "title": "Installation and Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Clone the BoxCop repository using Git onto your macOS machine.",
+          "Install necessary dependencies (e.g., via Homebrew or pip) as per the README.",
+          "Execute the initial setup script: `./setup.sh`"
+        ]
+      },
+      {
+        "title": "Rule Configuration",
+        "estMinutes": 20,
+        "steps": [
+          "Locate the `config.yaml` file within the BoxCop directory.",
+          "Edit the `rules` section to enable a specific linting standard (e.g., 'security_best_practices').",
+          "Validate the configuration using `boxcop config validate`"
+        ]
+      },
+      {
+        "title": "Execution and Review",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to your project root and execute the scan: `boxcop scan --path ./src`",
+          "Analyze the generated report in the terminal output or saved JSON file.",
+          "Fix one identified violation in your sample code and re-run the scan to confirm resolution."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-macos",
+      "skill-ai",
+      "skill-coding",
+      "skill-guardrails"
+    ],
+    "prerequisites": [
+      "Familiarity with the macOS command line (Terminal).",
+      "Basic Git proficiency (cloning/navigating).",
+      "Intermediate understanding of modern coding practices (e.g., Python/JS structure)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-shmem",
+    "toolSlug": "shmem",
+    "title": "Master Shmem",
+    "objectives": [
+      "Initialize and share a Shmem context between two Python agents.",
+      "Read and atomically update shared state within the context.",
+      "Properly clean up the Shmem context upon completion."
+    ],
+    "modules": [
+      {
+        "title": "Basic Context Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Run `shmem init --name my_context` in the terminal.",
+          "In Agent A, call `shmem connect --name my_context` to gain a handle.",
+          "Verify connection status using `shmem status my_context`."
+        ]
+      },
+      {
+        "title": "Read/Write Operations",
+        "estMinutes": 15,
+        "steps": [
+          "Agent A writes a dictionary: `shmem put my_context data {'task': 1}`.",
+          "Agent B reads the data: `shmem get my_context data` to retrieve the state.",
+          "Use `shmem update my_context counter +1` to perform an atomic increment."
+        ]
+      },
+      {
+        "title": "Context Lifecycle Management",
+        "estMinutes": 5,
+        "steps": [
+          "After both agents complete their work, execute `shmem destroy my_context` in one terminal.",
+          "Attempt to connect to the destroyed context to confirm failure.",
+          "Document cleanup procedure for automated agent shutdowns."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-coding",
+      "skill-memory",
+      "skill-agents",
+      "skill-open-source"
+    ],
+    "prerequisites": [
+      "Familiarity with Python scripting.",
+      "Basic understanding of inter-process communication (IPC) concepts.",
+      "Installation of the Shmem CLI tool (`pip install shmem`)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+    "toolSlug": "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+    "title": "Master Mogmux, a 6-up Zellij grid for AI coding agents",
+    "objectives": [
+      "Configure Mogmux for multi-agent task orchestration",
+      "Implement file synchronization within the 6-up grid structure",
+      "Debug inter-agent communication using Zellij logging"
+    ],
+    "modules": [
+      {
+        "title": "Setting up the Agent Grid",
+        "estMinutes": 15,
+        "steps": [
+          "Run `mogmux setup --agents 6` in your project root.",
+          "Verify all six panes are initialized and assign roles (e.g., 'Planner', 'Coder_A', 'Tester')."
+        ]
+      },
+      {
+        "title": "Shared State Management",
+        "estMinutes": 20,
+        "steps": [
+          "Mount the project directory to all six Zellij panes using Mogmux's sync feature.",
+          "Test state sharing by having one pane modify a shared `state.json` and observing the change in another."
+        ]
+      },
+      {
+        "title": "Debugging Agent Flow",
+        "estMinutes": 15,
+        "steps": [
+          "Enable detailed logging for the 'Planner' agent via `mogmux config set planner.log_level DEBUG`.",
+          "Trigger a loop and use `zellij log tail` within the Mogmux context to track inter-pane command execution."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-zellij",
+      "skill-coding",
+      "skill-ai",
+      "skill-grid"
+    ],
+    "prerequisites": [
+      "Familiarity with Zellij basics (pane splitting, attachment)",
+      "Basic understanding of multi-agent system workflows"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-trendrepo",
+    "toolSlug": "trendrepo",
+    "title": "Master TrendRepo",
+    "objectives": [
+      "Set up a custom repository tracking dashboard in TrendRepo.",
+      "Filter velocity data by specific AI agent skill tags (e.g., 'GPT-4', 'Llama').",
+      "Export a comparative velocity report between two tracked repositories."
+    ],
+    "modules": [
+      {
+        "title": "Configuring Repo Tracking",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to 'Repository Integrations' and input a GitHub URL.",
+          "Select desired velocity metrics (Commits/Week, PRs/Day) during setup."
+        ]
+      },
+      {
+        "title": "Filtering by AI Agent Skills",
+        "estMinutes": 15,
+        "steps": [
+          "Open the 'Skills Velocity' view and apply a tag filter for 'Llama'.",
+          "Adjust the time slider to compare weekly vs. bi-weekly agent skill adoption."
+        ]
+      },
+      {
+        "title": "Generating Comparative Reports",
+        "estMinutes": 12,
+        "steps": [
+          "Select two monitored repos on the main dashboard.",
+          "Use the 'Compare Velocity' tool and export the resulting CSV to Google Sheets."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-data",
+      "skill-github",
+      "skill-ai agents",
+      "skill-velocity",
+      "skill-repos"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-ai-sdk-app-toolkit",
+    "toolSlug": "ai-sdk-app-toolkit",
+    "title": "Master AI-SDK-App-Toolkit",
+    "objectives": [
+      "Initialize a new provider-agnostic AI app project using the SDK.",
+      "Implement a core agent function using a configured AI provider.",
+      "Swap the underlying AI provider (e.g., OpenAI to Anthropic) without code refactoring."
+    ],
+    "modules": [
+      {
+        "title": "Project Setup and Initialization",
+        "estMinutes": 15,
+        "steps": [
+          "Run `npx ai-sdk init --template basic-agent` in your workspace.",
+          "Configure the initial provider API key in the `.env` file as per documentation.",
+          "Verify the `AIApp` class is correctly instantiated in `index.ts`."
+        ]
+      },
+      {
+        "title": "Building a Provider-Agnostic Agent",
+        "estMinutes": 25,
+        "steps": [
+          "Define an agent task (e.g., summarization) using the SDK's abstract `AgentTask` interface.",
+          "Call the agent via `await app.run(task)` within your main handler.",
+          "Inspect the returned `AIResponse` object structure to confirm data consistency across providers."
+        ]
+      },
+      {
+        "title": "Provider Switching Demonstration",
+        "estMinutes": 20,
+        "steps": [
+          "Modify the configuration file to switch the active provider from OpenAI to Anthropic.",
+          "Re-run the exact same agent execution code from Module 2.",
+          "Confirm the output content and execution time remain functionally equivalent despite the provider change."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-typescript",
+      "skill-ai",
+      "skill-sdk",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Basic TypeScript knowledge (ES2020+)",
+      "Familiarity with Node.js/NPM",
+      "An active API key for at least one major AI provider (e.g., OpenAI)"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-tanstack-ai-toolkit",
+    "toolSlug": "tanstack-ai-toolkit",
+    "title": "Master TanStack-AI-Toolkit",
+    "objectives": [
+      "Implement a basic streaming chat interface using TanStack-AI-Toolkit.",
+      "Configure a simple AI agent with tool calling capabilities.",
+      "Integrate multimodal input (e.g., image analysis) into a chat flow."
+    ],
+    "modules": [
+      {
+        "title": "Streaming Chat Setup",
+        "estMinutes": 20,
+        "steps": [
+          "Initialize a React component using the toolkit's `useChat` hook.",
+          "Connect the hook to a configured OpenAI/Anthropic API endpoint.",
+          "Verify real-time message rendering during AI response streaming."
+        ]
+      },
+      {
+        "title": "Agent Tooling & Execution",
+        "estMinutes": 25,
+        "steps": [
+          "Define a local TypeScript function (e.g., `getCurrentWeather`) as a tool.",
+          "Pass the tool definitions to the `createAgent` function.",
+          "Test the agent by prompting it to use the defined external tool."
+        ]
+      },
+      {
+        "title": "Multimodal Integration",
+        "estMinutes": 30,
+        "steps": [
+          "Modify the chat input to accept a File/Blob object alongside text.",
+          "Pass the structured multimodal input to the toolkit's message payload.",
+          "Test the end-to-end flow: User uploads image -> Agent analyzes image content."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-typescript",
+      "skill-ai",
+      "skill-chat",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Familiarity with TypeScript and React hooks.",
+      "Basic understanding of asynchronous programming (Promises/async/await).",
+      "An active API key for a compatible LLM (e.g., OpenAI)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "course-ai-sdk-typescript-toolkit",
+    "toolSlug": "ai-sdk-typescript-toolkit",
+    "title": "Master AI-SDK-TypeScript-Toolkit",
+    "objectives": [
+      "Integrate a mock AI provider into the toolkit structure.",
+      "Implement a basic agent loop using the SDK's state management.",
+      "Execute a multi-step workflow utilizing provider-agnostic methods."
+    ],
+    "modules": [
+      {
+        "title": "Provider Abstraction Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Install the AI-SDK-TypeScript-Toolkit package.",
+          "Define a concrete `MockProvider` class conforming to the required interface.",
+          "Register the `MockProvider` instance in the toolkit configuration."
+        ]
+      },
+      {
+        "title": "Basic Agent Loop",
+        "estMinutes": 20,
+        "steps": [
+          "Instantiate an `Agent` using the configured provider.",
+          "Call `agent.processInput(prompt)` to trigger the first step.",
+          "Log the resulting `AgentState` object to verify execution."
+        ]
+      },
+      {
+        "title": "Workflow Chaining",
+        "estMinutes": 25,
+        "steps": [
+          "Define a sequence of tool calls (e.g., 'Search' -> 'Summarize').",
+          "Pass this sequence to `agent.executeWorkflow(stepsArray)`.",
+          "Assert the final output correctly reflects the chained operations."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-typescript",
+      "skill-ai",
+      "skill-sdk",
+      "skill-agents"
+    ],
+    "prerequisites": [
+      "Intermediate TypeScript knowledge (interfaces, async/await)",
+      "Familiarity with Node.js module resolution"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-10T00:08:08.320Z"
   }
 ]

@@ -271,7 +271,14 @@
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
       "uikitstech",
       "coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
-      "run-time-cost-enforcement-for-ai-coding-agents"
+      "run-time-cost-enforcement-for-ai-coding-agents",
+      "google-ai-ultra-pilot-for-third-party-coding-agents",
+      "boxcop",
+      "shmem",
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "ai-sdk-app-toolkit",
+      "tanstack-ai-toolkit",
+      "ai-sdk-typescript-toolkit"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -540,7 +547,14 @@
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
       "course-uikitstech",
       "course-coregold-usdt-vcc-bringing-usdt-into-everyday-life-apple-pay",
-      "course-run-time-cost-enforcement-for-ai-coding-agents"
+      "course-run-time-cost-enforcement-for-ai-coding-agents",
+      "course-google-ai-ultra-pilot-for-third-party-coding-agents",
+      "course-boxcop",
+      "course-shmem",
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "course-ai-sdk-app-toolkit",
+      "course-tanstack-ai-toolkit",
+      "course-ai-sdk-typescript-toolkit"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -636,11 +650,15 @@
     "level": "intermediate",
     "toolsTeaching": [
       "ablo-make-your-ai-app-multiplayer",
-      "launch-hn-vendo-yc-s26"
+      "launch-hn-vendo-yc-s26",
+      "ai-sdk-app-toolkit",
+      "ai-sdk-typescript-toolkit"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
-      "course-launch-hn-vendo-yc-s26"
+      "course-launch-hn-vendo-yc-s26",
+      "course-ai-sdk-app-toolkit",
+      "course-ai-sdk-typescript-toolkit"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -758,7 +776,8 @@
       "velorn",
       "dolton",
       "visualci",
-      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "shmem"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -869,7 +888,8 @@
       "course-velorn",
       "course-dolton",
       "course-visualci",
-      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "course-shmem"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1565,7 +1585,9 @@
       "hermes-ai-agent-by-nous-research",
       "perks-reminder",
       "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
-      "zerog-agy-toolkit"
+      "zerog-agy-toolkit",
+      "partite-mesh",
+      "agentic-ai-based-hpc-simulation-platform"
     ],
     "courses": [
       "course-headless-tools",
@@ -2006,7 +2028,9 @@
       "course-hermes-ai-agent-by-nous-research",
       "course-perks-reminder",
       "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
-      "course-zerog-agy-toolkit"
+      "course-zerog-agy-toolkit",
+      "course-partite-mesh",
+      "course-agentic-ai-based-hpc-simulation-platform"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2244,7 +2268,8 @@
       "droidpath",
       "wazza-os",
       "kavanah",
-      "comemor"
+      "comemor",
+      "trendrepo"
     ],
     "courses": [
       "course-headless-tools",
@@ -2460,7 +2485,8 @@
       "course-droidpath",
       "course-wazza-os",
       "course-kavanah",
-      "course-comemor"
+      "course-comemor",
+      "course-trendrepo"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2719,7 +2745,11 @@
       "mistral-vibe-the-coding-agent-for-chonky-codebases",
       "uikitstech",
       "run-time-cost-enforcement-for-ai-coding-agents",
-      "comemor"
+      "comemor",
+      "google-ai-ultra-pilot-for-third-party-coding-agents",
+      "boxcop",
+      "shmem",
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2752,7 +2782,11 @@
       "course-mistral-vibe-the-coding-agent-for-chonky-codebases",
       "course-uikitstech",
       "course-run-time-cost-enforcement-for-ai-coding-agents",
-      "course-comemor"
+      "course-comemor",
+      "course-google-ai-ultra-pilot-for-third-party-coding-agents",
+      "course-boxcop",
+      "course-shmem",
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4434,7 +4468,12 @@
       "trotta-mail-secure-email-inboxes-for-ai-agents",
       "dolton",
       "aice-x",
-      "autonomous-software-agency"
+      "autonomous-software-agency",
+      "google-ai-ultra-pilot-for-third-party-coding-agents",
+      "shmem",
+      "ai-sdk-app-toolkit",
+      "tanstack-ai-toolkit",
+      "ai-sdk-typescript-toolkit"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4517,7 +4556,12 @@
       "course-trotta-mail-secure-email-inboxes-for-ai-agents",
       "course-dolton",
       "course-aice-x",
-      "course-autonomous-software-agency"
+      "course-autonomous-software-agency",
+      "course-google-ai-ultra-pilot-for-third-party-coding-agents",
+      "course-shmem",
+      "course-ai-sdk-app-toolkit",
+      "course-tanstack-ai-toolkit",
+      "course-ai-sdk-typescript-toolkit"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4907,7 +4951,9 @@
       "dashprompts",
       "open-source-ai-tools-for-extracting-urls",
       "regentis",
-      "kineviz-ai-powered-link-analysis-for-investigations"
+      "kineviz-ai-powered-link-analysis-for-investigations",
+      "pgveil",
+      "trendrepo"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -4982,7 +5028,9 @@
       "course-dashprompts",
       "course-open-source-ai-tools-for-extracting-urls",
       "course-regentis",
-      "course-kineviz-ai-powered-link-analysis-for-investigations"
+      "course-kineviz-ai-powered-link-analysis-for-investigations",
+      "course-pgveil",
+      "course-trendrepo"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5028,7 +5076,8 @@
       "openwants",
       "nihil",
       "intrusiveai",
-      "nvidia-omniverse-create"
+      "nvidia-omniverse-create",
+      "agentic-ai-based-hpc-simulation-platform"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -5041,7 +5090,8 @@
       "course-openwants",
       "course-nihil",
       "course-intrusiveai",
-      "course-nvidia-omniverse-create"
+      "course-nvidia-omniverse-create",
+      "course-agentic-ai-based-hpc-simulation-platform"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5525,7 +5575,13 @@
       "ooz",
       "shatale",
       "corepage",
-      "perks-reminder"
+      "perks-reminder",
+      "agentic-ai-based-hpc-simulation-platform",
+      "boxcop",
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "ai-sdk-app-toolkit",
+      "tanstack-ai-toolkit",
+      "ai-sdk-typescript-toolkit"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5642,7 +5698,13 @@
       "course-ooz",
       "course-shatale",
       "course-corepage",
-      "course-perks-reminder"
+      "course-perks-reminder",
+      "course-agentic-ai-based-hpc-simulation-platform",
+      "course-boxcop",
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "course-ai-sdk-app-toolkit",
+      "course-tanstack-ai-toolkit",
+      "course-ai-sdk-typescript-toolkit"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5768,7 +5830,8 @@
       "agent-drift-detection-for-organizations",
       "ooz",
       "shatale",
-      "perks-reminder"
+      "perks-reminder",
+      "partite-mesh"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5826,7 +5889,8 @@
       "course-agent-drift-detection-for-organizations",
       "course-ooz",
       "course-shatale",
-      "course-perks-reminder"
+      "course-perks-reminder",
+      "course-partite-mesh"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6778,7 +6842,8 @@
       "turbotap",
       "pepper",
       "run-time-cost-enforcement-for-ai-coding-agents",
-      "perks-reminder"
+      "perks-reminder",
+      "pgveil"
     ],
     "courses": [
       "course-devx",
@@ -6813,7 +6878,8 @@
       "course-turbotap",
       "course-pepper",
       "course-run-time-cost-enforcement-for-ai-coding-agents",
-      "course-perks-reminder"
+      "course-perks-reminder",
+      "course-pgveil"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7373,7 +7439,8 @@
       "openappa-deterministic-guardrails-that-dont-break-agents",
       "pbi-guard",
       "agentledger",
-      "laya-guard"
+      "laya-guard",
+      "boxcop"
     ],
     "courses": [
       "course-agentseed",
@@ -7388,7 +7455,8 @@
       "course-openappa-deterministic-guardrails-that-dont-break-agents",
       "course-pbi-guard",
       "course-agentledger",
-      "course-laya-guard"
+      "course-laya-guard",
+      "course-boxcop"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7502,7 +7570,8 @@
       "vmpal",
       "github",
       "ippon",
-      "macotron"
+      "macotron",
+      "boxcop"
     ],
     "courses": [
       "course-ta",
@@ -7515,7 +7584,8 @@
       "course-vmpal",
       "course-github",
       "course-ippon",
-      "course-macotron"
+      "course-macotron",
+      "course-boxcop"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7831,14 +7901,16 @@
       "google-seo-mcp",
       "cc-is-an-ai-agent-for-families-and-groups",
       "gemini-4-argon-is-now-available-for-developers",
-      "google-one-tools"
+      "google-one-tools",
+      "google-ai-ultra-pilot-for-third-party-coding-agents"
     ],
     "courses": [
       "course-gemini-omni-11-flash",
       "course-google-seo-mcp",
       "course-cc-is-an-ai-agent-for-families-and-groups",
       "course-gemini-4-argon-is-now-available-for-developers",
-      "course-google-one-tools"
+      "course-google-one-tools",
+      "course-google-ai-ultra-pilot-for-third-party-coding-agents"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -9251,7 +9323,8 @@
       "ihmt",
       "recall",
       "lalabase",
-      "perks-reminder"
+      "perks-reminder",
+      "shmem"
     ],
     "courses": [
       "course-itsuki",
@@ -9275,7 +9348,8 @@
       "course-ihmt",
       "course-recall",
       "course-lalabase",
-      "course-perks-reminder"
+      "course-perks-reminder",
+      "course-shmem"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -11861,7 +11935,8 @@
       "reflektor",
       "merget",
       "claude-code-token-accounting-statement",
-      "akshauhini"
+      "akshauhini",
+      "trendrepo"
     ],
     "courses": [
       "course-memcode-launches-github-code-review",
@@ -11872,7 +11947,8 @@
       "course-reflektor",
       "course-merget",
       "course-claude-code-token-accounting-statement",
-      "course-akshauhini"
+      "course-akshauhini",
+      "course-trendrepo"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -15757,12 +15833,18 @@
     "toolsTeaching": [
       "mastra-agent-factory",
       "nola",
-      "chloe-is-a-typescript-ai-agent"
+      "chloe-is-a-typescript-ai-agent",
+      "ai-sdk-app-toolkit",
+      "tanstack-ai-toolkit",
+      "ai-sdk-typescript-toolkit"
     ],
     "courses": [
       "course-mastra-agent-factory",
       "course-nola",
-      "course-chloe-is-a-typescript-ai-agent"
+      "course-chloe-is-a-typescript-ai-agent",
+      "course-ai-sdk-app-toolkit",
+      "course-tanstack-ai-toolkit",
+      "course-ai-sdk-typescript-toolkit"
     ],
     "updatedAt": "2026-09-08T23:40:07.345Z"
   },
@@ -23960,11 +24042,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "muselite",
-      "pepper"
+      "pepper",
+      "tanstack-ai-toolkit"
     ],
     "courses": [
       "course-muselite",
-      "course-pepper"
+      "course-pepper",
+      "course-tanstack-ai-toolkit"
     ],
     "updatedAt": "2026-10-08T06:11:53.861Z"
   },
@@ -24882,13 +24966,15 @@
       "e2e",
       "billet",
       "ultracite-linter-and-formatter-for-agentic-development",
-      "padarai"
+      "padarai",
+      "agentic-ai-based-hpc-simulation-platform"
     ],
     "courses": [
       "course-e2e",
       "course-billet",
       "course-ultracite-linter-and-formatter-for-agentic-development",
-      "course-padarai"
+      "course-padarai",
+      "course-agentic-ai-based-hpc-simulation-platform"
     ],
     "updatedAt": "2026-10-12T19:05:40.043Z"
   },
@@ -26752,10 +26838,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "neui"
+      "neui",
+      "partite-mesh"
     ],
     "courses": [
-      "course-neui"
+      "course-neui",
+      "course-partite-mesh"
     ],
     "updatedAt": "2026-11-26T19:03:52.534Z"
   },
@@ -27488,10 +27576,12 @@
     "domain": "design",
     "level": "intermediate",
     "toolsTeaching": [
-      "topaz-mask-ai"
+      "topaz-mask-ai",
+      "pgveil"
     ],
     "courses": [
-      "course-topaz-mask-ai"
+      "course-topaz-mask-ai",
+      "course-pgveil"
     ],
     "updatedAt": "2026-12-01T10:11:02.813Z"
   },
@@ -28601,5 +28691,122 @@
       "course-zerog-agy-toolkit"
     ],
     "updatedAt": "2026-12-09T06:09:39.021Z"
+  },
+  {
+    "id": "skill-db",
+    "name": "db",
+    "domain": "data",
+    "level": "advanced",
+    "toolsTeaching": [
+      "pgveil"
+    ],
+    "courses": [
+      "course-pgveil"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-subsetting",
+    "name": "subsetting",
+    "domain": "data",
+    "level": "advanced",
+    "toolsTeaching": [
+      "pgveil"
+    ],
+    "courses": [
+      "course-pgveil"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-platform",
+    "name": "platform",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "partite-mesh"
+    ],
+    "courses": [
+      "course-partite-mesh"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-hpc",
+    "name": "hpc",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "agentic-ai-based-hpc-simulation-platform"
+    ],
+    "courses": [
+      "course-agentic-ai-based-hpc-simulation-platform"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-ai-ultra",
+    "name": "ai ultra",
+    "domain": "code",
+    "level": "advanced",
+    "toolsTeaching": [
+      "google-ai-ultra-pilot-for-third-party-coding-agents"
+    ],
+    "courses": [
+      "course-google-ai-ultra-pilot-for-third-party-coding-agents"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-zellij",
+    "name": "zellij",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+    ],
+    "courses": [
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-grid",
+    "name": "grid",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+    ],
+    "courses": [
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-velocity",
+    "name": "velocity",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "trendrepo"
+    ],
+    "courses": [
+      "course-trendrepo"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
+  },
+  {
+    "id": "skill-repos",
+    "name": "repos",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "trendrepo"
+    ],
+    "courses": [
+      "course-trendrepo"
+    ],
+    "updatedAt": "2026-12-10T00:08:08.320Z"
   }
 ]
