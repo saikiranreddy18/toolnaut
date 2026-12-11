@@ -989,7 +989,8 @@
       "on1-nonoir-2026",
       "visualci",
       "corepage",
-      "elixicad"
+      "elixicad",
+      "uncensored-ai-generation"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1074,7 +1075,8 @@
       "course-on1-nonoir-2026",
       "course-visualci",
       "course-corepage",
-      "course-elixicad"
+      "course-elixicad",
+      "course-uncensored-ai-generation"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3164,7 +3166,8 @@
       "clip-cutter-ai",
       "vegas-pro-edition",
       "ai-video-generator",
-      "velorn"
+      "velorn",
+      "uncensored-ai-generation"
     ],
     "courses": [
       "course-canvasformusic",
@@ -3186,7 +3189,8 @@
       "course-clip-cutter-ai",
       "course-vegas-pro-edition",
       "course-ai-video-generator",
-      "course-velorn"
+      "course-velorn",
+      "course-uncensored-ai-generation"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5622,7 +5626,8 @@
       "ai-sdk-typescript-toolkit",
       "merrai",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
-      "kicad-pilot"
+      "kicad-pilot",
+      "uncensored-ai-generation"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5748,7 +5753,8 @@
       "course-ai-sdk-typescript-toolkit",
       "course-merrai",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
-      "course-kicad-pilot"
+      "course-kicad-pilot",
+      "course-uncensored-ai-generation"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -26208,11 +26214,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "deepai-for-fake-pc",
-      "lightroom-for-windows-and-macos"
+      "lightroom-for-windows-and-macos",
+      "uncensored-ai-generation"
     ],
     "courses": [
       "course-deepai-for-fake-pc",
-      "course-lightroom-for-windows-and-macos"
+      "course-lightroom-for-windows-and-macos",
+      "course-uncensored-ai-generation"
     ],
     "updatedAt": "2026-11-21T16:48:37.439Z"
   },
@@ -27436,10 +27444,12 @@
     "domain": "design",
     "level": "intermediate",
     "toolsTeaching": [
-      "ai-video-generator"
+      "ai-video-generator",
+      "uncensored-ai-generation"
     ],
     "courses": [
-      "course-ai-video-generator"
+      "course-ai-video-generator",
+      "course-uncensored-ai-generation"
     ],
     "updatedAt": "2026-11-30T02:57:29.184Z"
   },

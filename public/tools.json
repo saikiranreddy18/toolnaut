@@ -19494,5 +19494,28 @@
       "ai"
     ],
     "discoveredAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "slug": "uncensored-ai-generation",
+    "name": "Uncensored-AI-Generation",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "free",
+    "pricing": "Free to use",
+    "level": "intermediate",
+    "blurb": "Generates uncensored images and videos using an AI tool.",
+    "audience": "Creative users",
+    "dev": "LightningTruss",
+    "year": 2026,
+    "website": "https://github.com/LightningTruss/Uncensored-AI-Generation",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "uncensored",
+      "image",
+      "video",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-11T11:09:56.003Z"
   }
 ]

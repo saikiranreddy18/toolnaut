@@ -50220,5 +50220,56 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-uncensored-ai-generation",
+    "toolSlug": "uncensored-ai-generation",
+    "title": "Master Uncensored-AI-Generation",
+    "objectives": [
+      "Master prompt engineering for specific, unrestricted outputs.",
+      "Configure advanced generation parameters (e.g., aspect ratio, seed).",
+      "Implement batch processing for consistent high-volume content creation."
+    ],
+    "modules": [
+      {
+        "title": "Advanced Prompting for Edge Cases",
+        "estMinutes": 15,
+        "steps": [
+          "Use negative prompting to refine exclusions precisely.",
+          "Employ layered, descriptive prompts rather than single keywords.",
+          "Iterate prompts by adding contextual modifiers (e.g., 'cinematic lighting', 'hyper-detailed')."
+        ]
+      },
+      {
+        "title": "Parameter Tuning for Consistency",
+        "estMinutes": 10,
+        "steps": [
+          "Lock the seed value for exact replication of successful generations.",
+          "Adjust CFG scale between 7-12 to balance prompt adherence vs. creativity.",
+          "Set aspect ratio (e.g., 16:9 or 1:1) before running any test generations."
+        ]
+      },
+      {
+        "title": "Automating Content Pipelines",
+        "estMinutes": 20,
+        "steps": [
+          "Export a list of 50-100 refined prompts to a text file (.txt).",
+          "Utilize the tool's batch API or CLI function to process the file.",
+          "Implement file naming conventions using prompt snippets and a sequential counter."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-uncensored",
+      "skill-image",
+      "skill-video",
+      "skill-ai"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T11:09:56.003Z"
   }
 ]
