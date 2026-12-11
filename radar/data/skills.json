@@ -278,7 +278,10 @@
       "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "ai-sdk-app-toolkit",
       "tanstack-ai-toolkit",
-      "ai-sdk-typescript-toolkit"
+      "ai-sdk-typescript-toolkit",
+      "goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "pi-agent-rust",
+      "kicad-pilot"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -554,7 +557,10 @@
       "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "course-ai-sdk-app-toolkit",
       "course-tanstack-ai-toolkit",
-      "course-ai-sdk-typescript-toolkit"
+      "course-ai-sdk-typescript-toolkit",
+      "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "course-pi-agent-rust",
+      "course-kicad-pilot"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -777,7 +783,8 @@
       "dolton",
       "visualci",
       "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
-      "shmem"
+      "shmem",
+      "lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -889,7 +896,8 @@
       "course-dolton",
       "course-visualci",
       "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
-      "course-shmem"
+      "course-shmem",
+      "course-lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -980,7 +988,8 @@
       "cyberlink-photodirector-16",
       "on1-nonoir-2026",
       "visualci",
-      "corepage"
+      "corepage",
+      "elixicad"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1064,7 +1073,8 @@
       "course-cyberlink-photodirector-16",
       "course-on1-nonoir-2026",
       "course-visualci",
-      "course-corepage"
+      "course-corepage",
+      "course-elixicad"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1588,7 +1598,11 @@
       "zerog-agy-toolkit",
       "partite-mesh",
       "agentic-ai-based-hpc-simulation-platform",
-      "free"
+      "free",
+      "merrai",
+      "webrail",
+      "multica-linear-for-humans-and-ai-agents",
+      "lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "courses": [
       "course-headless-tools",
@@ -2032,7 +2046,11 @@
       "course-zerog-agy-toolkit",
       "course-partite-mesh",
       "course-agentic-ai-based-hpc-simulation-platform",
-      "course-free"
+      "course-free",
+      "course-merrai",
+      "course-webrail",
+      "course-multica-linear-for-humans-and-ai-agents",
+      "course-lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2271,7 +2289,8 @@
       "wazza-os",
       "kavanah",
       "comemor",
-      "trendrepo"
+      "trendrepo",
+      "webrail"
     ],
     "courses": [
       "course-headless-tools",
@@ -2488,7 +2507,8 @@
       "course-wazza-os",
       "course-kavanah",
       "course-comemor",
-      "course-trendrepo"
+      "course-trendrepo",
+      "course-webrail"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2617,7 +2637,9 @@
       "dney-guard",
       "scio",
       "hermes-ai-agent-by-nous-research",
-      "foliowiki"
+      "foliowiki",
+      "merrai",
+      "multica-linear-for-humans-and-ai-agents"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2696,7 +2718,9 @@
       "course-dney-guard",
       "course-scio",
       "course-hermes-ai-agent-by-nous-research",
-      "course-foliowiki"
+      "course-foliowiki",
+      "course-merrai",
+      "course-multica-linear-for-humans-and-ai-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2753,7 +2777,9 @@
       "google-ai-ultra-pilot-for-third-party-coding-agents",
       "boxcop",
       "shmem",
-      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+      "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "pi-agent-rust"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2790,7 +2816,9 @@
       "course-google-ai-ultra-pilot-for-third-party-coding-agents",
       "course-boxcop",
       "course-shmem",
-      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents"
+      "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
+      "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "course-pi-agent-rust"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4479,7 +4507,8 @@
       "shmem",
       "ai-sdk-app-toolkit",
       "tanstack-ai-toolkit",
-      "ai-sdk-typescript-toolkit"
+      "ai-sdk-typescript-toolkit",
+      "multica-linear-for-humans-and-ai-agents"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4567,7 +4596,8 @@
       "course-shmem",
       "course-ai-sdk-app-toolkit",
       "course-tanstack-ai-toolkit",
-      "course-ai-sdk-typescript-toolkit"
+      "course-ai-sdk-typescript-toolkit",
+      "course-multica-linear-for-humans-and-ai-agents"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5589,7 +5619,10 @@
       "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "ai-sdk-app-toolkit",
       "tanstack-ai-toolkit",
-      "ai-sdk-typescript-toolkit"
+      "ai-sdk-typescript-toolkit",
+      "merrai",
+      "goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "kicad-pilot"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5712,7 +5745,10 @@
       "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "course-ai-sdk-app-toolkit",
       "course-tanstack-ai-toolkit",
-      "course-ai-sdk-typescript-toolkit"
+      "course-ai-sdk-typescript-toolkit",
+      "course-merrai",
+      "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "course-kicad-pilot"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5839,7 +5875,10 @@
       "ooz",
       "shatale",
       "perks-reminder",
-      "partite-mesh"
+      "partite-mesh",
+      "goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "pi-agent-rust",
+      "lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5898,7 +5937,10 @@
       "course-ooz",
       "course-shatale",
       "course-perks-reminder",
-      "course-partite-mesh"
+      "course-partite-mesh",
+      "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
+      "course-pi-agent-rust",
+      "course-lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6587,7 +6629,8 @@
       "experiments-with-ai",
       "viaduct",
       "llm-skill-to-generate-editable-3d-house-designs",
-      "arkviz"
+      "arkviz",
+      "elixicad"
     ],
     "courses": [
       "course-agents-should-be-durable-not-long-lived",
@@ -6595,7 +6638,8 @@
       "course-experiments-with-ai",
       "course-viaduct",
       "course-llm-skill-to-generate-editable-3d-house-designs",
-      "course-arkviz"
+      "course-arkviz",
+      "course-elixicad"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -6851,7 +6895,8 @@
       "pepper",
       "run-time-cost-enforcement-for-ai-coding-agents",
       "perks-reminder",
-      "pgveil"
+      "pgveil",
+      "pi-agent-rust"
     ],
     "courses": [
       "course-devx",
@@ -6887,7 +6932,8 @@
       "course-pepper",
       "course-run-time-cost-enforcement-for-ai-coding-agents",
       "course-perks-reminder",
-      "course-pgveil"
+      "course-pgveil",
+      "course-pi-agent-rust"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -8624,13 +8670,15 @@
       "puppetflow-a-free-browser-automation-platform",
       "openais-rogue-ai-agents-used-more-sites",
       "benchmarking-coding-agents-perform-on-scraping",
-      "web2md"
+      "web2md",
+      "webrail"
     ],
     "courses": [
       "course-puppetflow-a-free-browser-automation-platform",
       "course-openais-rogue-ai-agents-used-more-sites",
       "course-benchmarking-coding-agents-perform-on-scraping",
-      "course-web2md"
+      "course-web2md",
+      "course-webrail"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -8953,10 +9001,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "grith"
+      "grith",
+      "goshcoder-bring-your-own-agent-and-get-it-supervised"
     ],
     "courses": [
-      "course-grith"
+      "course-grith",
+      "course-goshcoder-bring-your-own-agent-and-get-it-supervised"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -9820,10 +9870,12 @@
     "domain": "design",
     "level": "advanced",
     "toolsTeaching": [
-      "cogram-studio"
+      "cogram-studio",
+      "elixicad"
     ],
     "courses": [
-      "course-cogram-studio"
+      "course-cogram-studio",
+      "course-elixicad"
     ],
     "updatedAt": "2026-08-30T23:53:08.057Z"
   },
@@ -11840,7 +11892,8 @@
       "respawn",
       "moching",
       "tracelanedev",
-      "sikemux"
+      "sikemux",
+      "pi-agent-rust"
     ],
     "courses": [
       "course-soulauth",
@@ -11848,7 +11901,8 @@
       "course-respawn",
       "course-moching",
       "course-tracelanedev",
-      "course-sikemux"
+      "course-sikemux",
+      "course-pi-agent-rust"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -12255,10 +12309,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "end-ai-agent-lock-in-start-conversation-with-one-agent"
+      "end-ai-agent-lock-in-start-conversation-with-one-agent",
+      "merrai"
     ],
     "courses": [
-      "course-end-ai-agent-lock-in-start-conversation-with-one-agent"
+      "course-end-ai-agent-lock-in-start-conversation-with-one-agent",
+      "course-merrai"
     ],
     "updatedAt": "2026-09-02T23:33:29.474Z"
   },
@@ -13752,14 +13808,16 @@
       "made-an-open-source-lego-ai-generator",
       "substance-3d-sampler-win",
       "animama",
-      "nvidia-omniverse-create"
+      "nvidia-omniverse-create",
+      "elixicad"
     ],
     "courses": [
       "course-airuncode",
       "course-made-an-open-source-lego-ai-generator",
       "course-substance-3d-sampler-win",
       "course-animama",
-      "course-nvidia-omniverse-create"
+      "course-nvidia-omniverse-create",
+      "course-elixicad"
     ],
     "updatedAt": "2026-09-04T23:20:31.711Z"
   },
@@ -18030,13 +18088,15 @@
       "spitewareai",
       "ranking-the-most-ai-agent-friendly-tools",
       "the-poteto-frontier-for-ai-agents",
-      "new-term-radar"
+      "new-term-radar",
+      "lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "courses": [
       "course-spitewareai",
       "course-ranking-the-most-ai-agent-friendly-tools",
       "course-the-poteto-frontier-for-ai-agents",
-      "course-new-term-radar"
+      "course-new-term-radar",
+      "course-lattice-open-source-agent-harness-for-scientific-discovery"
     ],
     "updatedAt": "2026-09-12T12:53:23.830Z"
   },
@@ -25777,10 +25837,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "nihil"
+      "nihil",
+      "kicad-pilot"
     ],
     "courses": [
-      "course-nihil"
+      "course-nihil",
+      "course-kicad-pilot"
     ],
     "updatedAt": "2026-11-19T02:49:13.811Z"
   },
@@ -27915,10 +27977,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "vibefield-a-zooming-user-interface-for-llms"
+      "vibefield-a-zooming-user-interface-for-llms",
+      "merrai"
     ],
     "courses": [
-      "course-vibefield-a-zooming-user-interface-for-llms"
+      "course-vibefield-a-zooming-user-interface-for-llms",
+      "course-merrai"
     ],
     "updatedAt": "2026-12-03T11:40:12.927Z"
   },
@@ -28861,5 +28925,83 @@
       "course-free"
     ],
     "updatedAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "id": "skill-floorplan",
+    "name": "floorplan",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "elixicad"
+    ],
+    "courses": [
+      "course-elixicad"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-http calls",
+    "name": "http calls",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "webrail"
+    ],
+    "courses": [
+      "course-webrail"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-linear",
+    "name": "linear",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "multica-linear-for-humans-and-ai-agents"
+    ],
+    "courses": [
+      "course-multica-linear-for-humans-and-ai-agents"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-scientific",
+    "name": "scientific",
+    "domain": "automation",
+    "level": "advanced",
+    "toolsTeaching": [
+      "lattice-open-source-agent-harness-for-scientific-discovery"
+    ],
+    "courses": [
+      "course-lattice-open-source-agent-harness-for-scientific-discovery"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-kicad",
+    "name": "kicad",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "kicad-pilot"
+    ],
+    "courses": [
+      "course-kicad-pilot"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-schematic",
+    "name": "schematic",
+    "domain": "code",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "kicad-pilot"
+    ],
+    "courses": [
+      "course-kicad-pilot"
+    ],
+    "updatedAt": "2026-12-11T02:40:16.123Z"
   }
 ]

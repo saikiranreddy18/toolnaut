@@ -49795,5 +49795,430 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-10T09:57:38.618Z"
+  },
+  {
+    "id": "course-merrai",
+    "toolSlug": "merrai",
+    "title": "Master Merrai",
+    "objectives": [
+      "Integrate an external document into Merrai context.",
+      "Execute a multi-step workflow using Merrai's interoperability.",
+      "Compare AI outputs across different integrated models."
+    ],
+    "modules": [
+      {
+        "title": "Context Loading and Grounding",
+        "estMinutes": 15,
+        "steps": [
+          "Upload a PDF file via the Merrai interface.",
+          "Select the document in the context panel and prompt a summary question about its content.",
+          "Verify the AI response explicitly cites the document section."
+        ]
+      },
+      {
+        "title": "Interoperable Workflow Execution",
+        "estMinutes": 20,
+        "steps": [
+          "Define a task requiring output from Model A (e.g., summarization) and Model B (e.g., translation).",
+          "Chain these models within a single Merrai workflow definition.",
+          "Run the workflow and confirm the final output incorporates both preceding steps."
+        ]
+      },
+      {
+        "title": "Model Comparison and Evaluation",
+        "estMinutes": 15,
+        "steps": [
+          "Pose a complex, subjective prompt (e.g., 'Best marketing angle for X').",
+          "Run the prompt against three different integrated AI models (e.g., GPT-4, Claude, Llama).",
+          "Use Merrai's comparison view to side-by-side score the responses based on a defined rubric."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-interface",
+      "skill-interoperability",
+      "skill-llm"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-elixicad",
+    "toolSlug": "elixicad",
+    "title": "Master ElixiCAD",
+    "objectives": [
+      "Import a complex 2D CAD file (.dwg) into ElixiCAD.",
+      "Apply automated structural rules to generate a full 3D model.",
+      "Export the validated 3D model for BIM/construction use (.ifc)."
+    ],
+    "modules": [
+      {
+        "title": "DWG Import & Layer Mapping",
+        "estMinutes": 15,
+        "steps": [
+          "Open the 'Import' dialogue and select a multi-layer DWG file.",
+          "Use the Layer Mapping utility to assign CAD layers (e.g., 'WALL_EXT') to ElixiCAD object types (e.g., 'Exterior_Wall').",
+          "Verify all critical elements (doors, windows) are correctly identified during import."
+        ]
+      },
+      {
+        "title": "Automated 3D Generation & Detailing",
+        "estMinutes": 25,
+        "steps": [
+          "Navigate to the 'Structural Generation' tab and activate the 'Automate Building Model' function.",
+          "Input roof type (e.g., Pitched, Flat) and material standards within the model properties panel.",
+          "Run the 'Constraint Check' to resolve any geometric conflicts (e.g., intersecting walls) before finalizing the 3D geometry."
+        ]
+      },
+      {
+        "title": "Final Export & Validation",
+        "estMinutes": 10,
+        "steps": [
+          "Select the complete 3D model in the scene viewer and choose 'Export'.",
+          "Select the Industry Foundation Classes (.ifc) format and specify the target BIM software (e.g., Revit, ArchiCAD).",
+          "Use the 'Export Log Review' to confirm that element properties (e.g., fire rating, U-value) transferred correctly."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-3d",
+      "skill-cad",
+      "skill-architecture",
+      "skill-floorplan"
+    ],
+    "prerequisites": [
+      "Familiarity with standard 2D CAD drafting conventions (layers, block usage).",
+      "Basic understanding of building geometry (walls, roofs, openings)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-webrail",
+    "toolSlug": "webrail",
+    "title": "Master Webrail",
+    "objectives": [
+      "Configure Webrail to handle dynamic content loading.",
+      "Optimize compilation settings for minimum HTTP calls.",
+      "Integrate the resulting fast-call endpoints into a sample AI agent workflow."
+    ],
+    "modules": [
+      {
+        "title": "Handling JavaScript & SPAs",
+        "estMinutes": 15,
+        "steps": [
+          "Locate the 'Runtime Configuration' in the Webrail settings.",
+          "Set the 'Hydration Strategy' to 'Full Render' for SPA detection.",
+          "Run a test compilation on a React/Vue application."
+        ]
+      },
+      {
+        "title": "HTTP Call Reduction Tuning",
+        "estMinutes": 10,
+        "steps": [
+          "Review the generated dependency graph output.",
+          "Adjust the 'Resource Aggregation Threshold' (e.g., from 5 to 3).",
+          "Recompile and verify the reduction in total HTTP requests logged."
+        ]
+      },
+      {
+        "title": "AI Agent Endpoint Integration",
+        "estMinutes": 15,
+        "steps": [
+          "Export the compiled Webrail manifest in JSON format.",
+          "Load the manifest into the designated AI Agent SDK initialization function.",
+          "Execute the agent's first action, confirming rapid response time via profiling tools."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-web scraping",
+      "skill-http calls"
+    ],
+    "prerequisites": [
+      "Familiarity with REST/HTTP concepts.",
+      "Basic understanding of how AI agents consume external data.",
+      "Access to a sample website utilizing modern JS (e.g., React)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
+    "toolSlug": "goshcoder-bring-your-own-agent-and-get-it-supervised",
+    "title": "Master GoshCoder bring your own agent and get it supervised",
+    "objectives": [
+      "Integrate a pre-existing coding agent into GoshCoder.",
+      "Configure specific supervision prompts within the GoshCoder interface.",
+      "Execute a multi-step coding task with active agent monitoring."
+    ],
+    "modules": [
+      {
+        "title": "Agent Import & Setup",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the 'Import Agent' feature in the GoshCoder sidebar.",
+          "Upload your agent's configuration file (e.g., YAML/JSON) and confirm the connection."
+        ]
+      },
+      {
+        "title": "Defining Supervision Rules",
+        "estMinutes": 15,
+        "steps": [
+          "Open the task configuration panel and select 'Supervision Mode'.",
+          "Input a specific instruction, such as 'Review all generated Python code for PEP 8 compliance before execution'."
+        ]
+      },
+      {
+        "title": "Task Execution & Monitoring",
+        "estMinutes": 10,
+        "steps": [
+          "Define a concrete coding goal (e.g., 'Write a function to parse a CSV file').",
+          "Run the task, observing the GoshCoder supervisor feedback alongside the agent's output."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-agent",
+      "skill-coding",
+      "skill-supervision",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with prompting LLMs.",
+      "A working, standalone coding agent instance (e.g., a local function/script)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-pi-agent-rust",
+    "toolSlug": "pi-agent-rust",
+    "title": "Master pi_agent_rust",
+    "objectives": [
+      "Initialize and run a basic Rust project using pi_agent_rust.",
+      "Configure the agent to interact with a specific codebase or directory.",
+      "Execute a targeted code generation or refactoring task via the CLI."
+    ],
+    "modules": [
+      {
+        "title": "Project Setup and First Run",
+        "estMinutes": 10,
+        "steps": [
+          "Run `pi_agent_rust init my_project` in a new directory.",
+          "Execute `pi_agent_rust run --help` to verify CLI functionality.",
+          "Run `pi_agent_rust run simple_task` to test basic operation."
+        ]
+      },
+      {
+        "title": "Context Configuration",
+        "estMinutes": 15,
+        "steps": [
+          "Edit `.pi_agent_config.toml` to point `context_path` to your target repository.",
+          "Set the `model_provider` in the config to a local or configured API endpoint.",
+          "Run `pi_agent_rust status` to confirm the configured context is loaded."
+        ]
+      },
+      {
+        "title": "Task Execution",
+        "estMinutes": 20,
+        "steps": [
+          "Execute `pi_agent_rust generate --file src/lib.rs --prompt 'Implement a simple thread pool.'`",
+          "Review the generated code in the specified file.",
+          "Run `pi_agent_rust review --file src/lib.rs` to prompt the agent for self-correction/review."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-rust",
+      "skill-cli",
+      "skill-coding",
+      "skill-agent"
+    ],
+    "prerequisites": [
+      "Rust toolchain installed (stable/nightly).",
+      "Basic familiarity with Rust project structure (Cargo).",
+      "Access key/API configuration for the underlying LLM provider."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-multica-linear-for-humans-and-ai-agents",
+    "toolSlug": "multica-linear-for-humans-and-ai-agents",
+    "title": "Master Multica, Linear for Humans and AI Agents",
+    "objectives": [
+      "Model complex, multi-agent workflows using Multica syntax.",
+      "Implement verifiable state transitions for agent coordination.",
+      "Integrate AI agent logic within a deterministic Multica framework."
+    ],
+    "modules": [
+      {
+        "title": "Defining Agent Contracts and State",
+        "estMinutes": 15,
+        "steps": [
+          "Define an agent type specifying its local state variables.",
+          "Write a contract function detailing accepted inputs and resulting state changes.",
+          "Instantiate a complex system using multiple, interacting agent types."
+        ]
+      },
+      {
+        "title": "Implementing Linear Coordination Logic",
+        "estMinutes": 20,
+        "steps": [
+          "Design a sequence of messages enforcing strict turn-taking between agents.",
+          "Use Multica's flow control to halt execution on unmet preconditions.",
+          "Test the deterministic path by simulating sequential message passing."
+        ]
+      },
+      {
+        "title": "Bridging AI Inference to Multica State",
+        "estMinutes": 25,
+        "steps": [
+          "Develop an interface wrapper that translates LLM outputs into structured Multica messages.",
+          "Define a state transition rule that consumes the LLM input deterministically.",
+          "Execute the system end-to-end, verifying the final agreed-upon state across all agents."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agents",
+      "skill-llm",
+      "skill-linear"
+    ],
+    "prerequisites": [
+      "Proficiency in functional programming (e.g., Haskell or similar).",
+      "Understanding of distributed state machines or actor models.",
+      "Familiarity with AI Agent prompting paradigms (e.g., ReAct)."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-lattice-open-source-agent-harness-for-scientific-discovery",
+    "toolSlug": "lattice-open-source-agent-harness-for-scientific-discovery",
+    "title": "Master Lattice: Open-Source Agent Harness for Scientific Discovery",
+    "objectives": [
+      "Integrate a custom scientific model (e.g., molecular dynamics) into the Lattice execution flow.",
+      "Configure multi-agent collaboration for hypothesis generation and validation.",
+      "Analyze structured output from Lattice runs using integrated visualization tools."
+    ],
+    "modules": [
+      {
+        "title": "Custom Agent Definition and Registration",
+        "estMinutes": 35,
+        "steps": [
+          "Develop a Python class inheriting from `lattice.BaseAgent` implementing the required `execute` method.",
+          "Register the agent configuration via the Lattice manifest YAML, specifying dependencies."
+        ]
+      },
+      {
+        "title": "Orchestrating Complex Discovery Pipelines",
+        "estMinutes": 45,
+        "steps": [
+          "Define a `Workflow` in Lattice, chaining agents (e.g., `HypothesisGenerator` -> `SimulationAgent` -> `Validator`).",
+          "Set up conditional branching logic within the workflow based on agent output assertions."
+        ]
+      },
+      {
+        "title": "Advanced Result Parsing and Reporting",
+        "estMinutes": 30,
+        "steps": [
+          "Configure the Lattice `output_handler` to serialize intermediate data into Parquet format.",
+          "Use the built-in `lattice-viz` CLI to generate time-series graphs comparing agent convergence metrics."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-scientific",
+      "skill-discovery",
+      "skill-open-source"
+    ],
+    "prerequisites": [
+      "Proficiency in Python and familiarity with modern scientific computing libraries (e.g., NumPy, PyTorch).",
+      "Understanding of agent-based modeling concepts and basic workflow orchestration (e.g., Airflow concepts)."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "course-kicad-pilot",
+    "toolSlug": "kicad-pilot",
+    "title": "Master kicad-pilot",
+    "objectives": [
+      "Integrate KiCad-Pilot with a local LLM endpoint.",
+      "Execute code generation for a simple PCB layout block.",
+      "Refine generated schematic netlists using context prompts."
+    ],
+    "modules": [
+      {
+        "title": "Setting up Local LLM Connection",
+        "estMinutes": 15,
+        "steps": [
+          "Install the required local LLM server (e.g., Ollama) and ensure it runs.",
+          "Configure `kicad-pilot.toml` to point to the local API endpoint.",
+          "Verify connection via the KiCad-Pilot status panel."
+        ]
+      },
+      {
+        "title": "Generating a Basic PCB Block",
+        "estMinutes": 20,
+        "steps": [
+          "Open a KiCad PCB project and activate the Pilot chat.",
+          "Prompt: 'Generate the footprint and schematic block for an ATmega328P using standard libraries.'",
+          "Review and insert the generated component/block into the design workspace."
+        ]
+      },
+      {
+        "title": "Iterative Schematic Refinement",
+        "estMinutes": 15,
+        "steps": [
+          "Highlight a section of the existing schematic in KiCad.",
+          "Prompt: 'Modify this section to use 10k pull-up resistors instead of the current 100k ones.'",
+          "Confirm changes in the schematic editor and check for netlist consistency."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-kicad",
+      "skill-pcb",
+      "skill-schematic",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with the KiCad Schematic and PCB editors (intermediate)",
+      "Basic understanding of API endpoints (e.g., HTTP POST)",
+      "A running local LLM environment (e.g., Ollama installed and accessible)"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-11T02:40:16.123Z"
   }
 ]
