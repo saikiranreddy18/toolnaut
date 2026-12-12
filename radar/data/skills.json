@@ -1604,7 +1604,11 @@
       "merrai",
       "webrail",
       "multica-linear-for-humans-and-ai-agents",
-      "lattice-open-source-agent-harness-for-scientific-discovery"
+      "lattice-open-source-agent-harness-for-scientific-discovery",
+      "plug",
+      "pandra",
+      "free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "epicenter"
     ],
     "courses": [
       "course-headless-tools",
@@ -2052,7 +2056,11 @@
       "course-merrai",
       "course-webrail",
       "course-multica-linear-for-humans-and-ai-agents",
-      "course-lattice-open-source-agent-harness-for-scientific-discovery"
+      "course-lattice-open-source-agent-harness-for-scientific-discovery",
+      "course-plug",
+      "course-pandra",
+      "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "course-epicenter"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2641,7 +2649,8 @@
       "hermes-ai-agent-by-nous-research",
       "foliowiki",
       "merrai",
-      "multica-linear-for-humans-and-ai-agents"
+      "multica-linear-for-humans-and-ai-agents",
+      "epicenter"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2722,7 +2731,8 @@
       "course-hermes-ai-agent-by-nous-research",
       "course-foliowiki",
       "course-merrai",
-      "course-multica-linear-for-humans-and-ai-agents"
+      "course-multica-linear-for-humans-and-ai-agents",
+      "course-epicenter"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4512,7 +4522,8 @@
       "ai-sdk-app-toolkit",
       "tanstack-ai-toolkit",
       "ai-sdk-typescript-toolkit",
-      "multica-linear-for-humans-and-ai-agents"
+      "multica-linear-for-humans-and-ai-agents",
+      "pandra"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4601,7 +4612,8 @@
       "course-ai-sdk-app-toolkit",
       "course-tanstack-ai-toolkit",
       "course-ai-sdk-typescript-toolkit",
-      "course-multica-linear-for-humans-and-ai-agents"
+      "course-multica-linear-for-humans-and-ai-agents",
+      "course-pandra"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5627,7 +5639,11 @@
       "merrai",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
       "kicad-pilot",
-      "uncensored-ai-generation"
+      "uncensored-ai-generation",
+      "plug",
+      "pandra",
+      "free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "epicenter"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5754,7 +5770,11 @@
       "course-merrai",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
       "course-kicad-pilot",
-      "course-uncensored-ai-generation"
+      "course-uncensored-ai-generation",
+      "course-plug",
+      "course-pandra",
+      "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "course-epicenter"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5884,7 +5904,10 @@
       "partite-mesh",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
       "pi-agent-rust",
-      "lattice-open-source-agent-harness-for-scientific-discovery"
+      "lattice-open-source-agent-harness-for-scientific-discovery",
+      "plug",
+      "free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "epicenter"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5946,7 +5969,10 @@
       "course-partite-mesh",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
       "course-pi-agent-rust",
-      "course-lattice-open-source-agent-harness-for-scientific-discovery"
+      "course-lattice-open-source-agent-harness-for-scientific-discovery",
+      "course-plug",
+      "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
+      "course-epicenter"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -9055,12 +9081,14 @@
     "toolsTeaching": [
       "coordination-layer-for-coding-agents",
       "cc-is-an-ai-agent-for-families-and-groups",
-      "moonbooth"
+      "moonbooth",
+      "plug"
     ],
     "courses": [
       "course-coordination-layer-for-coding-agents",
       "course-cc-is-an-ai-agent-for-families-and-groups",
-      "course-moonbooth"
+      "course-moonbooth",
+      "course-plug"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -27948,10 +27976,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "ippon"
+      "ippon",
+      "free-credits-for-ai-tokens-gpus-and-agentic-tools"
     ],
     "courses": [
-      "course-ippon"
+      "course-ippon",
+      "course-free-credits-for-ai-tokens-gpus-and-agentic-tools"
     ],
     "updatedAt": "2026-12-02T17:01:50.242Z"
   },
@@ -29013,5 +29043,57 @@
       "course-kicad-pilot"
     ],
     "updatedAt": "2026-12-11T02:40:16.123Z"
+  },
+  {
+    "id": "skill-primitive",
+    "name": "primitive",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "plug"
+    ],
+    "courses": [
+      "course-plug"
+    ],
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "skill-declarative",
+    "name": "declarative",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pandra"
+    ],
+    "courses": [
+      "course-pandra"
+    ],
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "skill-reproducible",
+    "name": "reproducible",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pandra"
+    ],
+    "courses": [
+      "course-pandra"
+    ],
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "skill-credits",
+    "name": "credits",
+    "domain": "automation",
+    "level": "beginner",
+    "toolsTeaching": [
+      "free-credits-for-ai-tokens-gpus-and-agentic-tools"
+    ],
+    "courses": [
+      "course-free-credits-for-ai-tokens-gpus-and-agentic-tools"
+    ],
+    "updatedAt": "2026-12-12T02:31:36.501Z"
   }
 ]

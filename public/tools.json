@@ -19517,5 +19517,97 @@
       "ai"
     ],
     "discoveredAt": "2026-12-11T11:09:56.003Z"
+  },
+  {
+    "slug": "plug",
+    "name": "Plug",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "A coordination primitive for AI that adapts to user needs.",
+    "audience": "AI Developers",
+    "dev": "nikhilshinday",
+    "year": 2026,
+    "website": "https://github.com/nikhilshinday/plug",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "coordination",
+      "agent",
+      "primitive"
+    ],
+    "discoveredAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "slug": "pandra",
+    "name": "Pandra",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Declarative and reproducible AI agents for robust automation.",
+    "audience": "Developers",
+    "dev": "pandra-io",
+    "year": 2026,
+    "website": "https://github.com/pandra-io/pandra/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agents",
+      "declarative",
+      "reproducible",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "slug": "free-credits-for-ai-tokens-gpus-and-agentic-tools",
+    "name": "Free credits for AI tokens, GPUs and Agentic tools",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Free Credits",
+    "level": "beginner",
+    "blurb": "Offers free credits for AI tokens, GPUs, and agentic tools.",
+    "audience": "Developers & Experimenters",
+    "dev": "",
+    "year": 2026,
+    "website": "https://www.aicredits.space/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "credits",
+      "gpu",
+      "agent"
+    ],
+    "discoveredAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "slug": "epicenter",
+    "name": "Epicenter",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "advanced",
+    "blurb": "Agent skills to prevent AI from over-building complex systems.",
+    "audience": "AI Developers",
+    "dev": "kakiadev",
+    "year": 2026,
+    "website": "https://github.com/kakiadev/epicenter",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agent",
+      "ai",
+      "automation",
+      "llm"
+    ],
+    "discoveredAt": "2026-12-12T02:31:36.501Z"
   }
 ]

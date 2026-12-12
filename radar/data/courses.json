@@ -50271,5 +50271,215 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-11T11:09:56.003Z"
+  },
+  {
+    "id": "course-plug",
+    "toolSlug": "plug",
+    "title": "Master Plug",
+    "objectives": [
+      "Configure a Plug endpoint for dynamic task delegation",
+      "Implement adaptive logic based on real-time user feedback",
+      "Test multi-agent coordination using the Plug framework"
+    ],
+    "modules": [
+      {
+        "title": "Setting up a Basic Plug Endpoint",
+        "estMinutes": 15,
+        "steps": [
+          "Initialize a Plug service instance in your environment.",
+          "Define a target task endpoint accepting a 'context' object.",
+          "Run the service locally using the provided CLI command."
+        ]
+      },
+      {
+        "title": "Integrating Feedback Loops for Adaptation",
+        "estMinutes": 20,
+        "steps": [
+          "Design a feedback handler within your Plug logic (e.g., 'success_rate' or 'user_preference').",
+          "Implement conditional branching that modifies the next task parameters based on the received feedback.",
+          "Simulate user input by manually posting a feedback payload to the endpoint."
+        ]
+      },
+      {
+        "title": "Testing Coordinated Execution",
+        "estMinutes": 15,
+        "steps": [
+          "Define two dependent AI agents requiring Plug coordination.",
+          "Execute the coordination sequence, observing how the Plug primitive mediates the handoff.",
+          "Inspect the execution log to confirm the adaptation logic successfully adjusted the task parameters between agents."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-coordination",
+      "skill-agent",
+      "skill-primitive"
+    ],
+    "prerequisites": [
+      "Familiarity with AI coordination concepts (e.g., LLM agents)",
+      "Basic proficiency in the language supporting the Plug SDK (e.g., Python/Node.js)"
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "course-pandra",
+    "toolSlug": "pandra",
+    "title": "Master Pandra",
+    "objectives": [
+      "Define a basic agent workflow using Pandra syntax.",
+      "Configure an agent to interact with a specific API endpoint.",
+      "Implement state management within a reproducible Pandra agent."
+    ],
+    "modules": [
+      {
+        "title": "Basic Agent Definition",
+        "estMinutes": 15,
+        "steps": [
+          "Initialize a Pandra agent in a Python script.",
+          "Define the agent's input/output schema using YAML.",
+          "Run the agent locally using `pandra run agent_name.yaml`."
+        ]
+      },
+      {
+        "title": "External API Integration",
+        "estMinutes": 20,
+        "steps": [
+          "Configure an environment variable for your target API key.",
+          "Use the Pandra 'http_call' action within the agent definition.",
+          "Validate the agent's response structure against the defined schema."
+        ]
+      },
+      {
+        "title": "Stateful Execution",
+        "estMinutes": 15,
+        "steps": [
+          "Define a persistent state storage mechanism (e.g., local JSON file) in the configuration.",
+          "Add a 'load_state' step before processing and 'save_state' after.",
+          "Execute the agent twice to confirm state persistence across runs."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agents",
+      "skill-declarative",
+      "skill-reproducible",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with Python.",
+      "Basic understanding of declarative configuration (e.g., YAML/JSON).",
+      "Access to a sample REST API for testing."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
+    "toolSlug": "free-credits-for-ai-tokens-gpus-and-agentic-tools",
+    "title": "Master Free credits for AI tokens, GPUs and Agentic tools",
+    "objectives": [
+      "Locate the free credit sign-up page.",
+      "Understand the usage limits for tokens and GPUs.",
+      "Activate the first free AI agent tool."
+    ],
+    "modules": [
+      {
+        "title": "Finding the Credit Offer",
+        "estMinutes": 10,
+        "steps": [
+          "Navigate to the platform's main 'Pricing' or 'Credits' page.",
+          "Identify the 'Free Tier' or 'New User Credits' banner.",
+          "Click the 'Sign Up for Free Credits' button."
+        ]
+      },
+      {
+        "title": "Claiming and Checking Limits",
+        "estMinutes": 15,
+        "steps": [
+          "Complete the required registration (e.g., email verification).",
+          "Locate the dashboard widget displaying 'Remaining Credits'.",
+          "Read the small print detailing monthly token/GPU consumption caps."
+        ]
+      },
+      {
+        "title": "First Agent Tool Test",
+        "estMinutes": 15,
+        "steps": [
+          "Go to the 'Agent Marketplace' section.",
+          "Select the simplest, free-tier agent tool.",
+          "Run a basic prompt to confirm credit deduction (e.g., 'What is the capital of France?')."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai",
+      "skill-credits",
+      "skill-gpu",
+      "skill-agent"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "course-epicenter",
+    "toolSlug": "epicenter",
+    "title": "Master Epicenter",
+    "objectives": [
+      "Configure specific constraints via Epicenter agents.",
+      "Audit existing AI workflows for over-complexity.",
+      "Implement guardrails to enforce minimal viable solutions."
+    ],
+    "modules": [
+      {
+        "title": "Defining Complexity Thresholds",
+        "estMinutes": 15,
+        "steps": [
+          "Identify a target project in Epicenter.",
+          "Set the 'Complexity_Score' constraint to a predefined low value.",
+          "Run a simulation to observe initial constraint adherence."
+        ]
+      },
+      {
+        "title": "Reviewing Over-Built Agents",
+        "estMinutes": 20,
+        "steps": [
+          "Use the 'Audit_Depth' function on a recent AI deployment.",
+          "Filter results for agents exceeding the complexity threshold.",
+          "Generate a dependency map highlighting unnecessary layers."
+        ]
+      },
+      {
+        "title": "Enforcing Minimal Viability",
+        "estMinutes": 15,
+        "steps": [
+          "Deploy a 'Refactor_To_Minimal' agent skill onto the problematic workflow.",
+          "Test the revised workflow against the original functional requirements only.",
+          "Approve the simplified state within the Epicenter dashboard."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-agent",
+      "skill-ai",
+      "skill-llm"
+    ],
+    "prerequisites": [],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-12T02:31:36.501Z"
   }
 ]
