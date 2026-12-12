@@ -40240,5 +40240,62 @@
     "enrichedBy": "fallback:rules",
     "lifecycle": "in_review",
     "version": 1
+  },
+  {
+    "slug": "wall-duel",
+    "name": "Wall Duel",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Show HN: Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://wallduel.com/play/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50863054",
+    "discoveredAt": "2026-12-12T11:30:16.715Z",
+    "updatedAt": "2026-12-12T11:30:16.715Z",
+    "contentHash": "6285949ebbbf30c1",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
+  },
+  {
+    "slug": "i-built-an-anonymous-chat-site-with-ai-and-cloudflare",
+    "name": "I built an anonymous chat site with AI and Cloudflare",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://twostrangers.org",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "design",
+      "chat"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50862053",
+    "discoveredAt": "2026-12-12T11:30:16.715Z",
+    "updatedAt": "2026-12-12T11:30:16.715Z",
+    "contentHash": "0a19d28f53f6f471",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
   }
 ]
