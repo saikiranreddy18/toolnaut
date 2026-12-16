@@ -19609,5 +19609,51 @@
       "llm"
     ],
     "discoveredAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "slug": "a-decision-inbox-for-agents",
+    "name": "A Decision Inbox for Agents",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free to start",
+    "level": "intermediate",
+    "blurb": "A decision inbox specifically designed for AI agents to streamline their decision-making processes.",
+    "audience": "AI Developers/Engineers",
+    "dev": "plannotator.ai",
+    "year": 2026,
+    "website": "https://plannotator.ai/inbox/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai agents",
+      "decision making",
+      "workflow",
+      "automation"
+    ],
+    "discoveredAt": "2026-12-16T19:28:50.326Z"
+  },
+  {
+    "slug": "notedux-mcp",
+    "name": "Notedux MCP",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "No-login notes designed specifically for use with AI agents.",
+    "audience": "AI developers and agents",
+    "dev": "Notedux",
+    "year": 2026,
+    "website": "https://mcp.notedux.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "notes",
+      "agents",
+      "no-login",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-16T19:28:50.326Z"
   }
 ]

@@ -1608,7 +1608,9 @@
       "plug",
       "pandra",
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "epicenter"
+      "epicenter",
+      "a-decision-inbox-for-agents",
+      "notedux-mcp"
     ],
     "courses": [
       "course-headless-tools",
@@ -2060,7 +2062,9 @@
       "course-plug",
       "course-pandra",
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "course-epicenter"
+      "course-epicenter",
+      "course-a-decision-inbox-for-agents",
+      "course-notedux-mcp"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2300,7 +2304,8 @@
       "kavanah",
       "comemor",
       "trendrepo",
-      "webrail"
+      "webrail",
+      "a-decision-inbox-for-agents"
     ],
     "courses": [
       "course-headless-tools",
@@ -2518,7 +2523,8 @@
       "course-kavanah",
       "course-comemor",
       "course-trendrepo",
-      "course-webrail"
+      "course-webrail",
+      "course-a-decision-inbox-for-agents"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -4523,7 +4529,8 @@
       "tanstack-ai-toolkit",
       "ai-sdk-typescript-toolkit",
       "multica-linear-for-humans-and-ai-agents",
-      "pandra"
+      "pandra",
+      "notedux-mcp"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4613,7 +4620,8 @@
       "course-tanstack-ai-toolkit",
       "course-ai-sdk-typescript-toolkit",
       "course-multica-linear-for-humans-and-ai-agents",
-      "course-pandra"
+      "course-pandra",
+      "course-notedux-mcp"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5643,7 +5651,8 @@
       "plug",
       "pandra",
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "epicenter"
+      "epicenter",
+      "notedux-mcp"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5774,7 +5783,8 @@
       "course-plug",
       "course-pandra",
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "course-epicenter"
+      "course-epicenter",
+      "course-notedux-mcp"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6178,13 +6188,15 @@
       "text-editor-that-does-it-all",
       "keeplea",
       "thread-to-self",
-      "corepage"
+      "corepage",
+      "notedux-mcp"
     ],
     "courses": [
       "course-text-editor-that-does-it-all",
       "course-keeplea",
       "course-thread-to-self",
-      "course-corepage"
+      "course-corepage",
+      "course-notedux-mcp"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -15672,7 +15684,8 @@
       "pencils-down",
       "octonous-ai-workflows-across-the-tools-we-use",
       "so-many-ai-agent-startups-so-we-created-smartass-ai",
-      "actava-agent-cloud-automates-fde-workflow"
+      "actava-agent-cloud-automates-fde-workflow",
+      "a-decision-inbox-for-agents"
     ],
     "courses": [
       "course-logitech-launches-mx-keypad-for-developers",
@@ -15688,7 +15701,8 @@
       "course-pencils-down",
       "course-octonous-ai-workflows-across-the-tools-we-use",
       "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
-      "course-actava-agent-cloud-automates-fde-workflow"
+      "course-actava-agent-cloud-automates-fde-workflow",
+      "course-a-decision-inbox-for-agents"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -19025,10 +19039,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "botbin"
+      "botbin",
+      "notedux-mcp"
     ],
     "courses": [
-      "course-botbin"
+      "course-botbin",
+      "course-notedux-mcp"
     ],
     "updatedAt": "2026-09-14T15:54:36.868Z"
   },
@@ -29095,5 +29111,18 @@
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools"
     ],
     "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "skill-decision making",
+    "name": "decision making",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "a-decision-inbox-for-agents"
+    ],
+    "courses": [
+      "course-a-decision-inbox-for-agents"
+    ],
+    "updatedAt": "2026-12-16T19:28:50.326Z"
   }
 ]

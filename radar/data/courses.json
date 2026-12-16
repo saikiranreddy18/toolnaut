@@ -50481,5 +50481,110 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-12T02:31:36.501Z"
+  },
+  {
+    "id": "course-a-decision-inbox-for-agents",
+    "toolSlug": "a-decision-inbox-for-agents",
+    "title": "Master A Decision Inbox for Agents",
+    "objectives": [
+      "Filter incoming decisions based on urgency tags.",
+      "Execute batch actions on prioritized decision sets.",
+      "Log resolved decisions to the compliance audit trail."
+    ],
+    "modules": [
+      {
+        "title": "Tagging and Filtering Decisions",
+        "estMinutes": 15,
+        "steps": [
+          "Access the Decision Inbox view and apply the 'Urgent' tag filter.",
+          "Use the 'Set Priority' function to elevate pending tasks to P1.",
+          "Save the filtered view as a reusable 'High Priority Queue'."
+        ]
+      },
+      {
+        "title": "Batch Action Execution",
+        "estMinutes": 10,
+        "steps": [
+          "Select 5+ decisions within the 'High Priority Queue' using Shift+Click.",
+          "Initiate the 'Approve/Reject Batch' workflow via the toolbar action.",
+          "Verify the summary notification confirms batch processing completion."
+        ]
+      },
+      {
+        "title": "Compliance Logging",
+        "estMinutes": 8,
+        "steps": [
+          "Navigate to the 'Audit Log' tab within the inbox interface.",
+          "Use the 'Export Resolved Decisions' function, selecting the last 24 hours.",
+          "Confirm the CSV export successfully populated with Agent ID and Resolution Time."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-decision making",
+      "skill-workflow"
+    ],
+    "prerequisites": [],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-16T19:28:50.326Z"
+  },
+  {
+    "id": "course-notedux-mcp",
+    "toolSlug": "notedux-mcp",
+    "title": "Master Notedux MCP",
+    "objectives": [
+      "Integrate Notedux MCP with a specified AI agent.",
+      "Structure notes for optimal AI ingestion and retrieval.",
+      "Automate note-to-prompt conversion within the MCP workflow."
+    ],
+    "modules": [
+      {
+        "title": "Connecting MCP to Your Agent",
+        "estMinutes": 10,
+        "steps": [
+          "Locate the 'Agent Link' configuration panel in MCP settings.",
+          "Input the API key/endpoint provided by your AI agent (e.g., GPT-4, Claude).",
+          "Toggle the 'Active Sync' switch to establish the initial connection."
+        ]
+      },
+      {
+        "title": "AI-Optimized Note Templating",
+        "estMinutes": 15,
+        "steps": [
+          "Create a new note using the `[CONTEXT]`, `[ACTION_ITEM]`, and `[QUERY]` markdown blocks.",
+          "Ensure every note begins with a clear, single-sentence summary tagged with `#MCP_AI_INPUT`.",
+          "Use bullet points only for data extraction, avoiding complex nested lists."
+        ]
+      },
+      {
+        "title": "Automating Prompt Generation",
+        "estMinutes": 12,
+        "steps": [
+          "Select a structured note and click the 'Convert to Prompt' button in the toolbar.",
+          "Review the generated prompt in the side panel, verifying the inclusion of the original context tags.",
+          "Copy the finalized prompt and paste it directly into your AI agent interface for execution."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-notes",
+      "skill-agents",
+      "skill-no-login",
+      "skill-ai"
+    ],
+    "prerequisites": [
+      "Familiarity with markdown syntax.",
+      "An active API key/endpoint for an external AI agent.",
+      "Basic navigation of the Notedux MCP interface."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-16T19:28:50.326Z"
   }
 ]
