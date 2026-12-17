@@ -19816,5 +19816,120 @@
       "repurposing"
     ],
     "discoveredAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "slug": "openspans",
+    "name": "OpenSpans",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open-source",
+    "level": "intermediate",
+    "blurb": "Open-source router for tracing AI agent execution flows in Rust.",
+    "audience": "AI Developers",
+    "dev": "OpenSpans",
+    "year": 2026,
+    "website": "https://github.com/openspans/openspans",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai",
+      "agent",
+      "tracing",
+      "rust"
+    ],
+    "discoveredAt": "2026-12-17T15:50:40.035Z"
+  },
+  {
+    "slug": "dockazor",
+    "name": "Dockazor",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "freemium",
+    "pricing": "Free to use",
+    "level": "intermediate",
+    "blurb": "A Mac app enabling parallel execution of coding agents.",
+    "audience": "Developers on macOS",
+    "dev": "Dockazor",
+    "year": 2026,
+    "website": "https://www.dockazor.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "macos",
+      "coding",
+      "agents",
+      "parallel"
+    ],
+    "discoveredAt": "2026-12-17T15:50:40.035Z"
+  },
+  {
+    "slug": "new-day",
+    "name": "New Day",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "intermediate",
+    "blurb": "Open-source ERP built specifically for AI agents with a deterministic ledger.",
+    "audience": "Developers & Enterprise",
+    "dev": "integrated-ee",
+    "year": 2026,
+    "website": "https://github.com/integrated-ee/newday-erp",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "erp",
+      "ai-agents",
+      "open-source",
+      "ledger"
+    ],
+    "discoveredAt": "2026-12-17T15:50:40.035Z"
+  },
+  {
+    "slug": "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+    "name": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "advanced",
+    "blurb": "Local-first, event-sourced memory for AI agents built in Rust/SQLite.",
+    "audience": "Rust developers building agents",
+    "dev": "thewulf7",
+    "year": 2026,
+    "website": "https://github.com/thewulf7/pamet",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "rust",
+      "ai",
+      "agent",
+      "sqlite"
+    ],
+    "discoveredAt": "2026-12-17T15:50:40.035Z"
+  },
+  {
+    "slug": "cyberlink-powerdirector-365",
+    "name": "cyberlink-powerdirector-365",
+    "category": "design",
+    "sourceCategory": "Video Generation & Avatars",
+    "price": "freemium",
+    "pricing": "Subscription",
+    "level": "intermediate",
+    "blurb": "Subscription video editor for Windows with AI-assisted cutting and color work.",
+    "audience": "Video creators",
+    "dev": "Cyberlink",
+    "year": 2026,
+    "website": "https://latasanchez.github.io/cyberlink-powerdirector-365/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "video",
+      "editing",
+      "ai",
+      "windows"
+    ],
+    "discoveredAt": "2026-12-17T15:50:40.035Z"
   }
 ]

@@ -281,7 +281,8 @@
       "ai-sdk-typescript-toolkit",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
       "pi-agent-rust",
-      "kicad-pilot"
+      "kicad-pilot",
+      "dockazor"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -560,7 +561,8 @@
       "course-ai-sdk-typescript-toolkit",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
       "course-pi-agent-rust",
-      "course-kicad-pilot"
+      "course-kicad-pilot",
+      "course-dockazor"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -785,7 +787,8 @@
       "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "shmem",
       "lattice-open-source-agent-harness-for-scientific-discovery",
-      "pittari"
+      "pittari",
+      "new-day"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -899,7 +902,8 @@
       "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "course-shmem",
       "course-lattice-open-source-agent-harness-for-scientific-discovery",
-      "course-pittari"
+      "course-pittari",
+      "course-new-day"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -993,7 +997,8 @@
       "corepage",
       "elixicad",
       "uncensored-ai-generation",
-      "anime-hent-generation-ai-pc"
+      "anime-hent-generation-ai-pc",
+      "cyberlink-powerdirector-365"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1080,7 +1085,8 @@
       "course-corepage",
       "course-elixicad",
       "course-uncensored-ai-generation",
-      "course-anime-hent-generation-ai-pc"
+      "course-anime-hent-generation-ai-pc",
+      "course-cyberlink-powerdirector-365"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1618,7 +1624,10 @@
       "i-built-a-29-ai-cybersecurity-pen-testing-tool",
       "tracy",
       "fxckmcp",
-      "ai-youtube-shorts-generator"
+      "ai-youtube-shorts-generator",
+      "openspans",
+      "new-day",
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "courses": [
       "course-headless-tools",
@@ -2076,7 +2085,10 @@
       "course-i-built-a-29-ai-cybersecurity-pen-testing-tool",
       "course-tracy",
       "course-fxckmcp",
-      "course-ai-youtube-shorts-generator"
+      "course-ai-youtube-shorts-generator",
+      "course-openspans",
+      "course-new-day",
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2809,7 +2821,8 @@
       "shmem",
       "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
-      "pi-agent-rust"
+      "pi-agent-rust",
+      "dockazor"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2848,7 +2861,8 @@
       "course-shmem",
       "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
-      "course-pi-agent-rust"
+      "course-pi-agent-rust",
+      "course-dockazor"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2988,7 +3002,8 @@
       "driver-tool-ai",
       "slides-maker-x",
       "skylum-reflect-ai",
-      "on1-nonoir-2026"
+      "on1-nonoir-2026",
+      "cyberlink-powerdirector-365"
     ],
     "courses": [
       "course-edify",
@@ -3002,7 +3017,8 @@
       "course-driver-tool-ai",
       "course-slides-maker-x",
       "course-skylum-reflect-ai",
-      "course-on1-nonoir-2026"
+      "course-on1-nonoir-2026",
+      "course-cyberlink-powerdirector-365"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3195,7 +3211,8 @@
       "vegas-pro-edition",
       "ai-video-generator",
       "velorn",
-      "uncensored-ai-generation"
+      "uncensored-ai-generation",
+      "cyberlink-powerdirector-365"
     ],
     "courses": [
       "course-canvasformusic",
@@ -3218,7 +3235,8 @@
       "course-vegas-pro-edition",
       "course-ai-video-generator",
       "course-velorn",
-      "course-uncensored-ai-generation"
+      "course-uncensored-ai-generation",
+      "course-cyberlink-powerdirector-365"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4548,7 +4566,8 @@
       "ai-sdk-typescript-toolkit",
       "multica-linear-for-humans-and-ai-agents",
       "pandra",
-      "notedux-mcp"
+      "notedux-mcp",
+      "dockazor"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4639,7 +4658,8 @@
       "course-ai-sdk-typescript-toolkit",
       "course-multica-linear-for-humans-and-ai-agents",
       "course-pandra",
-      "course-notedux-mcp"
+      "course-notedux-mcp",
+      "course-dockazor"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5677,7 +5697,10 @@
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "epicenter",
       "notedux-mcp",
-      "i-built-a-29-ai-cybersecurity-pen-testing-tool"
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool",
+      "openspans",
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "cyberlink-powerdirector-365"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5810,7 +5833,10 @@
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "course-epicenter",
       "course-notedux-mcp",
-      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool"
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool",
+      "course-openspans",
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "course-cyberlink-powerdirector-365"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5945,7 +5971,9 @@
       "lattice-open-source-agent-harness-for-scientific-discovery",
       "plug",
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "epicenter"
+      "epicenter",
+      "openspans",
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -6010,7 +6038,9 @@
       "course-lattice-open-source-agent-harness-for-scientific-discovery",
       "course-plug",
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
-      "course-epicenter"
+      "course-epicenter",
+      "course-openspans",
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -6478,7 +6508,8 @@
       "awesome-iran-mcp",
       "ferrow",
       "arsguard",
-      "injectguard"
+      "injectguard",
+      "new-day"
     ],
     "courses": [
       "course-placeroot",
@@ -6526,7 +6557,8 @@
       "course-awesome-iran-mcp",
       "course-ferrow",
       "course-arsguard",
-      "course-injectguard"
+      "course-injectguard",
+      "course-new-day"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7697,7 +7729,8 @@
       "github",
       "ippon",
       "macotron",
-      "boxcop"
+      "boxcop",
+      "dockazor"
     ],
     "courses": [
       "course-ta",
@@ -7711,7 +7744,8 @@
       "course-github",
       "course-ippon",
       "course-macotron",
-      "course-boxcop"
+      "course-boxcop",
+      "course-dockazor"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -7973,11 +8007,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "telem",
-      "observational-reconstruction-then-the-inverse-problem"
+      "observational-reconstruction-then-the-inverse-problem",
+      "openspans"
     ],
     "courses": [
       "course-telem",
-      "course-observational-reconstruction-then-the-inverse-problem"
+      "course-observational-reconstruction-then-the-inverse-problem",
+      "course-openspans"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -8881,12 +8917,14 @@
     "toolsTeaching": [
       "marktwin",
       "capcut-pro-video-editor-latest",
-      "vegas-pro-edition"
+      "vegas-pro-edition",
+      "cyberlink-powerdirector-365"
     ],
     "courses": [
       "course-marktwin",
       "course-capcut-pro-video-editor-latest",
-      "course-vegas-pro-edition"
+      "course-vegas-pro-edition",
+      "course-cyberlink-powerdirector-365"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -11976,7 +12014,9 @@
       "tracelanedev",
       "sikemux",
       "pi-agent-rust",
-      "fxckmcp"
+      "fxckmcp",
+      "openspans",
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "courses": [
       "course-soulauth",
@@ -11986,7 +12026,9 @@
       "course-tracelanedev",
       "course-sikemux",
       "course-pi-agent-rust",
-      "course-fxckmcp"
+      "course-fxckmcp",
+      "course-openspans",
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -12171,10 +12213,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "coos"
+      "coos",
+      "new-day"
     ],
     "courses": [
-      "course-coos"
+      "course-coos",
+      "course-new-day"
     ],
     "updatedAt": "2026-09-02T23:33:29.474Z"
   },
@@ -19694,10 +19738,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "agenttik"
+      "agenttik",
+      "dockazor"
     ],
     "courses": [
-      "course-agenttik"
+      "course-agenttik",
+      "course-dockazor"
     ],
     "updatedAt": "2026-09-15T23:42:46.820Z"
   },
@@ -20955,10 +21001,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "bottle"
+      "bottle",
+      "new-day"
     ],
     "courses": [
-      "course-bottle"
+      "course-bottle",
+      "course-new-day"
     ],
     "updatedAt": "2026-09-17T14:18:56.690Z"
   },
@@ -22082,11 +22130,13 @@
     "level": "intermediate",
     "toolsTeaching": [
       "banker",
-      "dev-mem"
+      "dev-mem",
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "courses": [
       "course-banker",
-      "course-dev-mem"
+      "course-dev-mem",
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
     ],
     "updatedAt": "2026-09-27T18:09:19.103Z"
   },
