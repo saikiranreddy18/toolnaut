@@ -43052,5 +43052,34 @@
     "enrichedBy": "fallback:rules",
     "lifecycle": "in_review",
     "version": 1
+  },
+  {
+    "slug": "ai-agents-create-painting-with-human-like-brushwork",
+    "name": "AI Agents Create Painting with Human-Like Brushwork",
+    "category": "automation",
+    "sourceCategory": "Productivity & Meetings",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "AI Agents Create Painting with Human-Like Brushwork",
+    "audience": "",
+    "dev": "",
+    "year": 2026,
+    "website": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "automation",
+      "agent"
+    ],
+    "source": "hackernews",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50927133",
+    "discoveredAt": "2026-12-17T01:55:33.996Z",
+    "updatedAt": "2026-12-17T01:55:33.996Z",
+    "contentHash": "608ff5cafef03689",
+    "confidence": 0.6,
+    "enrichedBy": "fallback:rules",
+    "lifecycle": "in_review",
+    "version": 1
   }
 ]

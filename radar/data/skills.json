@@ -784,7 +784,8 @@
       "visualci",
       "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "shmem",
-      "lattice-open-source-agent-harness-for-scientific-discovery"
+      "lattice-open-source-agent-harness-for-scientific-discovery",
+      "pittari"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -897,7 +898,8 @@
       "course-visualci",
       "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
       "course-shmem",
-      "course-lattice-open-source-agent-harness-for-scientific-discovery"
+      "course-lattice-open-source-agent-harness-for-scientific-discovery",
+      "course-pittari"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -990,7 +992,8 @@
       "visualci",
       "corepage",
       "elixicad",
-      "uncensored-ai-generation"
+      "uncensored-ai-generation",
+      "anime-hent-generation-ai-pc"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1076,7 +1079,8 @@
       "course-visualci",
       "course-corepage",
       "course-elixicad",
-      "course-uncensored-ai-generation"
+      "course-uncensored-ai-generation",
+      "course-anime-hent-generation-ai-pc"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1610,7 +1614,11 @@
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "epicenter",
       "a-decision-inbox-for-agents",
-      "notedux-mcp"
+      "notedux-mcp",
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool",
+      "tracy",
+      "fxckmcp",
+      "ai-youtube-shorts-generator"
     ],
     "courses": [
       "course-headless-tools",
@@ -2064,7 +2072,11 @@
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "course-epicenter",
       "course-a-decision-inbox-for-agents",
-      "course-notedux-mcp"
+      "course-notedux-mcp",
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool",
+      "course-tracy",
+      "course-fxckmcp",
+      "course-ai-youtube-shorts-generator"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3308,7 +3320,8 @@
       "llm-security-pipeline",
       "redwitness",
       "arsguard",
-      "injectguard"
+      "injectguard",
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "courses": [
       "course-gibson-adk-and-zero-trust-runtime",
@@ -3362,7 +3375,8 @@
       "course-llm-security-pipeline",
       "course-redwitness",
       "course-arsguard",
-      "course-injectguard"
+      "course-injectguard",
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3439,13 +3453,15 @@
       "a-daily-cartoon-contest-between-ai-models-judged-blind",
       "doodle-ai-open-source-photo-to-doodle-avatar-generator",
       "portraitdesk",
-      "mem-ai-labs"
+      "mem-ai-labs",
+      "anime-hent-generation-ai-pc"
     ],
     "courses": [
       "course-a-daily-cartoon-contest-between-ai-models-judged-blind",
       "course-doodle-ai-open-source-photo-to-doodle-avatar-generator",
       "course-portraitdesk",
-      "course-mem-ai-labs"
+      "course-mem-ai-labs",
+      "course-anime-hent-generation-ai-pc"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -3566,7 +3582,8 @@
       "awesome-iran-mcp",
       "avva",
       "bloque",
-      "shatale"
+      "shatale",
+      "fxckmcp"
     ],
     "courses": [
       "course-coolplugz",
@@ -3611,7 +3628,8 @@
       "course-awesome-iran-mcp",
       "course-avva",
       "course-bloque",
-      "course-shatale"
+      "course-shatale",
+      "course-fxckmcp"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5013,7 +5031,9 @@
       "regentis",
       "kineviz-ai-powered-link-analysis-for-investigations",
       "pgveil",
-      "trendrepo"
+      "trendrepo",
+      "pittari",
+      "dayu-research"
     ],
     "courses": [
       "course-genbio-launches-a-virtual-biological-cell",
@@ -5090,7 +5110,9 @@
       "course-regentis",
       "course-kineviz-ai-powered-link-analysis-for-investigations",
       "course-pgveil",
-      "course-trendrepo"
+      "course-trendrepo",
+      "course-pittari",
+      "course-dayu-research"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5379,7 +5401,8 @@
       "avva",
       "so-many-ai-agent-startups-so-we-created-smartass-ai",
       "hermes-ai-agent-by-nous-research",
-      "free"
+      "free",
+      "tracy"
     ],
     "courses": [
       "course-launch-hn-vendo-yc-s26",
@@ -5427,7 +5450,8 @@
       "course-avva",
       "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
       "course-hermes-ai-agent-by-nous-research",
-      "course-free"
+      "course-free",
+      "course-tracy"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5652,7 +5676,8 @@
       "pandra",
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "epicenter",
-      "notedux-mcp"
+      "notedux-mcp",
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5784,7 +5809,8 @@
       "course-pandra",
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "course-epicenter",
-      "course-notedux-mcp"
+      "course-notedux-mcp",
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5832,7 +5858,8 @@
       "bananasplit-cli",
       "open-source-m-a-tools",
       "openchart",
-      "slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+      "slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "dayu-research"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -5845,7 +5872,8 @@
       "course-bananasplit-cli",
       "course-open-source-m-a-tools",
       "course-openchart",
-      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs"
+      "course-slashbooks-open-source-bookkeeping-your-ai-agent-runs",
+      "course-dayu-research"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -7842,14 +7870,16 @@
       "stillmade",
       "endframe",
       "reelbench-skills",
-      "promo-video-generator"
+      "promo-video-generator",
+      "ai-youtube-shorts-generator"
     ],
     "courses": [
       "course-google-flow",
       "course-stillmade",
       "course-endframe",
       "course-reelbench-skills",
-      "course-promo-video-generator"
+      "course-promo-video-generator",
+      "course-ai-youtube-shorts-generator"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -8229,7 +8259,8 @@
       "is-ai-solving-math-too-fast",
       "productivity-effects-across-generations-of-ai-coding-tools",
       "recursively-scaling-auto-research-loops-for-efficient-agent-",
-      "revline"
+      "revline",
+      "dayu-research"
     ],
     "courses": [
       "course-terminal-bench-science-evaluating-ai-agents-on-scientific-re",
@@ -8250,7 +8281,8 @@
       "course-is-ai-solving-math-too-fast",
       "course-productivity-effects-across-generations-of-ai-coding-tools",
       "course-recursively-scaling-auto-research-loops-for-efficient-agent-",
-      "course-revline"
+      "course-revline",
+      "course-dayu-research"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -8776,10 +8808,12 @@
     "domain": "learning",
     "level": "intermediate",
     "toolsTeaching": [
-      "why-agentic-ai-needs-a-strong-identity-foundation"
+      "why-agentic-ai-needs-a-strong-identity-foundation",
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "courses": [
-      "course-why-agentic-ai-needs-a-strong-identity-foundation"
+      "course-why-agentic-ai-needs-a-strong-identity-foundation",
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "updatedAt": "2026-08-28T20:56:00.761Z"
   },
@@ -9698,7 +9732,8 @@
       "swarmauth",
       "search2o",
       "ai-agents-zero-to-hero",
-      "openbridge-wip"
+      "openbridge-wip",
+      "dayu-research"
     ],
     "courses": [
       "course-simurg",
@@ -9706,7 +9741,8 @@
       "course-swarmauth",
       "course-search2o",
       "course-ai-agents-zero-to-hero",
-      "course-openbridge-wip"
+      "course-openbridge-wip",
+      "course-dayu-research"
     ],
     "updatedAt": "2026-08-29T23:35:59.438Z"
   },
@@ -11939,7 +11975,8 @@
       "moching",
       "tracelanedev",
       "sikemux",
-      "pi-agent-rust"
+      "pi-agent-rust",
+      "fxckmcp"
     ],
     "courses": [
       "course-soulauth",
@@ -11948,7 +11985,8 @@
       "course-moching",
       "course-tracelanedev",
       "course-sikemux",
-      "course-pi-agent-rust"
+      "course-pi-agent-rust",
+      "course-fxckmcp"
     ],
     "updatedAt": "2026-09-02T13:42:33.502Z"
   },
@@ -13796,12 +13834,14 @@
     "toolsTeaching": [
       "sageling",
       "lacuna",
-      "depthfield-photo"
+      "depthfield-photo",
+      "tracy"
     ],
     "courses": [
       "course-sageling",
       "course-lacuna",
-      "course-depthfield-photo"
+      "course-depthfield-photo",
+      "course-tracy"
     ],
     "updatedAt": "2026-09-04T23:20:31.711Z"
   },
@@ -15867,12 +15907,14 @@
     "toolsTeaching": [
       "built-myself-a-super-youtube-post-prod-studio",
       "short-video-maker",
-      "a-youtube-transcript-cli-built-for-humans-and-ai-agents"
+      "a-youtube-transcript-cli-built-for-humans-and-ai-agents",
+      "ai-youtube-shorts-generator"
     ],
     "courses": [
       "course-built-myself-a-super-youtube-post-prod-studio",
       "course-short-video-maker",
-      "course-a-youtube-transcript-cli-built-for-humans-and-ai-agents"
+      "course-a-youtube-transcript-cli-built-for-humans-and-ai-agents",
+      "course-ai-youtube-shorts-generator"
     ],
     "updatedAt": "2026-09-08T23:40:07.345Z"
   },
@@ -16070,10 +16112,12 @@
     "domain": "design",
     "level": "beginner",
     "toolsTeaching": [
-      "endframe"
+      "endframe",
+      "ai-youtube-shorts-generator"
     ],
     "courses": [
-      "course-endframe"
+      "course-endframe",
+      "course-ai-youtube-shorts-generator"
     ],
     "updatedAt": "2026-09-08T23:40:07.345Z"
   },
@@ -21103,10 +21147,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "cve-2026-21858-n8n-fullchain"
+      "cve-2026-21858-n8n-fullchain",
+      "i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "courses": [
-      "course-cve-2026-21858-n8n-fullchain"
+      "course-cve-2026-21858-n8n-fullchain",
+      "course-i-built-a-29-ai-cybersecurity-pen-testing-tool"
     ],
     "updatedAt": "2026-09-17T14:18:56.690Z"
   },
@@ -23883,7 +23929,8 @@
       "dev-mem",
       "openbot-run-a-team-of-ai-agents-on-your-computer",
       "openbridge-wip",
-      "locally"
+      "locally",
+      "fxckmcp"
     ],
     "courses": [
       "course-flagshiprouter",
@@ -23896,7 +23943,8 @@
       "course-dev-mem",
       "course-openbot-run-a-team-of-ai-agents-on-your-computer",
       "course-openbridge-wip",
-      "course-locally"
+      "course-locally",
+      "course-fxckmcp"
     ],
     "updatedAt": "2026-10-06T15:59:06.042Z"
   },
@@ -25474,10 +25522,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "ai-investment-agreement-review-for-startup-founders"
+      "ai-investment-agreement-review-for-startup-founders",
+      "dayu-research"
     ],
     "courses": [
-      "course-ai-investment-agreement-review-for-startup-founders"
+      "course-ai-investment-agreement-review-for-startup-founders",
+      "course-dayu-research"
     ],
     "updatedAt": "2026-10-14T14:32:18.161Z"
   },
@@ -29124,5 +29174,109 @@
       "course-a-decision-inbox-for-agents"
     ],
     "updatedAt": "2026-12-16T19:28:50.326Z"
+  },
+  {
+    "id": "skill-drawing",
+    "name": "drawing",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "tracy"
+    ],
+    "courses": [
+      "course-tracy"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-brokering",
+    "name": "brokering",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pittari"
+    ],
+    "courses": [
+      "course-pittari"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-transparent",
+    "name": "transparent",
+    "domain": "data",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "pittari"
+    ],
+    "courses": [
+      "course-pittari"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-anime",
+    "name": "anime",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "anime-hent-generation-ai-pc"
+    ],
+    "courses": [
+      "course-anime-hent-generation-ai-pc"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-hentai",
+    "name": "hentai",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "anime-hent-generation-ai-pc"
+    ],
+    "courses": [
+      "course-anime-hent-generation-ai-pc"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-ai-art",
+    "name": "ai art",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "anime-hent-generation-ai-pc"
+    ],
+    "courses": [
+      "course-anime-hent-generation-ai-pc"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-ai-client",
+    "name": "ai client",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "fxckmcp"
+    ],
+    "courses": [
+      "course-fxckmcp"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-repurposing",
+    "name": "repurposing",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "ai-youtube-shorts-generator"
+    ],
+    "courses": [
+      "course-ai-youtube-shorts-generator"
+    ],
+    "updatedAt": "2026-12-17T01:55:33.996Z"
   }
 ]
