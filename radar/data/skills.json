@@ -282,7 +282,9 @@
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
       "pi-agent-rust",
       "kicad-pilot",
-      "dockazor"
+      "dockazor",
+      "sudoer",
+      "perplexity-for-engineering"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -562,7 +564,9 @@
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
       "course-pi-agent-rust",
       "course-kicad-pilot",
-      "course-dockazor"
+      "course-dockazor",
+      "course-sudoer",
+      "course-perplexity-for-engineering"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -998,7 +1002,10 @@
       "elixicad",
       "uncensored-ai-generation",
       "anime-hent-generation-ai-pc",
-      "cyberlink-powerdirector-365"
+      "cyberlink-powerdirector-365",
+      "foldpage",
+      "skylum-luminar-ai",
+      "cyberlink-photodirector-365"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1086,7 +1093,10 @@
       "course-elixicad",
       "course-uncensored-ai-generation",
       "course-anime-hent-generation-ai-pc",
-      "course-cyberlink-powerdirector-365"
+      "course-cyberlink-powerdirector-365",
+      "course-foldpage",
+      "course-skylum-luminar-ai",
+      "course-cyberlink-photodirector-365"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1627,7 +1637,9 @@
       "ai-youtube-shorts-generator",
       "openspans",
       "new-day",
-      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "jotlee",
+      "afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "courses": [
       "course-headless-tools",
@@ -2088,7 +2100,9 @@
       "course-ai-youtube-shorts-generator",
       "course-openspans",
       "course-new-day",
-      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "course-jotlee",
+      "course-afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2822,7 +2836,8 @@
       "mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "goshcoder-bring-your-own-agent-and-get-it-supervised",
       "pi-agent-rust",
-      "dockazor"
+      "dockazor",
+      "perplexity-for-engineering"
     ],
     "courses": [
       "course-glm-53-open-weight-beat-anthropic-openai-models",
@@ -2862,7 +2877,8 @@
       "course-mogmux-a-6-up-zellij-grid-for-ai-coding-agents",
       "course-goshcoder-bring-your-own-agent-and-get-it-supervised",
       "course-pi-agent-rust",
-      "course-dockazor"
+      "course-dockazor",
+      "course-perplexity-for-engineering"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3145,13 +3161,15 @@
       "ecdeos",
       "loss-a-tiny-satire-about-ai-progress",
       "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
-      "jay"
+      "jay",
+      "foldpage"
     ],
     "courses": [
       "course-ecdeos",
       "course-loss-a-tiny-satire-about-ai-progress",
       "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
-      "course-jay"
+      "course-jay",
+      "course-foldpage"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4130,7 +4148,8 @@
       "pi-forge",
       "guilds",
       "fleetlayer",
-      "jay"
+      "jay",
+      "afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "courses": [
       "course-mrea",
@@ -4144,7 +4163,8 @@
       "course-pi-forge",
       "course-guilds",
       "course-fleetlayer",
-      "course-jay"
+      "course-jay",
+      "course-afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -4567,7 +4587,8 @@
       "multica-linear-for-humans-and-ai-agents",
       "pandra",
       "notedux-mcp",
-      "dockazor"
+      "dockazor",
+      "perplexity-for-engineering"
     ],
     "courses": [
       "course-designing-loops-for-production-grade-work",
@@ -4659,7 +4680,8 @@
       "course-multica-linear-for-humans-and-ai-agents",
       "course-pandra",
       "course-notedux-mcp",
-      "course-dockazor"
+      "course-dockazor",
+      "course-perplexity-for-engineering"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5700,7 +5722,12 @@
       "i-built-a-29-ai-cybersecurity-pen-testing-tool",
       "openspans",
       "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
-      "cyberlink-powerdirector-365"
+      "cyberlink-powerdirector-365",
+      "jotlee",
+      "afaia-agentic-framework-for-ai-driven-analysis",
+      "perplexity-for-engineering",
+      "skylum-luminar-ai",
+      "cyberlink-photodirector-365"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5836,7 +5863,12 @@
       "course-i-built-a-29-ai-cybersecurity-pen-testing-tool",
       "course-openspans",
       "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
-      "course-cyberlink-powerdirector-365"
+      "course-cyberlink-powerdirector-365",
+      "course-jotlee",
+      "course-afaia-agentic-framework-for-ai-driven-analysis",
+      "course-perplexity-for-engineering",
+      "course-skylum-luminar-ai",
+      "course-cyberlink-photodirector-365"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5973,7 +6005,9 @@
       "free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "epicenter",
       "openspans",
-      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
+      "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "sudoer",
+      "afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "courses": [
       "course-aifi-on-aws",
@@ -6040,7 +6074,9 @@
       "course-free-credits-for-ai-tokens-gpus-and-agentic-tools",
       "course-epicenter",
       "course-openspans",
-      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli"
+      "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
+      "course-sudoer",
+      "course-afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -7000,7 +7036,8 @@
       "run-time-cost-enforcement-for-ai-coding-agents",
       "perks-reminder",
       "pgveil",
-      "pi-agent-rust"
+      "pi-agent-rust",
+      "sudoer"
     ],
     "courses": [
       "course-devx",
@@ -7037,7 +7074,8 @@
       "course-run-time-cost-enforcement-for-ai-coding-agents",
       "course-perks-reminder",
       "course-pgveil",
-      "course-pi-agent-rust"
+      "course-pi-agent-rust",
+      "course-sudoer"
     ],
     "updatedAt": "2026-08-27T06:10:30.704Z"
   },
@@ -8499,7 +8537,9 @@
       "corel-paintshop-pro-2026",
       "depthfield-photo",
       "skylum-reflect-ai",
-      "cyberlink-photodirector-16"
+      "cyberlink-photodirector-16",
+      "skylum-luminar-ai",
+      "cyberlink-photodirector-365"
     ],
     "courses": [
       "course-clipdrop-desktop-clipdrop-ai-tools-2026",
@@ -8511,7 +8551,9 @@
       "course-corel-paintshop-pro-2026",
       "course-depthfield-photo",
       "course-skylum-reflect-ai",
-      "course-cyberlink-photodirector-16"
+      "course-cyberlink-photodirector-16",
+      "course-skylum-luminar-ai",
+      "course-cyberlink-photodirector-365"
     ],
     "updatedAt": "2026-08-28T09:13:13.222Z"
   },
@@ -10216,7 +10258,8 @@
       "who-bankrolls-the-ai-agent-swarm",
       "bootloops-a-toolkit-for-exact-quantitative-science",
       "check-how-readable-your-docs-are-to-ai-agents",
-      "eevo"
+      "eevo",
+      "afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "courses": [
       "course-what-agent-skills-are-made-of-programming-languages",
@@ -10224,7 +10267,8 @@
       "course-who-bankrolls-the-ai-agent-swarm",
       "course-bootloops-a-toolkit-for-exact-quantitative-science",
       "course-check-how-readable-your-docs-are-to-ai-agents",
-      "course-eevo"
+      "course-eevo",
+      "course-afaia-agentic-framework-for-ai-driven-analysis"
     ],
     "updatedAt": "2026-08-30T23:53:08.057Z"
   },
@@ -10698,10 +10742,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "ai-can-make-you-suck-faster-too"
+      "ai-can-make-you-suck-faster-too",
+      "perplexity-for-engineering"
     ],
     "courses": [
-      "course-ai-can-make-you-suck-faster-too"
+      "course-ai-can-make-you-suck-faster-too",
+      "course-perplexity-for-engineering"
     ],
     "updatedAt": "2026-09-01T14:10:39.887Z"
   },
@@ -13939,7 +13985,8 @@
       "substance-3d-sampler-win",
       "animama",
       "nvidia-omniverse-create",
-      "elixicad"
+      "elixicad",
+      "foldpage"
     ],
     "courses": [
       "course-airuncode",
@@ -13947,7 +13994,8 @@
       "course-substance-3d-sampler-win",
       "course-animama",
       "course-nvidia-omniverse-create",
-      "course-elixicad"
+      "course-elixicad",
+      "course-foldpage"
     ],
     "updatedAt": "2026-09-04T23:20:31.711Z"
   },
@@ -14768,10 +14816,12 @@
     "domain": "design",
     "level": "beginner",
     "toolsTeaching": [
-      "robin"
+      "robin",
+      "foldpage"
     ],
     "courses": [
-      "course-robin"
+      "course-robin",
+      "course-foldpage"
     ],
     "updatedAt": "2026-09-06T23:10:17.799Z"
   },
@@ -15465,10 +15515,12 @@
     "domain": "learning",
     "level": "beginner",
     "toolsTeaching": [
-      "am-i-replacable"
+      "am-i-replacable",
+      "jotlee"
     ],
     "courses": [
-      "course-am-i-replacable"
+      "course-am-i-replacable",
+      "course-jotlee"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -15539,13 +15591,15 @@
       "catenary",
       "agentsdock-an-ide-designed-for-agentic-ai-research",
       "i-forked-jetbrains-new-agent-ide-to-host-claude-code",
-      "ai-ide-system-utilities-idm-pro-v6-42-karon"
+      "ai-ide-system-utilities-idm-pro-v6-42-karon",
+      "sudoer"
     ],
     "courses": [
       "course-catenary",
       "course-agentsdock-an-ide-designed-for-agentic-ai-research",
       "course-i-forked-jetbrains-new-agent-ide-to-host-claude-code",
-      "course-ai-ide-system-utilities-idm-pro-v6-42-karon"
+      "course-ai-ide-system-utilities-idm-pro-v6-42-karon",
+      "course-sudoer"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -19112,12 +19166,14 @@
     "toolsTeaching": [
       "botbin",
       "herbarium",
-      "aice-x"
+      "aice-x",
+      "foldpage"
     ],
     "courses": [
       "course-botbin",
       "course-herbarium",
-      "course-aice-x"
+      "course-aice-x",
+      "course-foldpage"
     ],
     "updatedAt": "2026-09-14T15:54:36.868Z"
   },
@@ -21264,10 +21320,12 @@
     "domain": "code",
     "level": "advanced",
     "toolsTeaching": [
-      "vim-like-hyper-efficient-llm-power-tool"
+      "vim-like-hyper-efficient-llm-power-tool",
+      "sudoer"
     ],
     "courses": [
-      "course-vim-like-hyper-efficient-llm-power-tool"
+      "course-vim-like-hyper-efficient-llm-power-tool",
+      "course-sudoer"
     ],
     "updatedAt": "2026-09-17T23:41:16.935Z"
   },
@@ -24601,10 +24659,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "an-mcp-server-for-searching-ai-engineering-jobs"
+      "an-mcp-server-for-searching-ai-engineering-jobs",
+      "jotlee"
     ],
     "courses": [
-      "course-an-mcp-server-for-searching-ai-engineering-jobs"
+      "course-an-mcp-server-for-searching-ai-engineering-jobs",
+      "course-jotlee"
     ],
     "updatedAt": "2026-10-10T15:24:25.498Z"
   },
@@ -27739,10 +27799,12 @@
     "domain": "design",
     "level": "intermediate",
     "toolsTeaching": [
-      "topaz-studio"
+      "topaz-studio",
+      "skylum-luminar-ai"
     ],
     "courses": [
-      "course-topaz-studio"
+      "course-topaz-studio",
+      "course-skylum-luminar-ai"
     ],
     "updatedAt": "2026-11-30T22:39:14.619Z"
   },
@@ -28906,10 +28968,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "zerog-agy-toolkit"
+      "zerog-agy-toolkit",
+      "jotlee"
     ],
     "courses": [
-      "course-zerog-agy-toolkit"
+      "course-zerog-agy-toolkit",
+      "course-jotlee"
     ],
     "updatedAt": "2026-12-09T06:09:39.021Z"
   },
@@ -29328,5 +29392,44 @@
       "course-ai-youtube-shorts-generator"
     ],
     "updatedAt": "2026-12-17T01:55:33.996Z"
+  },
+  {
+    "id": "skill-luminar",
+    "name": "luminar",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "skylum-luminar-ai"
+    ],
+    "courses": [
+      "course-skylum-luminar-ai"
+    ],
+    "updatedAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "id": "skill-image correction",
+    "name": "image correction",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "cyberlink-photodirector-365"
+    ],
+    "courses": [
+      "course-cyberlink-photodirector-365"
+    ],
+    "updatedAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "id": "skill-photodirector",
+    "name": "photodirector",
+    "domain": "design",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "cyberlink-photodirector-365"
+    ],
+    "courses": [
+      "course-cyberlink-photodirector-365"
+    ],
+    "updatedAt": "2026-12-18T00:59:56.630Z"
   }
 ]

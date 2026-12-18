@@ -19931,5 +19931,166 @@
       "windows"
     ],
     "discoveredAt": "2026-12-17T15:50:40.035Z"
+  },
+  {
+    "slug": "sudoer",
+    "name": "Sudoer",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "freemium",
+    "pricing": "Free to use",
+    "level": "intermediate",
+    "blurb": "A Vim-first IDE built around agent CLIs and actor-driven flows.",
+    "audience": "Developers comfortable with Vim",
+    "dev": "coderats.llc",
+    "year": 2026,
+    "website": "https://coderats.llc/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "vim",
+      "ide",
+      "cli",
+      "agent"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "jotlee",
+    "name": "Jotlee",
+    "category": "automation",
+    "sourceCategory": "HR, Recruiting & Careers",
+    "price": "freemium",
+    "pricing": "Free to start",
+    "level": "intermediate",
+    "blurb": "AI-powered toolkit designed to assist with career-related tasks and professional growth.",
+    "audience": "Job seekers and professionals",
+    "dev": "Jotlee",
+    "year": 2026,
+    "website": "https://www.jotlee.ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "career",
+      "ai",
+      "toolkit",
+      "jobs"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "foldpage",
+    "name": "Fold.page",
+    "category": "design",
+    "sourceCategory": "Presentations, Design & Websites",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "Converts standard HTML/CSS/JS into immersive 3D web pages.",
+    "audience": "Web developers and designers",
+    "dev": "Fold.page",
+    "year": 2026,
+    "website": "https://fold.page/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "3d",
+      "web",
+      "html",
+      "css"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "afaia-agentic-framework-for-ai-driven-analysis",
+    "name": "Afaia: Agentic Framework for AI-Driven Analysis",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "advanced",
+    "blurb": "Agentic framework for AI-driven analysis and complex task execution.",
+    "audience": "Developers & Researchers",
+    "dev": "rodispantelis",
+    "year": 2026,
+    "website": "https://github.com/rodispantelis/AFAIA",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "agent",
+      "framework",
+      "analysis",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "perplexity-for-engineering",
+    "name": "Perplexity for Engineering",
+    "category": "code",
+    "sourceCategory": "LLMs & Chatbots",
+    "price": "freemium",
+    "pricing": "Free tier available",
+    "level": "intermediate",
+    "blurb": "AI coding agents tailored for engineering stacks.",
+    "audience": "Engineers and developers",
+    "dev": "Perplexity",
+    "year": 2026,
+    "website": "https://www.perplexity.ai/hub/solutions/engineering",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "coding",
+      "ai",
+      "engineering",
+      "agents"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "skylum-luminar-ai",
+    "name": "skylum-luminar-ai",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "paid",
+    "pricing": "Paid Software",
+    "level": "intermediate",
+    "blurb": "AI-powered photo editor for Windows and Mac enhancing and retouching images.",
+    "audience": "Photographers",
+    "dev": "Skylum",
+    "year": 2026,
+    "website": "https://john-brown2.github.io/skylum-luminar-ai/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "photo editing",
+      "ai",
+      "luminar",
+      "image enhancement"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "cyberlink-photodirector-365",
+    "name": "cyberlink-photodirector-365",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "freemium",
+    "pricing": "Subscription/Trial",
+    "level": "intermediate",
+    "blurb": "AI-assisted tool for quick photo corrections like exposure, color, and blemishes.",
+    "audience": "Photo Editors",
+    "dev": "CyberLink",
+    "year": 2026,
+    "website": "https://tusharhub7.github.io/cyberlink-photodirector-365/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "photo editing",
+      "ai",
+      "image correction",
+      "photodirector"
+    ],
+    "discoveredAt": "2026-12-18T00:59:56.630Z"
   }
 ]
