@@ -20092,5 +20092,97 @@
       "photodirector"
     ],
     "discoveredAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "slug": "colorizephotos",
+    "name": "Colorize.photos",
+    "category": "design",
+    "sourceCategory": "Image Generation & Editing",
+    "price": "free",
+    "pricing": "free",
+    "level": "beginner",
+    "blurb": "Free AI tool to colorize black and white photos easily.",
+    "audience": "photo enthusiasts",
+    "dev": "",
+    "year": 2026,
+    "website": "https://colorize.photos/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "colorize",
+      "photo",
+      "black_white",
+      "ai"
+    ],
+    "discoveredAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "slug": "rico",
+    "name": "Rico",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "freemium",
+    "pricing": "Freemium",
+    "level": "intermediate",
+    "blurb": "AI agents for automating your support tickets directly within your existing AI tools.",
+    "audience": "Support/Operations Teams",
+    "dev": "rico-agent.com",
+    "year": 2026,
+    "website": "https://rico-agent.com/",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "ai agents",
+      "ticketing",
+      "automation",
+      "workflow"
+    ],
+    "discoveredAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "slug": "novacpp",
+    "name": "NovaCPP",
+    "category": "code",
+    "sourceCategory": "AI Coding & Development",
+    "price": "free",
+    "pricing": "Open Source",
+    "level": "advanced",
+    "blurb": "Single-binary C++17 full-stack web and agentic AI framework.",
+    "audience": "Developers",
+    "dev": "CfRadar",
+    "year": 2026,
+    "website": "https://github.com/CfRadar/NovaCPP",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "cpp",
+      "full-stack",
+      "agentic",
+      "web"
+    ],
+    "discoveredAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "slug": "firma",
+    "name": "Firma",
+    "category": "automation",
+    "sourceCategory": "AI Agents & Automation",
+    "price": "free",
+    "pricing": "Open-source",
+    "level": "intermediate",
+    "blurb": "Open-source, self-hosted e-signatures specifically designed for AI agents.",
+    "audience": "AI developers",
+    "dev": "mmajoris",
+    "year": 2026,
+    "website": "https://github.com/mmajoris/firma",
+    "status": "Active",
+    "note": "",
+    "tags": [
+      "esignature",
+      "aiagent",
+      "selfhosted",
+      "opensource"
+    ],
+    "discoveredAt": "2026-12-18T15:47:43.137Z"
   }
 ]

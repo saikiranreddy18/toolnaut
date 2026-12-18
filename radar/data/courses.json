@@ -51588,5 +51588,216 @@
     "generatedBy": "llm",
     "version": 1,
     "updatedAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "id": "course-colorizephotos",
+    "toolSlug": "colorizephotos",
+    "title": "Master Colorize.photos",
+    "objectives": [
+      "Upload a black and white photo to Colorize.photos.",
+      "Apply the AI colorization feature.",
+      "Download the resulting colored image."
+    ],
+    "modules": [
+      {
+        "title": "Uploading Your Photo",
+        "estMinutes": 3,
+        "steps": [
+          "Navigate to the Colorize.photos website.",
+          "Click the 'Upload Image' button and select a B&W photo from your device."
+        ]
+      },
+      {
+        "title": "Colorizing with AI",
+        "estMinutes": 2,
+        "steps": [
+          "Wait for the AI processing bar to complete.",
+          "Review the colorized preview displayed on the screen."
+        ]
+      },
+      {
+        "title": "Saving Your Work",
+        "estMinutes": 1,
+        "steps": [
+          "Click the 'Download' button beneath the output image.",
+          "Save the finalized, colored photo to your desired local folder."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-design",
+      "skill-colorize",
+      "skill-photo",
+      "skill-black_white",
+      "skill-ai"
+    ],
+    "prerequisites": [],
+    "level": "beginner",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "course-rico",
+    "toolSlug": "rico",
+    "title": "Master Rico",
+    "objectives": [
+      "Connect Rico to an existing AI support platform.",
+      "Configure an agent to auto-resolve Level 1 tickets.",
+      "Monitor and refine agent performance via the Rico dashboard."
+    ],
+    "modules": [
+      {
+        "title": "Initial Rico Integration Setup",
+        "estMinutes": 15,
+        "steps": [
+          "Navigate to the Rico 'Integrations' tab and select your AI tool (e.g., Intercom/Zendesk).",
+          "Authenticate the connection using the required API key from your platform settings.",
+          "Verify the connection status displays 'Active' within the Rico dashboard."
+        ]
+      },
+      {
+        "title": "Building a Resolution Agent",
+        "estMinutes": 25,
+        "steps": [
+          "Create a new agent profile, defining the trigger condition (e.g., 'Keyword: password reset' or 'Ticket Priority: Low').",
+          "Define the automated response workflow, selecting pre-vetted resolution templates within Rico.",
+          "Set the confidence threshold (e.g., 85%) required for automatic ticket closure."
+        ]
+      },
+      {
+        "title": "Testing and Optimization Loop",
+        "estMinutes": 20,
+        "steps": [
+          "Run the agent in 'Shadow Mode' for 5 tickets to log proposed actions without auto-closing.",
+          "Review the Rico 'Performance Log' to identify false positives or unresolved edge cases.",
+          "Adjust the confidence threshold or refine the trigger keywords based on real ticket data."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-ai agents",
+      "skill-ticketing",
+      "skill-workflow"
+    ],
+    "prerequisites": [
+      "Access permissions to both your existing AI support platform and Rico.",
+      "Familiarity with ticket routing and basic AI prompt engineering."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "course-novacpp",
+    "toolSlug": "novacpp",
+    "title": "Master NovaCPP",
+    "objectives": [
+      "Integrate NovaCPP with a custom C++17 library.",
+      "Deploy a functional agentic workflow using the built-in state machine.",
+      "Configure production-ready deployment via NovaCPP's single-binary output."
+    ],
+    "modules": [
+      {
+        "title": "Custom Library Bridging in NovaCPP",
+        "estMinutes": 20,
+        "steps": [
+          "Define a shared library interface within the NovaCPP project structure.",
+          "Use the `nova::bridge` macro to expose C++ functions to the framework runtime.",
+          "Compile and link the module to verify runtime invocation."
+        ]
+      },
+      {
+        "title": "Agentic Workflow State Definition",
+        "estMinutes": 35,
+        "steps": [
+          "Define a state transition graph using `nova::AgentState` and associated actions.",
+          "Implement an external tool call handler that queries an LLM endpoint via HTTP.",
+          "Execute the agent loop by calling `nova::run_agent(initial_state)`."
+        ]
+      },
+      {
+        "title": "Production Binary Configuration",
+        "estMinutes": 15,
+        "steps": [
+          "Set the build profile to `nova::BuildProfile::Production` in the configuration file.",
+          "Execute the final build command to generate the optimized, single executable.",
+          "Verify the binary size and confirm all dependencies are statically linked."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-code",
+      "skill-cpp",
+      "skill-full-stack",
+      "skill-agentic",
+      "skill-web"
+    ],
+    "prerequisites": [
+      "Proficiency in modern C++17 features.",
+      "Familiarity with CMake or a similar build system.",
+      "Basic understanding of asynchronous programming concepts."
+    ],
+    "level": "advanced",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "course-firma",
+    "toolSlug": "firma",
+    "title": "Master Firma",
+    "objectives": [
+      "Integrate Firma with an existing AI agent workflow.",
+      "Configure specific signing workflows for different document types.",
+      "Audit and manage signed documents via the self-hosted interface."
+    ],
+    "modules": [
+      {
+        "title": "API Connection Setup for Agents",
+        "estMinutes": 15,
+        "steps": [
+          "Generate a private API key within the Firma admin panel.",
+          "Use the SDK/HTTP client to authenticate the AI agent against your Firma instance.",
+          "Test a basic document creation endpoint call."
+        ]
+      },
+      {
+        "title": "Workflow Definition and Triggers",
+        "estMinutes": 20,
+        "steps": [
+          "Define a new signing workflow template (e.g., 'Contract_V2').",
+          "Map specific signing roles (e.g., 'Legal_AI', 'Client_Human') to the workflow stages.",
+          "Configure the AI agent to trigger this specific workflow via payload parameters."
+        ]
+      },
+      {
+        "title": "Retrieval and Auditing",
+        "estMinutes": 15,
+        "steps": [
+          "Implement a webhook listener in your agent to receive signing completion notifications from Firma.",
+          "Query the Firma API endpoint to retrieve the final, signed document artifact.",
+          "Verify the audit log entry for compliance checks against the contract hash."
+        ]
+      }
+    ],
+    "skills": [
+      "skill-automation",
+      "skill-esignature",
+      "skill-aiagent",
+      "skill-selfhosted",
+      "skill-opensource"
+    ],
+    "prerequisites": [
+      "Basic understanding of REST APIs and JSON payloads.",
+      "A running, self-hosted instance of Firma.",
+      "Familiarity with the specific AI agent framework (e.g., LangChain, custom Python script)."
+    ],
+    "level": "intermediate",
+    "generatedBy": "llm",
+    "version": 1,
+    "updatedAt": "2026-12-18T15:47:43.137Z"
   }
 ]

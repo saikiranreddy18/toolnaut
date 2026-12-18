@@ -284,7 +284,8 @@
       "kicad-pilot",
       "dockazor",
       "sudoer",
-      "perplexity-for-engineering"
+      "perplexity-for-engineering",
+      "novacpp"
     ],
     "courses": [
       "course-ablo-make-your-ai-app-multiplayer",
@@ -566,7 +567,8 @@
       "course-kicad-pilot",
       "course-dockazor",
       "course-sudoer",
-      "course-perplexity-for-engineering"
+      "course-perplexity-for-engineering",
+      "course-novacpp"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1005,7 +1007,8 @@
       "cyberlink-powerdirector-365",
       "foldpage",
       "skylum-luminar-ai",
-      "cyberlink-photodirector-365"
+      "cyberlink-photodirector-365",
+      "colorizephotos"
     ],
     "courses": [
       "course-i-built-an-ai-music-generator-with-some-harnesses",
@@ -1096,7 +1099,8 @@
       "course-cyberlink-powerdirector-365",
       "course-foldpage",
       "course-skylum-luminar-ai",
-      "course-cyberlink-photodirector-365"
+      "course-cyberlink-photodirector-365",
+      "course-colorizephotos"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -1639,7 +1643,9 @@
       "new-day",
       "pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
       "jotlee",
-      "afaia-agentic-framework-for-ai-driven-analysis"
+      "afaia-agentic-framework-for-ai-driven-analysis",
+      "rico",
+      "firma"
     ],
     "courses": [
       "course-headless-tools",
@@ -2102,7 +2108,9 @@
       "course-new-day",
       "course-pamet-local-first-event-sourced-ai-agent-memory-in-rust-sqli",
       "course-jotlee",
-      "course-afaia-agentic-framework-for-ai-driven-analysis"
+      "course-afaia-agentic-framework-for-ai-driven-analysis",
+      "course-rico",
+      "course-firma"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -2343,7 +2351,8 @@
       "comemor",
       "trendrepo",
       "webrail",
-      "a-decision-inbox-for-agents"
+      "a-decision-inbox-for-agents",
+      "rico"
     ],
     "courses": [
       "course-headless-tools",
@@ -2562,7 +2571,8 @@
       "course-comemor",
       "course-trendrepo",
       "course-webrail",
-      "course-a-decision-inbox-for-agents"
+      "course-a-decision-inbox-for-agents",
+      "course-rico"
     ],
     "updatedAt": "2026-08-25T09:25:10.610Z"
   },
@@ -3162,14 +3172,16 @@
       "loss-a-tiny-satire-about-ai-progress",
       "new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "jay",
-      "foldpage"
+      "foldpage",
+      "novacpp"
     ],
     "courses": [
       "course-ecdeos",
       "course-loss-a-tiny-satire-about-ai-progress",
       "course-new-chat-gpt-ai-fley-cool-ai-web-free-groq-api",
       "course-jay",
-      "course-foldpage"
+      "course-foldpage",
+      "course-novacpp"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -5727,7 +5739,8 @@
       "afaia-agentic-framework-for-ai-driven-analysis",
       "perplexity-for-engineering",
       "skylum-luminar-ai",
-      "cyberlink-photodirector-365"
+      "cyberlink-photodirector-365",
+      "colorizephotos"
     ],
     "courses": [
       "course-ai-resume-screening",
@@ -5868,7 +5881,8 @@
       "course-afaia-agentic-framework-for-ai-driven-analysis",
       "course-perplexity-for-engineering",
       "course-skylum-luminar-ai",
-      "course-cyberlink-photodirector-365"
+      "course-cyberlink-photodirector-365",
+      "course-colorizephotos"
     ],
     "updatedAt": "2026-08-26T02:18:24.360Z"
   },
@@ -9506,11 +9520,13 @@
     "level": "beginner",
     "toolsTeaching": [
       "doodle-ai-open-source-photo-to-doodle-avatar-generator",
-      "gostudioai"
+      "gostudioai",
+      "colorizephotos"
     ],
     "courses": [
       "course-doodle-ai-open-source-photo-to-doodle-avatar-generator",
-      "course-gostudioai"
+      "course-gostudioai",
+      "course-colorizephotos"
     ],
     "updatedAt": "2026-08-29T14:30:52.619Z"
   },
@@ -15823,7 +15839,8 @@
       "octonous-ai-workflows-across-the-tools-we-use",
       "so-many-ai-agent-startups-so-we-created-smartass-ai",
       "actava-agent-cloud-automates-fde-workflow",
-      "a-decision-inbox-for-agents"
+      "a-decision-inbox-for-agents",
+      "rico"
     ],
     "courses": [
       "course-logitech-launches-mx-keypad-for-developers",
@@ -15840,7 +15857,8 @@
       "course-octonous-ai-workflows-across-the-tools-we-use",
       "course-so-many-ai-agent-startups-so-we-created-smartass-ai",
       "course-actava-agent-cloud-automates-fde-workflow",
-      "course-a-decision-inbox-for-agents"
+      "course-a-decision-inbox-for-agents",
+      "course-rico"
     ],
     "updatedAt": "2026-09-08T13:40:03.372Z"
   },
@@ -23858,10 +23876,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "tofu"
+      "tofu",
+      "novacpp"
     ],
     "courses": [
-      "course-tofu"
+      "course-tofu",
+      "course-novacpp"
     ],
     "updatedAt": "2026-10-06T15:59:06.042Z"
   },
@@ -25247,14 +25267,16 @@
       "billet",
       "ultracite-linter-and-formatter-for-agentic-development",
       "padarai",
-      "agentic-ai-based-hpc-simulation-platform"
+      "agentic-ai-based-hpc-simulation-platform",
+      "novacpp"
     ],
     "courses": [
       "course-e2e",
       "course-billet",
       "course-ultracite-linter-and-formatter-for-agentic-development",
       "course-padarai",
-      "course-agentic-ai-based-hpc-simulation-platform"
+      "course-agentic-ai-based-hpc-simulation-platform",
+      "course-novacpp"
     ],
     "updatedAt": "2026-10-12T19:05:40.043Z"
   },
@@ -25995,10 +26017,12 @@
     "domain": "automation",
     "level": "intermediate",
     "toolsTeaching": [
-      "lalabase"
+      "lalabase",
+      "firma"
     ],
     "courses": [
-      "course-lalabase"
+      "course-lalabase",
+      "course-firma"
     ],
     "updatedAt": "2026-11-18T18:07:47.847Z"
   },
@@ -26127,10 +26151,12 @@
     "domain": "code",
     "level": "intermediate",
     "toolsTeaching": [
-      "an-open-source-harness-for-android-devs-in-the-terminal"
+      "an-open-source-harness-for-android-devs-in-the-terminal",
+      "firma"
     ],
     "courses": [
-      "course-an-open-source-harness-for-android-devs-in-the-terminal"
+      "course-an-open-source-harness-for-android-devs-in-the-terminal",
+      "course-firma"
     ],
     "updatedAt": "2026-11-19T18:19:43.068Z"
   },
@@ -29431,5 +29457,83 @@
       "course-cyberlink-photodirector-365"
     ],
     "updatedAt": "2026-12-18T00:59:56.630Z"
+  },
+  {
+    "id": "skill-colorize",
+    "name": "colorize",
+    "domain": "design",
+    "level": "beginner",
+    "toolsTeaching": [
+      "colorizephotos"
+    ],
+    "courses": [
+      "course-colorizephotos"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "skill-black_white",
+    "name": "black_white",
+    "domain": "design",
+    "level": "beginner",
+    "toolsTeaching": [
+      "colorizephotos"
+    ],
+    "courses": [
+      "course-colorizephotos"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "skill-ticketing",
+    "name": "ticketing",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "rico"
+    ],
+    "courses": [
+      "course-rico"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "skill-cpp",
+    "name": "cpp",
+    "domain": "code",
+    "level": "advanced",
+    "toolsTeaching": [
+      "novacpp"
+    ],
+    "courses": [
+      "course-novacpp"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "skill-esignature",
+    "name": "esignature",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "firma"
+    ],
+    "courses": [
+      "course-firma"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
+  },
+  {
+    "id": "skill-aiagent",
+    "name": "aiagent",
+    "domain": "automation",
+    "level": "intermediate",
+    "toolsTeaching": [
+      "firma"
+    ],
+    "courses": [
+      "course-firma"
+    ],
+    "updatedAt": "2026-12-18T15:47:43.137Z"
   }
 ]
